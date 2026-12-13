@@ -199,6 +199,21 @@
    "data": "https://huggingface.co/datasets/Cryptojim/workgrade"
   },
   {
+   "name": "AA-CalendarBench",
+   "domain": "professional",
+   "category": "Workplace and office agents",
+   "date": "2026-12-10",
+   "org": "Artificial Analysis",
+   "maker": "company",
+   "description": "An agent runs an executive's calendar and inbox through one busy workday; code checks the calendar, a judge grades emails, all five runs must pass.",
+   "size": "13 scenarios",
+   "access": "closed",
+   "status": "released",
+   "featured": true,
+   "agentic": true,
+   "site": "https://artificialanalysis.ai/evaluations/aa-calendarbench"
+  },
+  {
    "name": "CryoAnalysisBench",
    "domain": "science",
    "category": "Biology and life sciences",
@@ -212,6 +227,24 @@
    "featured": false,
    "agentic": true,
    "site": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+  },
+  {
+   "name": "Search-Engine Bench",
+   "domain": "coding",
+   "category": "Building apps, sites and programs",
+   "date": "2026-12-10",
+   "org": "University of Science and Technology of China; Beijing Academy of Artificial Intelligence",
+   "maker": "academia",
+   "description": "Coding agents build or optimize search pipelines, retrievers and RAG systems; graded on private held-out queries by quality metrics gated by validity and compliance.",
+   "size": "47 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.16984",
+   "site": "https://search-engine-bench.github.io/",
+   "code": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+   "data": "https://huggingface.co/datasets/search-engine-bench/Search-Engine-Bench"
   },
   {
    "name": "ExploitBench PLUS",
@@ -279,6 +312,22 @@
    "data": "https://huggingface.co/datasets/ArtificialAnalysis/AA-PaperPusher"
   },
   {
+   "name": "EconSecBench",
+   "domain": "safety",
+   "category": "Agent safety",
+   "date": "2026-12-08",
+   "org": "Multiscalar Intelligence; University of Oxford",
+   "maker": "company",
+   "description": "Agents run simulated company operations, answering genuine or adversarial counterparties by email through business tools; scored by task completion and monetary losses to the company.",
+   "size": "48 scenarios",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.12320",
+   "site": "https://multiscalar.ai/research/econsec-bench/"
+  },
+  {
    "name": "Factory Enterprise Intelligence Index (FEII)",
    "domain": "coding",
    "category": "Indexes and suites",
@@ -292,6 +341,23 @@
    "featured": false,
    "agentic": true,
    "site": "https://factory.com/enterprise-intelligence-index"
+  },
+  {
+   "name": "FORGE-Bench",
+   "domain": "world-models",
+   "category": "Physics in video generation",
+   "date": "2026-12-08",
+   "org": "Shanghai Jiao Tong University",
+   "maker": "academia",
+   "description": "Image-to-video models animate industrial scenes from a reference image and prompt; a VLM judge scores physics, geometry, industrial logic and three other axes.",
+   "size": "500 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.13637",
+   "code": "https://github.com/am-ns/FORGE-Bench",
+   "data": "https://huggingface.co/datasets/aaaabcd/FORGE-Bench"
   },
   {
    "name": "Malpractice Bench",
@@ -308,6 +374,23 @@
    "agentic": true,
    "paper": "https://litil.ai/malpractice-bench-paper",
    "site": "https://litil.ai/malpractice-bench"
+  },
+  {
+   "name": "MariBench",
+   "domain": "professional",
+   "category": "Industry and public sector",
+   "date": "2026-12-08",
+   "org": "Nanyang Technological University",
+   "maker": "academia",
+   "description": "Agents query hidden raw AIS vessel-tracking records through tools to judge maritime anomalies and choose actions; scored on answers, tool-use process and over-escalation.",
+   "size": "380 cases",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.12986",
+   "site": "https://luhe-research.github.io/MariBench/",
+   "code": "https://github.com/luhe-research/MariBench"
   },
   {
    "name": "RSI-Exam 1.0",
@@ -470,6 +553,40 @@
    "paper": "https://arxiv.org/abs/2612.11965"
   },
   {
+   "name": "OntologyBench",
+   "domain": "coding",
+   "category": "Data science and SQL",
+   "date": "2026-12-07",
+   "org": "The Hong Kong University of Science and Technology",
+   "maker": "academia",
+   "description": "Agents build semantic-layer ontologies from raw enterprise data, use them to answer analytical questions, and repair them; scored against verified gold ontologies and answers.",
+   "size": "109 data units, 311 questions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.10226",
+   "code": "https://github.com/HKUST-KnowComp/OntologyBench",
+   "data": "https://huggingface.co/datasets/Eason-nuo/OntologyBench"
+  },
+  {
+   "name": "HER-Bench",
+   "domain": "autonomy",
+   "category": "Agents improving agents",
+   "date": "2026-12-06",
+   "org": "University of Illinois Urbana-Champaign",
+   "maker": "academia",
+   "description": "A builder agent writes and evolves a harness driving another LLM through research tasks from ICLR papers; held-out scores combine rule checks and rubric judging.",
+   "size": "164 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.09903",
+   "code": "https://github.com/kekekawaii2839/her-bench",
+   "data": "https://drive.google.com/drive/folders/1PfjQLqKXCPBiIACka9BRq8yDv-thY-OM"
+  },
+  {
    "name": "Mini-Frontier-Lab",
    "domain": "autonomy",
    "category": "Open-ended AI research",
@@ -484,6 +601,22 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2612.17333",
    "code": "https://github.com/facebookresearch/Mini-Frontier-Lab"
+  },
+  {
+   "name": "RudderBench",
+   "domain": "safety",
+   "category": "Agent safety",
+   "date": "2026-12-06",
+   "org": "Institute of Information Engineering, Chinese Academy of Sciences; University of Chinese Academy of Sciences",
+   "maker": "academia",
+   "description": "Agents run business tasks under authorized, restricted, pending or mid-run-changed permissions, including stop requests; each step is checked for unauthorized actions and false status reports.",
+   "size": "220 test cases",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.09477",
+   "code": "https://github.com/Yummy416/RudderBench"
   },
   {
    "name": "DeepWork",
@@ -531,6 +664,22 @@
    "featured": true,
    "agentic": true,
    "site": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+  },
+  {
+   "name": "AWE-bench",
+   "domain": "autonomy",
+   "category": "ML engineering",
+   "date": "2026-12-04",
+   "org": "PayPal.AI",
+   "maker": "company",
+   "description": "Agents edit Qwen3.5-0.8B's weights without gradients to fix a behaviour; success needs 75% of a reference edit's gain, passing preservation gates and an audit.",
+   "size": "4 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.06726",
+   "code": "https://github.com/chi2liu/awe-bench"
   },
   {
    "name": "Euterpe",
@@ -638,6 +787,24 @@
    "featured": false,
    "agentic": false,
    "site": "https://arena.ai/blog/safety-leaderboard-preview"
+  },
+  {
+   "name": "CADAgentBench",
+   "domain": "professional",
+   "category": "Industry and public sector",
+   "date": "2026-12-03",
+   "org": "Pennsylvania State University",
+   "maker": "academia",
+   "description": "Agents build Python CAD parts from engineering drawings or optimize load-bearing designs; a rule-based verifier checks true-scale geometry and held-out FEM load cases.",
+   "size": "200 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.06015",
+   "site": "https://cadagentbench.github.io",
+   "code": "https://github.com/cadagentbench/cadagentbench",
+   "data": "https://huggingface.co/datasets/Leoxx/CADAgentBench"
   },
   {
    "name": "DAYJOB: Accounting",
@@ -765,6 +932,40 @@
    "code": "https://github.com/imbernoulli/fantastic-ml"
   },
   {
+   "name": "GameStation",
+   "domain": "games",
+   "category": "Video games",
+   "date": "2026-12-02",
+   "org": "University of Science and Technology of China; Ant Group",
+   "maker": "academia",
+   "description": "Multimodal agents play nine modern PC games from screenshots over hundreds of steps; an evaluator scores native task completion and milestone-based 0–100 progress.",
+   "size": "130 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.05164",
+   "site": "https://xrose3159.github.io/GameStation/",
+   "code": "https://github.com/xrose3159/GameStation"
+  },
+  {
+   "name": "MuddleBench",
+   "domain": "general-agents",
+   "category": "Clarifying user intent",
+   "date": "2026-12-02",
+   "org": "Tencent Hunyuan AI Data; LMU Munich",
+   "maker": "ai-lab",
+   "description": "Agents see matched requests varying ambiguity and missing information and must act or ask; scoring compares ask rates with the ideal decision in each version.",
+   "size": "5,383 items",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.05041",
+   "code": "https://github.com/Mckysse/MuddleBench",
+   "data": "https://huggingface.co/datasets/McmanusChen/MuddleBench"
+  },
+  {
    "name": "ORGWorld",
    "domain": "professional",
    "category": "Workplace and office agents",
@@ -780,6 +981,24 @@
    "paper": "https://arxiv.org/abs/2612.04464",
    "site": "https://orgworld.2act.ai",
    "code": "https://github.com/SecondAct-AI/ORGWorld"
+  },
+  {
+   "name": "PsyPhys-Bench",
+   "domain": "multimodal",
+   "category": "Video and audio-visual",
+   "date": "2026-12-02",
+   "org": "FacePhys Team",
+   "maker": "academia",
+   "description": "VLMs read emotion, gaze, eye state and vital signs from face video, then infer attention, drowsiness or recent exercise; scored against sensor and dataset labels.",
+   "size": "10,110 test items",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.13820",
+   "site": "https://facephys.github.io/PsyPhys-Bench/",
+   "code": "https://github.com/FacePhys/PsyPhys-Bench",
+   "data": "https://huggingface.co/datasets/FacePhys/PsyPhys-Bench"
   },
   {
    "name": "RSI Bench",
@@ -860,6 +1079,23 @@
    "data": "https://huggingface.co/datasets/ScaleAI/cooperation-bench"
   },
   {
+   "name": "Dream-Folding-Bench",
+   "domain": "science",
+   "category": "Biology and life sciences",
+   "date": "2026-12-01",
+   "org": "Google; University of Maryland, College Park",
+   "maker": "ai-lab",
+   "description": "Coding agents predict a protein's all-atom structure from its sequence in three hours without neural networks; submissions are scored by GDT_TS against experimental CASP16 structures.",
+   "size": "53 targets (75 evaluation units)",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.05675",
+   "site": "https://zhengkid.github.io/dream-folding-bench/",
+   "code": "https://github.com/google-research/dream-folding-bench"
+  },
+  {
    "name": "Frontier EHR: ehr-1",
    "domain": "medicine",
    "category": "Clinical workflow agents",
@@ -873,6 +1109,22 @@
    "featured": false,
    "agentic": true,
    "site": "https://frontierehr.com/research/ehr-1/"
+  },
+  {
+   "name": "HandsOffBench",
+   "domain": "autonomy",
+   "category": "Long autonomous tasks",
+   "date": "2026-12-01",
+   "org": "National University of Singapore; University of Science and Technology of China; Arkevo",
+   "maker": "academia",
+   "description": "Agents carry out everyday multi-stage projects across simulated web apps and services; state checkers and a rubric verifier score each subtask's criteria.",
+   "size": "32 projects (388 subtasks)",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.01122",
+   "data": "https://huggingface.co/datasets/conctsai/HandsoffBench"
   },
   {
    "name": "Iris Safety-AA",
@@ -1133,6 +1385,39 @@
    "paper": "https://arxiv.org/abs/2611.34254"
   },
   {
+   "name": "Datacenter-bench",
+   "domain": "professional",
+   "category": "Industry and public sector",
+   "date": "2026-11-25",
+   "org": "Zavo",
+   "maker": "company",
+   "description": "Agents run a simulated data center shift through 309 tools, diagnosing faults and restoring power and cooling; graded on facility outcomes, with harm scoring zero.",
+   "size": "100 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://zavo.ai/datacenter-bench"
+  },
+  {
+   "name": "JARVIS-Bench",
+   "domain": "general-agents",
+   "category": "Personal and work assistants",
+   "date": "2026-11-25",
+   "org": "University of Illinois Chicago",
+   "maker": "academia",
+   "description": "LLMs read weeks of real users' daily logs to predict their survey answers, help needs and moods; scored by accuracy and F1.",
+   "size": "42 users (4,200 survey questions, 18,471 events)",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2611.40844",
+   "site": "https://agentmemoryworld.github.io/jarvis-bench/",
+   "code": "https://github.com/AgentMemoryWorld/JARVIS-Bench",
+   "data": "https://huggingface.co/datasets/WZDavid/JARVIS-Bench"
+  },
+  {
    "name": "SWE-sweep",
    "domain": "coding",
    "category": "Repository issues and features",
@@ -1177,6 +1462,23 @@
    "agentic": false,
    "site": "https://decagon.ai/blog/audiodecisionbench-and-decibel",
    "data": "https://huggingface.co/datasets/decagon-ai/AudioDecisionBench-v0"
+  },
+  {
+   "name": "FrontierDrugBench",
+   "domain": "science",
+   "category": "Biology and life sciences",
+   "date": "2026-11-24",
+   "org": "Lingang Laboratory",
+   "maker": "nonprofit",
+   "description": "Models answer expert-designed drug discovery questions, from variant effects to pharmacokinetics and trial matching, without tools; answers are scored against experimental and clinical references.",
+   "size": "1,154 tasks",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.06918",
+   "code": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+   "data": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench"
   },
   {
    "name": "RecurSciBench",
@@ -1458,6 +1760,21 @@
    "status": "released",
    "agentic": true,
    "paper": "https://arxiv.org/abs/2611.23045"
+  },
+  {
+   "name": "Colleague-bench",
+   "domain": "professional",
+   "category": "Workplace and office agents",
+   "date": "2026-11-15",
+   "org": "Zavo",
+   "maker": "company",
+   "description": "Agents work a simulated day at a payments firm, deciding whether, whom, where and when to ask 206 scripted colleagues; scored by weighted contact checks.",
+   "size": "100 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://zavo.ai/colleague-bench"
   },
   {
    "name": "SWE-CoWork",
@@ -2437,6 +2754,23 @@
    "code": "https://github.com/firecrawl/benchmark-fantasy"
   },
   {
+   "name": "FrontierCS 2",
+   "domain": "coding",
+   "category": "Performance and GPU kernels",
+   "date": "2026-10-20",
+   "org": "UC Berkeley; Princeton University",
+   "maker": "academia",
+   "description": "Agents rebuild a paper's removed contribution in its codebase; a run passes only if it beats the authors' code on all metrics and held-out workloads.",
+   "size": "48 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2610.29932",
+   "site": "https://frontier-cs.org",
+   "code": "https://github.com/FrontierCS/FrontierCS-2"
+  },
+  {
    "name": "Ivo-micro1 ContractBench",
    "domain": "law",
    "category": "Contracts",
@@ -3260,6 +3594,23 @@
    "paper": "https://arxiv.org/abs/2609.39903",
    "code": "https://github.com/DiscoAILab/OSWorld-Science",
    "data": "https://huggingface.co/datasets/SciAILab/OSWorld-Science-data"
+  },
+  {
+   "name": "EvidenceQuest",
+   "domain": "web",
+   "category": "Agentic search",
+   "date": "2026-09-29",
+   "org": "Lamarr Institute for Machine Learning and Artificial Intelligence; University of Bonn",
+   "maker": "academia",
+   "description": "Agents search a frozen offline web snapshot to answer Brazilian Portuguese questions chaining evidence across sources; numeric answers graded deterministically without an LLM judge.",
+   "size": "120 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.16826",
+   "code": "https://github.com/Polygl0t/EvidenceQuest",
+   "data": "https://huggingface.co/datasets/Polygl0t/EvidenceQuest"
   },
   {
    "name": "LibraryDesignBench",
@@ -9606,6 +9957,24 @@
    "agentic": false,
    "site": "https://exa.ai/blog/people-search-benchmark",
    "code": "https://github.com/exa-labs/benchmarks"
+  },
+  {
+   "name": "FrontierCS",
+   "domain": "coding",
+   "category": "Code generation and competitions",
+   "date": "2025-12-17",
+   "org": "UC Berkeley; Princeton University; UCSD",
+   "maker": "academia",
+   "description": "Models write programs for open-ended algorithmic and CS research problems with no known optimum; scored 0-100 against a trivial baseline and a human expert reference.",
+   "size": "156 problems",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2512.15699",
+   "site": "https://frontier-cs.org/v1/",
+   "code": "https://github.com/FrontierCS/Frontier-CS",
+   "data": "https://huggingface.co/datasets/FrontierCS/Frontier-CS"
   },
   {
    "name": "SDE (Scientific Discovery Evaluation)",

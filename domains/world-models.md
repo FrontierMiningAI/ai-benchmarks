@@ -2,11 +2,11 @@
 
 Whether generated worlds and videos follow physics, and world models used to train or test agents.
 
-22 benchmarks (22 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=world-models)
+23 benchmarks (23 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=world-models)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Robot and driving world models](#robot-and-driving-world-models) (7) · [Physics in video generation](#physics-in-video-generation) (5) · [Physical reasoning in video](#physical-reasoning-in-video) (4) · [Interactive and 3D generation](#interactive-and-3d-generation) (3) · [Simulating agent actions](#simulating-agent-actions) (3)
+Sub-categories: [Robot and driving world models](#robot-and-driving-world-models) (7) · [Physics in video generation](#physics-in-video-generation) (6) · [Physical reasoning in video](#physical-reasoning-in-video) (4) · [Interactive and 3D generation](#interactive-and-3d-generation) (3) · [Simulating agent actions](#simulating-agent-actions) (3)
 
 ## Robot and driving world models
 
@@ -24,6 +24,7 @@ Sub-categories: [Robot and driving world models](#robot-and-driving-world-models
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **FORGE-Bench**<br><sub>🟢 open<br>Shanghai Jiao Tong University (academia) · 500 tasks</sub> | Dec&nbsp;8,&nbsp;2026 | Image-to-video models animate industrial scenes from a reference image and prompt; a VLM judge scores physics, geometry, industrial logic and three other axes. | [paper](https://arxiv.org/abs/2612.13637) · [code](https://github.com/am-ns/FORGE-Bench) · [data](https://huggingface.co/datasets/aaaabcd/FORGE-Bench) |
 | **PAI-Bench**<br><sub>🟢 open<br>Georgia Tech; Carnegie Mellon University (academia) · 2808</sub> | Dec&nbsp;1,&nbsp;2025 | 2,808 real-world cases test video generators and video-understanding models on physical plausibility in robotics, driving and physics; VQA-based and quality scores. | [paper](https://arxiv.org/abs/2512.01989) · [code](https://github.com/SHI-Labs/physical-ai-bench) · [site](https://research.nvidia.com/labs/cosmos-lab/pbench/) |
 | **VBench-2.0**<br><sub>🟢 open<br>Shanghai AI Laboratory; Nanyang Technological University (nonprofit)</sub> | Mar&nbsp;27,&nbsp;2025 | Extends VBench to physics, commonsense, human fidelity, controllability and creativity, scoring generated videos with VLM- and LLM-based evaluators. | [paper](https://arxiv.org/abs/2503.21755) · [code](https://github.com/Vchitect/VBench) · [site](https://vchitect.github.io/VBench-2.0-project/) |
 | **VideoPhy-2**<br><sub>🟢 open<br>UCLA; Google Research (academia)</sub> | Mar&nbsp;9,&nbsp;2025 | Text-to-video models render action-centric prompts; human and automatic raters score semantic adherence and physical commonsense, including rule violations. | [paper](https://arxiv.org/abs/2503.06800) · [code](https://github.com/Hritikbansal/videophy) · [data](https://huggingface.co/datasets/videophysics/videophy2_test) · [site](https://videophy2.github.io/) |

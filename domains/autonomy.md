@@ -2,11 +2,11 @@
 
 How long a task an agent finishes on its own, and machine-learning research and engineering.
 
-57 benchmarks (35 open, 14 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
+60 benchmarks (38 open, 14 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Open-ended AI research](#open-ended-ai-research) (22) · [Agents improving agents](#agents-improving-agents) (8) · [Paper replication](#paper-replication) (7) · [Running a business](#running-a-business) (6) · [Exploration and continual learning](#exploration-and-continual-learning) (5) · [Long autonomous tasks](#long-autonomous-tasks) (5) · [ML engineering](#ml-engineering) (4)
+Sub-categories: [Open-ended AI research](#open-ended-ai-research) (22) · [Agents improving agents](#agents-improving-agents) (9) · [Paper replication](#paper-replication) (7) · [Long autonomous tasks](#long-autonomous-tasks) (6) · [Running a business](#running-a-business) (6) · [Exploration and continual learning](#exploration-and-continual-learning) (5) · [ML engineering](#ml-engineering) (5)
 
 ## Open-ended AI research
 
@@ -39,6 +39,7 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (22) · [Agent
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **HER-Bench**<br><sub>🟢 open · 🤖 agent<br>University of Illinois Urbana-Champaign (academia) · 164 tasks</sub> | Dec&nbsp;6,&nbsp;2026 | A builder agent writes and evolves a harness driving another LLM through research tasks from ICLR papers; held-out scores combine rule checks and rubric judging. | [paper](https://arxiv.org/abs/2612.09903) · [code](https://github.com/kekekawaii2839/her-bench) · [data](https://drive.google.com/drive/folders/1PfjQLqKXCPBiIACka9BRq8yDv-thY-OM) |
 | **RecurSciBench**<br><sub>🟡 partial · 🤖 agent<br>Computer Network Information Center, Chinese Academy of Sciences; Baidu (academia)</sub> | Nov&nbsp;24,&nbsp;2026 | Measures recursive self-improvement of research agents on auto-built data-driven science tasks by comparing initial and evolved systems on held-out tasks. | [paper](https://arxiv.org/abs/2611.32508) · [site](https://www.scihorizon.cn/SelfEvolution) |
 | **CoEvoBench**<br><sub>🟢 open · 🤖 agent<br>Alibaba Group; Zhejiang University; Shanghai Jiao Tong University (AI lab)</sub> | Nov&nbsp;20,&nbsp;2026 | LLM researchers co-evolve a target agent's model and harness within 24 hours across five agentic domains; the submitted pair is scored on held-out tasks. | [paper](https://arxiv.org/abs/2611.27116) · [code](https://github.com/AlibabaResearch/CoEvoBench) |
 | **DuetBench-2**<br><sub>🔒 closed · 🤖 agent<br>Decagon (company)</sub> | Sep&nbsp;9,&nbsp;2026 | Harder diagnose-build-validate tasks plus production impact and retention of an agent's own improvements; pass rates and outcome metrics. | [site](https://decagon.ai/blog/duetbench-2) |
@@ -59,6 +60,17 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (22) · [Agent
 | **Paper2CodeBench**<br><sub>🟢 open<br>KAIST (academia)</sub> | Apr&nbsp;24,&nbsp;2025 | Generate complete code repositories from machine learning papers; outputs judged by model-based reference comparison and by the papers' authors. | [paper](https://arxiv.org/abs/2504.17192) · [code](https://github.com/going-doer/Paper2Code) |
 | **PaperBench** ★<br><sub>🟢 open · 🤖 agent<br>OpenAI (AI lab) · 20 papers</sub> | Apr&nbsp;2,&nbsp;2025 | Agents replicate ICML 2024 papers from scratch, writing and running code; an LLM judge grades against author-approved hierarchical rubrics. | [paper](https://arxiv.org/abs/2504.01848) · [code](https://github.com/openai/frontier-evals/tree/main/project/paperbench) · [data](https://huggingface.co/datasets/josancamon/paperbench) · [site](https://openai.com/index/paperbench/) |
 | **SciReplicate-Bench**<br><sub>🟢 open · 🤖 agent<br>King's College London; The Alan Turing Institute (academia) · 100 tasks</sub> | Mar&nbsp;31,&nbsp;2025 | Agents reproduce algorithms described in recent NLP papers as code; scored by test-case execution accuracy and reasoning-graph similarity. | [paper](https://arxiv.org/abs/2504.00255) · [code](https://github.com/xyzCS/SciReplicate-Bench) |
+
+## Long autonomous tasks
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **HandsOffBench**<br><sub>🟢 open · 🤖 agent<br>National University of Singapore; University of Science and Technology of China; Arkevo (academia) · 32 projects (388 subtasks)</sub> | Dec&nbsp;1,&nbsp;2026 | Agents carry out everyday multi-stage projects across simulated web apps and services; state checkers and a rubric verifier score each subtask's criteria. | [paper](https://arxiv.org/abs/2612.01122) · [data](https://huggingface.co/datasets/conctsai/HandsoffBench) |
+| **OpenWorldEngineer (OWE-Bench)**<br><sub>🟢 open · 🤖 agent<br>Mercor (company) · 26</sub> | Nov&nbsp;23,&nbsp;2026 | Agents complete long-horizon engineering projects in ML systems, CAD, aerospace and forecasting; outputs checked by deterministic verifiers. | [paper](https://arxiv.org/abs/2611.30017) · [code](https://github.com/Mercor-Intelligence/OpenWorldEngineer) · [data](https://huggingface.co/datasets/mercor/OpenWorldEngineer) · [site](https://openworldengineer.mercor.com) |
+| **Terminal-Bench Challenges**<br><sub>🟢 open · 🤖 agent<br>Laude Institute; Stanford University (nonprofit) · 3</sub> | Jun&nbsp;18,&nbsp;2026 | Agent autonomously builds a large project (faster rustc, tiny inference engine, headless WebGL renderer) with no limits; graded on correctness and performance. | [code](https://github.com/harbor-framework/terminal-bench-challenges) · [site](https://www.tbench.ai/benchmarks/terminal-bench-challenges) |
+| **RepliBench**<br><sub>🔒 closed · 🤖 agent<br>UK AI Security Institute (nonprofit) · 86 tasks</sub> | Apr&nbsp;21,&nbsp;2025 | Task families testing components of autonomous replication: obtaining resources, exfiltrating weights, replicating onto compute and persisting. | [paper](https://arxiv.org/abs/2504.18565) · [site](https://www.aisi.gov.uk/blog/replibench-measuring-autonomous-replication-capabilities-in-ai-systems) |
+| **HCAST** ★<br><sub>🟡 partial · 🤖 agent<br>METR (nonprofit) · 189 tasks</sub> | Mar&nbsp;21,&nbsp;2025 | Human-calibrated autonomy tasks in ML engineering, cybersecurity, software engineering and reasoning, each with expert completion times; agents scored on success. | [paper](https://arxiv.org/abs/2503.17354) · [code](https://github.com/METR/hcast-public) |
+| **METR Time Horizon** ★<br><sub>🟡 partial · 🤖 agent<br>METR (nonprofit) · 228 tasks (v1.1)</sub> | Mar&nbsp;18,&nbsp;2025 | Fits model success against human completion time on software, ML and cyber tasks to report the task length solved at 50% reliability. | [paper](https://arxiv.org/abs/2503.14499) · [code](https://github.com/METR/eval-analysis-public) · [site](https://metr.org/time-horizons/) |
 
 ## Running a business
 
@@ -81,20 +93,11 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (22) · [Agent
 | **Continual Learning Bench**<br><sub>🟢 open · 🤖 agent<br>UC Berkeley; University of Wisconsin-Madison; Snorkel AI (academia) · 301</sub> | May&nbsp;4,&nbsp;2026 | Agent works through sequences of related stateful tasks; scored by normalised reward and its gain over the same setup without memory. | [code](https://github.com/pgasawa/continual-learning-bench) · [site](https://snorkel.ai/leaderboard/continual-learning-bench/) |
 | **UltraHorizon**<br><sub>🟢 open · 🤖 agent<br>Sun Yat-sen University; Tsinghua University; Nanyang Technological University (academia)</sub> | Sep&nbsp;26,&nbsp;2025 | Partially observable exploration environments where agents must uncover hidden rules over very long trajectories with many tool calls. | [paper](https://arxiv.org/abs/2509.21766) · [code](https://github.com/StarDewXXX/UltraHorizon) |
 
-## Long autonomous tasks
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **OpenWorldEngineer (OWE-Bench)**<br><sub>🟢 open · 🤖 agent<br>Mercor (company) · 26</sub> | Nov&nbsp;23,&nbsp;2026 | Agents complete long-horizon engineering projects in ML systems, CAD, aerospace and forecasting; outputs checked by deterministic verifiers. | [paper](https://arxiv.org/abs/2611.30017) · [code](https://github.com/Mercor-Intelligence/OpenWorldEngineer) · [data](https://huggingface.co/datasets/mercor/OpenWorldEngineer) · [site](https://openworldengineer.mercor.com) |
-| **Terminal-Bench Challenges**<br><sub>🟢 open · 🤖 agent<br>Laude Institute; Stanford University (nonprofit) · 3</sub> | Jun&nbsp;18,&nbsp;2026 | Agent autonomously builds a large project (faster rustc, tiny inference engine, headless WebGL renderer) with no limits; graded on correctness and performance. | [code](https://github.com/harbor-framework/terminal-bench-challenges) · [site](https://www.tbench.ai/benchmarks/terminal-bench-challenges) |
-| **RepliBench**<br><sub>🔒 closed · 🤖 agent<br>UK AI Security Institute (nonprofit) · 86 tasks</sub> | Apr&nbsp;21,&nbsp;2025 | Task families testing components of autonomous replication: obtaining resources, exfiltrating weights, replicating onto compute and persisting. | [paper](https://arxiv.org/abs/2504.18565) · [site](https://www.aisi.gov.uk/blog/replibench-measuring-autonomous-replication-capabilities-in-ai-systems) |
-| **HCAST** ★<br><sub>🟡 partial · 🤖 agent<br>METR (nonprofit) · 189 tasks</sub> | Mar&nbsp;21,&nbsp;2025 | Human-calibrated autonomy tasks in ML engineering, cybersecurity, software engineering and reasoning, each with expert completion times; agents scored on success. | [paper](https://arxiv.org/abs/2503.17354) · [code](https://github.com/METR/hcast-public) |
-| **METR Time Horizon** ★<br><sub>🟡 partial · 🤖 agent<br>METR (nonprofit) · 228 tasks (v1.1)</sub> | Mar&nbsp;18,&nbsp;2025 | Fits model success against human completion time on software, ML and cyber tasks to report the task length solved at 50% reliability. | [paper](https://arxiv.org/abs/2503.14499) · [code](https://github.com/METR/eval-analysis-public) · [site](https://metr.org/time-horizons/) |
-
 ## ML engineering
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **AWE-bench**<br><sub>🟢 open · 🤖 agent<br>PayPal.AI (company) · 4 tasks</sub> | Dec&nbsp;4,&nbsp;2026 | Agents edit Qwen3.5-0.8B's weights without gradients to fix a behaviour; success needs 75% of a reference edit's gain, passing preservation gates and an audit. | [paper](https://arxiv.org/abs/2612.06726) · [code](https://github.com/chi2liu/awe-bench) |
 | **WeirdML v3** ★<br><sub>🟢 open · 🤖 agent<br>Norwegian Defence Research Establishment (nonprofit) · 11</sub> | Sep&nbsp;2026 | Agents solve hand-made machine-learning tasks with unfamiliar data and limited feedback, scored on best-so-far performance across token budgets. | [site](https://htihle.github.io/weirdml.html) |
 | **AutoLab**<br><sub>🟢 open · 🤖 agent<br>Multi-institution (academia) · 36 tasks</sub> | Jun&nbsp;3,&nbsp;2026 | Long-horizon closed-loop tasks in system optimization, puzzles, model development and CUDA kernels; scored by measured improvement after repeated experimentation. | [paper](https://arxiv.org/abs/2606.05080) · [code](https://github.com/autolabhq/autolab) |
 | **MLE-Dojo**<br><sub>🟢 open · 🤖 agent<br>Georgia Institute of Technology; Stanford University (academia) · 200+ tasks</sub> | May&nbsp;12,&nbsp;2025 | Gym-style interactive environments built on Kaggle challenges for iterative ML engineering; agents scored relative to human leaderboards. | [paper](https://arxiv.org/abs/2505.07782) · [code](https://github.com/MLE-Dojo/MLE-Dojo) |

@@ -2,17 +2,18 @@
 
 General assistants, suites spanning many environments, and agents working together.
 
-43 benchmarks (32 open, 5 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=general-agents)
+45 benchmarks (34 open, 5 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=general-agents)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (10) · [General assistants](#general-assistants) (9) · [Multi-agent collaboration](#multi-agent-collaboration) (8) · [Indexes and suites](#indexes-and-suites) (5) · [Clarifying user intent](#clarifying-user-intent) (4) · [Negotiation and social reasoning](#negotiation-and-social-reasoning) (4) · [Trace and failure analysis](#trace-and-failure-analysis) (3)
+Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (11) · [General assistants](#general-assistants) (9) · [Multi-agent collaboration](#multi-agent-collaboration) (8) · [Clarifying user intent](#clarifying-user-intent) (5) · [Indexes and suites](#indexes-and-suites) (5) · [Negotiation and social reasoning](#negotiation-and-social-reasoning) (4) · [Trace and failure analysis](#trace-and-failure-analysis) (3)
 
 ## Personal and work assistants
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **PSIVal**<br><sub>🔒 closed · 🤖 agent<br>Meta Superintelligence Labs (AI lab) · 37 scenarios</sub> | Dec&nbsp;11,&nbsp;2026 | Personal agents pursue a person's goals across simulated weeks or months of life events; scored by pass rate over five rollouts per scenario. | [site](https://research.meta.ai/blog/psival) |
+| **JARVIS-Bench**<br><sub>🟢 open<br>University of Illinois Chicago (academia) · 42 users (4,200 survey questions, 18,471 events)</sub> | Nov&nbsp;25,&nbsp;2026 | LLMs read weeks of real users' daily logs to predict their survey answers, help needs and moods; scored by accuracy and F1. | [paper](https://arxiv.org/abs/2611.40844) · [code](https://github.com/AgentMemoryWorld/JARVIS-Bench) · [data](https://huggingface.co/datasets/WZDavid/JARVIS-Bench) · [site](https://agentmemoryworld.github.io/jarvis-bench/) |
 | **InfoOrgBench**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 150</sub> | Nov&nbsp;7,&nbsp;2026 | Agents organise scattered records into the folder hierarchy their sources imply; record retention and per-level hierarchy match, no LLM judge. | [paper](https://arxiv.org/abs/2611.10600) · [code](https://github.com/microsoft/InfoOrgBench) |
 | **PersonalAgentBench**<br><sub>🔒 closed · 🤖 agent<br>micro1 (company)</sub> | Oct&nbsp;6,&nbsp;2026 | Personal AI agents do everyday tasks on connected accounts; experts score each run on completion and whether its actions could be trusted. | [site](https://www.micro1.ai/benchmarks/personal-agent-bench) |
 | **Claw-Eval-Live**<br><sub>🟢 open · 🤖 agent<br>Chinese University of Hong Kong (academia) · 105 tasks</sub> | Apr&nbsp;30,&nbsp;2026 | Refreshable workflow-agent benchmark built from public demand signals, released as time-stamped snapshots of business-service and workspace tasks. | [paper](https://arxiv.org/abs/2604.28139) · [code](https://github.com/Claw-Eval-Live/Claw-Eval-Live) |
@@ -50,6 +51,16 @@ Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (1
 | **Collab-Overcooked**<br><sub>🟢 open · 🤖 agent<br>Beijing University of Posts and Telecommunications (academia) · 30 tasks</sub> | Feb&nbsp;27,&nbsp;2025 | Overcooked-AI kitchen tasks where two LLM agents must communicate and coordinate, with process-oriented collaboration metrics. | [paper](https://arxiv.org/abs/2502.20073) · [code](https://github.com/YusaeMeow/Collab-Overcooked) |
 | **REALM-Bench**<br><sub>🟢 open · 🤖 agent<br>Stanford University (academia) · 14 problems</sub> | Feb&nbsp;26,&nbsp;2025 | Real-world planning and scheduling problems with inter-agent dependencies and disruptions, for single LLMs and multi-agent systems. | [paper](https://arxiv.org/abs/2502.18836) · [code](https://github.com/genglongling/REALM-Bench) · [data](https://huggingface.co/datasets/GloriaGeng/REALM-Bench) |
 
+## Clarifying user intent
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **MuddleBench**<br><sub>🟢 open · 🤖 agent<br>Tencent Hunyuan AI Data; LMU Munich (AI lab) · 5,383 items</sub> | Dec&nbsp;2,&nbsp;2026 | Agents see matched requests varying ambiguity and missing information and must act or ask; scoring compares ask rates with the ideal decision in each version. | [paper](https://arxiv.org/abs/2612.05041) · [code](https://github.com/Mckysse/MuddleBench) · [data](https://huggingface.co/datasets/McmanusChen/MuddleBench) |
+| **HiL-Bench** ★<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 300</sub> | Mar&nbsp;2026 | Agent solves SWE and text-to-SQL tasks with hidden blockers, deciding when to ask a human; scored by ask-F1 and Pass@3. | [code](https://github.com/hilbenchauthors/hil-bench) · [data](https://huggingface.co/datasets/ScaleAI/hil-bench) · [site](https://labs.scale.com/leaderboard/hil) |
+| **Implicit Intelligence**<br><sub>🔒 closed · 🤖 agent<br>Labelbox (company) · 205 scenarios</sub> | Feb&nbsp;23,&nbsp;2026 | Agents handle deliberately underspecified requests whose unstated accessibility, privacy, risk and context requirements must be inferred; scored on scenario pass rate. | [paper](https://arxiv.org/abs/2602.20424) · [site](https://labelbox.com/leaderboards/implicit-intelligence/) |
+| **LHAW (Long-Horizon Augmented Workflows)**<br><sub>🟢 open · 🤖 agent<br>Scale AI (company) · 285</sub> | Feb&nbsp;12,&nbsp;2026 | Agent runs deliberately underspecified long-horizon tasks, optionally asking a simulated user for clarification; scored by Pass@3 and checkpoint progress. | [paper](https://arxiv.org/abs/2602.10525) · [data](https://huggingface.co/datasets/ScaleAI/lhaw) · [site](https://labs.scale.com/blog/LHAW) |
+| **UserBench**<br><sub>🟢 open · 🤖 agent<br>Salesforce AI Research; UIUC (AI lab)</sub> | Jul&nbsp;29,&nbsp;2025 | Simulated users reveal underspecified preferences gradually; agents must clarify intent and use tools to choose options that fit them. | [paper](https://arxiv.org/abs/2507.22034) · [code](https://github.com/SalesforceAIResearch/UserBench) |
+
 ## Indexes and suites
 
 | Benchmark | Released | What it tests | Links |
@@ -59,15 +70,6 @@ Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (1
 | **Harbor-Index**<br><sub>🟢 open · 🤖 agent<br>Laude Institute; Stanford University (nonprofit) · 82</sub> | Jun&nbsp;29,&nbsp;2026 | Agent solves 82 hard tasks distilled from 29 benchmarks (HLE, SWE-bench, ARC-AGI-2, Gaia2...) run through Harbor; scored by pass rate and cost. | [data](https://hub.harborframework.com/datasets/harbor-index/harbor-index-1.0) · [site](https://www.tbench.ai/news/harbor-index) |
 | **Exgentic (General Agent Evaluation)**<br><sub>🟢 open · 🤖 agent<br>IBM Research (AI lab)</sub> | Feb&nbsp;26,&nbsp;2026 | Unified protocol and harness that runs general-purpose agent architectures across six benchmarks without domain-specific adaptation; open leaderboard. | [paper](https://arxiv.org/abs/2602.22953) · [code](https://github.com/Exgentic/exgentic) · [data](https://huggingface.co/datasets/Exgentic/results) · [site](https://www.exgentic.ai/) |
 | **General AgentBench**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University (academia)</sub> | Feb&nbsp;22,&nbsp;2026 | Unified search, coding, reasoning and tool-use tasks for general agents, used to study sequential and parallel test-time scaling. | [paper](https://arxiv.org/abs/2602.18998) · [code](https://github.com/cxcscmu/General-AgentBench) |
-
-## Clarifying user intent
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **HiL-Bench** ★<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 300</sub> | Mar&nbsp;2026 | Agent solves SWE and text-to-SQL tasks with hidden blockers, deciding when to ask a human; scored by ask-F1 and Pass@3. | [code](https://github.com/hilbenchauthors/hil-bench) · [data](https://huggingface.co/datasets/ScaleAI/hil-bench) · [site](https://labs.scale.com/leaderboard/hil) |
-| **Implicit Intelligence**<br><sub>🔒 closed · 🤖 agent<br>Labelbox (company) · 205 scenarios</sub> | Feb&nbsp;23,&nbsp;2026 | Agents handle deliberately underspecified requests whose unstated accessibility, privacy, risk and context requirements must be inferred; scored on scenario pass rate. | [paper](https://arxiv.org/abs/2602.20424) · [site](https://labelbox.com/leaderboards/implicit-intelligence/) |
-| **LHAW (Long-Horizon Augmented Workflows)**<br><sub>🟢 open · 🤖 agent<br>Scale AI (company) · 285</sub> | Feb&nbsp;12,&nbsp;2026 | Agent runs deliberately underspecified long-horizon tasks, optionally asking a simulated user for clarification; scored by Pass@3 and checkpoint progress. | [paper](https://arxiv.org/abs/2602.10525) · [data](https://huggingface.co/datasets/ScaleAI/lhaw) · [site](https://labs.scale.com/blog/LHAW) |
-| **UserBench**<br><sub>🟢 open · 🤖 agent<br>Salesforce AI Research; UIUC (AI lab)</sub> | Jul&nbsp;29,&nbsp;2025 | Simulated users reveal underspecified preferences gradually; agents must clarify intent and use tools to choose options that fit them. | [paper](https://arxiv.org/abs/2507.22034) · [code](https://github.com/SalesforceAIResearch/UserBench) |
 
 ## Negotiation and social reasoning
 
