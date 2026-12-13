@@ -1,5 +1,22 @@
 [
   {
+    "name": "FORGE-Bench",
+    "domain": "world-models",
+    "category": "Physics in video generation",
+    "date": "2026-12-08",
+    "org": "Shanghai Jiao Tong University",
+    "maker": "academia",
+    "description": "Image-to-video models animate industrial scenes from a reference image and prompt; a VLM judge scores physics, geometry, industrial logic and three other axes.",
+    "size": "500 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.13637",
+    "code": "https://github.com/am-ns/FORGE-Bench",
+    "data": "https://huggingface.co/datasets/aaaabcd/FORGE-Bench"
+  },
+  {
     "name": "GlobeBench",
     "domain": "world-models",
     "category": "Simulating agent actions",

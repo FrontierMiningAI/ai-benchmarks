@@ -1,5 +1,22 @@
 [
   {
+    "name": "EvidenceQuest",
+    "domain": "web",
+    "category": "Agentic search",
+    "date": "2026-09-29",
+    "org": "Lamarr Institute for Machine Learning and Artificial Intelligence; University of Bonn",
+    "maker": "academia",
+    "description": "Agents search a frozen offline web snapshot to answer Brazilian Portuguese questions chaining evidence across sources; numeric answers graded deterministically without an LLM judge.",
+    "size": "120 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.16826",
+    "code": "https://github.com/Polygl0t/EvidenceQuest",
+    "data": "https://huggingface.co/datasets/Polygl0t/EvidenceQuest"
+  },
+  {
     "name": "LiveQA (You.com)",
     "domain": "web",
     "category": "Agentic search",

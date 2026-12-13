@@ -1,5 +1,22 @@
 [
   {
+    "name": "GameStation",
+    "domain": "games",
+    "category": "Video games",
+    "date": "2026-12-02",
+    "org": "University of Science and Technology of China; Ant Group",
+    "maker": "academia",
+    "description": "Multimodal agents play nine modern PC games from screenshots over hundreds of steps; an evaluator scores native task completion and milestone-based 0–100 progress.",
+    "size": "130 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.05164",
+    "site": "https://xrose3159.github.io/GameStation/",
+    "code": "https://github.com/xrose3159/GameStation"
+  },
+  {
     "name": "RollerCoasterTycoonBench",
     "domain": "games",
     "category": "Building and management simulations",

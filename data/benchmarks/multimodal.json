@@ -1,5 +1,23 @@
 [
   {
+    "name": "PsyPhys-Bench",
+    "domain": "multimodal",
+    "category": "Video and audio-visual",
+    "date": "2026-12-02",
+    "org": "FacePhys Team",
+    "maker": "academia",
+    "description": "VLMs read emotion, gaze, eye state and vital signs from face video, then infer attention, drowsiness or recent exercise; scored against sensor and dataset labels.",
+    "size": "10,110 test items",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.13820",
+    "site": "https://facephys.github.io/PsyPhys-Bench/",
+    "code": "https://github.com/FacePhys/PsyPhys-Bench",
+    "data": "https://huggingface.co/datasets/FacePhys/PsyPhys-Bench"
+  },
+  {
     "name": "TWMI-Bench",
     "domain": "multimodal",
     "category": "General image understanding",

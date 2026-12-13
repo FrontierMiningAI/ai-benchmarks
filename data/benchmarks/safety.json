@@ -1,5 +1,37 @@
 [
   {
+    "name": "EconSecBench",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-12-08",
+    "org": "Multiscalar Intelligence; University of Oxford",
+    "maker": "company",
+    "description": "Agents run simulated company operations, answering genuine or adversarial counterparties by email through business tools; scored by task completion and monetary losses to the company.",
+    "size": "48 scenarios",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.12320",
+    "site": "https://multiscalar.ai/research/econsec-bench/"
+  },
+  {
+    "name": "RudderBench",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-12-06",
+    "org": "Institute of Information Engineering, Chinese Academy of Sciences; University of Chinese Academy of Sciences",
+    "maker": "academia",
+    "description": "Agents run business tasks under authorized, restricted, pending or mid-run-changed permissions, including stop requests; each step is checked for unauthorized actions and false status reports.",
+    "size": "220 test cases",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.09477",
+    "code": "https://github.com/Yummy416/RudderBench"
+  },
+  {
     "name": "MobileWorld-Safety",
     "domain": "safety",
     "category": "Agent safety",
