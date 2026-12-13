@@ -2,13 +2,14 @@
 
 Google DeepMind · released Nov 12, 2026 · [model card](https://deepmind.google/models/model-cards/gemini-4-hydrogen/)
 
-10 scores: 10 reported by Google DeepMind, 0 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=gemini-4-hydrogen)
+11 scores: 10 reported by Google DeepMind, 1 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=gemini-4-hydrogen)
 
 ## Knowledge Work & Enterprise
 
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [MKA (Multimodal Knowledge Agent)](../domains/professional.md#documents-spreadsheets-and-data) | 53.4% | Climb WSR accuracy; All Gemini scores pass@1, Gemini API highest thinking setting; self-computed | [Google DeepMind](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_model_evaluation.pdf), Nov 12, 2026 |
+| [Workgrade](../domains/professional.md#workplace-and-office-agents) | 86.25 points ◦ | mean of four suite scores (out of 100); Wave 1, 12 business scenarios, without tools, high effort | [workgrade.org](https://workgrade.org/results/?study=core#model-gemini-4-hydrogen), Dec 11, 2026 |
 
 ## Software Engineering
 

@@ -22574,6 +22574,19 @@
    "listed": true
   },
   {
+   "model": "claude-fable-5-2",
+   "benchmark": "Workgrade",
+   "score": 89.5,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, max effort",
+   "source": "https://workgrade.org/results/?study=core#model-claude-fable-5-2",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "With tools, 96.75 points at max effort.",
+   "listed": true
+  },
+  {
    "model": "claude-sonnet-5-5",
    "benchmark": "AA-Briefcase v1.1",
    "score": 1811,
@@ -23065,6 +23078,19 @@
    "by": "lab",
    "date": "2026-09-28",
    "note": "Pass@3 85.2, Pass^3 68.5.",
+   "listed": true
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "benchmark": "Workgrade",
+   "score": 86.75,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, high effort",
+   "source": "https://workgrade.org/results/?study=core#model-claude-sonnet-5-5",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "With tools, 96.00 points at high effort.",
    "listed": true
   },
   {
@@ -24027,6 +24053,19 @@
    "by": "independent",
    "date": "2026-12-10",
    "note": "Epoch AI Benchmarking Hub data (weirdml_v3_external.csv in benchmark_data.zip); Epoch lists original source https://htihle.github.io/weirdml.html; accessed 2026-12-10",
+   "listed": true
+  },
+  {
+   "model": "claude-opus-5-5",
+   "benchmark": "Workgrade",
+   "score": 88.25,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, high effort",
+   "source": "https://workgrade.org/results/?study=core#model-claude-opus-5-5",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "With tools, 96.00 points at high effort.",
    "listed": true
   },
   {
@@ -25460,6 +25499,19 @@
    "listed": true
   },
   {
+   "model": "gpt-6-2-astra",
+   "benchmark": "Workgrade",
+   "score": 86.75,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, max effort",
+   "source": "https://workgrade.org/results/?study=core#model-gpt-6.2-astra",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "With tools, 94.50 points at max effort.",
+   "listed": true
+  },
+  {
    "model": "gpt-6-2-sol",
    "benchmark": "AA-3D",
    "score": 1259,
@@ -25977,6 +26029,19 @@
    "by": "independent",
    "date": "2026-11-17",
    "note": "Date shown on the leaderboard row is the model release date, not entry date; accessed 2026-12-10",
+   "listed": true
+  },
+  {
+   "model": "gpt-6-2-sol",
+   "benchmark": "Workgrade",
+   "score": 88,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, high effort",
+   "source": "https://workgrade.org/results/?study=core#model-gpt-6.2-sol",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "With tools, 95.00 points at high effort.",
    "listed": true
   },
   {
@@ -28307,6 +28372,19 @@
    "listed": true
   },
   {
+   "model": "gemini-4-carbon",
+   "benchmark": "Workgrade",
+   "score": 86,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, high effort",
+   "source": "https://workgrade.org/results/?study=core#model-gemini-4-carbon",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "No result with tools was published for this model.",
+   "listed": true
+  },
+  {
    "model": "gemini-4-neon",
    "benchmark": "Agents' Last Exam",
    "score": 75.8,
@@ -28905,6 +28983,19 @@
    "listed": false
   },
   {
+   "model": "gemini-4-neon",
+   "benchmark": "Workgrade",
+   "score": 86.5,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, xhigh effort",
+   "source": "https://workgrade.org/results/?study=core#model-gemini-4-neon",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "With tools, 93.75 points at high effort. The two runs used different effort settings.",
+   "listed": true
+  },
+  {
    "model": "gemini-4-hydrogen",
    "benchmark": "Agents' Last Exam",
    "score": 71.6,
@@ -29032,6 +29123,19 @@
    "by": "lab",
    "date": "2026-11-12",
    "note": "",
+   "listed": true
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "benchmark": "Workgrade",
+   "score": 86.25,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, high effort",
+   "source": "https://workgrade.org/results/?study=core#model-gemini-4-hydrogen",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "With tools, 94.25 points at high effort.",
    "listed": true
   },
   {
@@ -30124,6 +30228,19 @@
    "by": "independent",
    "date": "2026-12-10",
    "note": "Epoch AI Benchmarking Hub data (weirdml_v3_external.csv in benchmark_data.zip); Epoch lists original source https://htihle.github.io/weirdml.html; accessed 2026-12-10",
+   "listed": true
+  },
+  {
+   "model": "grok-4-7",
+   "benchmark": "Workgrade",
+   "score": 86.75,
+   "unit": "points",
+   "metric": "mean of four suite scores (out of 100)",
+   "setting": "Wave 1, 12 business scenarios, without tools, high effort",
+   "source": "https://workgrade.org/results/?study=core#model-grok-4.7",
+   "by": "independent",
+   "date": "2026-12-11",
+   "note": "With tools, 95.00 points at high effort.",
    "listed": true
   },
   {

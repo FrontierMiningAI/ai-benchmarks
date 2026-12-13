@@ -2,7 +2,7 @@
 
 Anthropic · released Nov 9, 2026 · [model card](https://www.anthropic.com/news/claude-fable-and-mythos-5-2) · the lab's flagship
 
-64 scores: 30 reported by Anthropic, 34 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=claude-fable-5-2)
+65 scores: 30 reported by Anthropic, 35 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=claude-fable-5-2)
 
 ## Knowledge Work & Enterprise
 
@@ -15,6 +15,7 @@ Anthropic · released Nov 9, 2026 · [model card](https://www.anthropic.com/news
 | [OfficeQA Pro](../domains/professional.md#documents-spreadsheets-and-data) | 72.9% | accuracy; 133-question hard subset, max effort, mean of 5 runs | [Anthropic](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf), Nov 9, 2026 |
 | [Remote Labor Index](../domains/professional.md#cross-occupation-expert-work) | 41.3% | automation rate; high effort, 200k context, run by Scale AI (99 of 240 projects) | [Anthropic](https://www.anthropic.com/news/claude-fable-and-mythos-5-2), Nov 9, 2026 |
 | [Remote Labor Index](../domains/professional.md#cross-occupation-expert-work) | 41.25% ◦ | automation rate | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
+| [Workgrade](../domains/professional.md#workplace-and-office-agents) | 89.5 points ◦ | mean of four suite scores (out of 100); Wave 1, 12 business scenarios, without tools, max effort | [workgrade.org](https://workgrade.org/results/?study=core#model-claude-fable-5-2), Dec 11, 2026 |
 
 ## Law
 

@@ -2,7 +2,7 @@
 
 Anthropic · released Sep 22, 2026 · [model card](https://www.anthropic.com/news/claude-opus-5-5)
 
-74 scores: 37 reported by Anthropic, 37 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=claude-opus-5-5)
+75 scores: 37 reported by Anthropic, 38 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=claude-opus-5-5)
 
 ## Knowledge Work & Enterprise
 
@@ -14,6 +14,7 @@ Anthropic · released Sep 22, 2026 · [model card](https://www.anthropic.com/new
 | [OfficeQA](../domains/professional.md#documents-spreadsheets-and-data) | 78.9% | accuracy; max effort, mean of 5 runs | [Anthropic](https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf), Sep 22, 2026 |
 | [OfficeQA Pro](../domains/professional.md#documents-spreadsheets-and-data) | 67.7% | accuracy; 133-question subset, max effort, mean of 5 runs | [Anthropic](https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf), Sep 22, 2026 |
 | [Remote Labor Index](../domains/professional.md#cross-occupation-expert-work) | 21.25% ◦ | automation rate | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
+| [Workgrade](../domains/professional.md#workplace-and-office-agents) | 88.25 points ◦ | mean of four suite scores (out of 100); Wave 1, 12 business scenarios, without tools, high effort | [workgrade.org](https://workgrade.org/results/?study=core#model-claude-opus-5-5), Dec 11, 2026 |
 
 ## Law
 

@@ -2,7 +2,7 @@
 
 Anthropic · released Sep 28, 2026 · [model card](https://www.anthropic.com/news/claude-sonnet-5-5)
 
-38 scores: 38 reported by Anthropic, 0 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=claude-sonnet-5-5)
+39 scores: 38 reported by Anthropic, 1 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=claude-sonnet-5-5)
 
 ## Knowledge Work & Enterprise
 
@@ -11,6 +11,7 @@ Anthropic · released Sep 28, 2026 · [model card](https://www.anthropic.com/new
 | [GDPval-AA](../domains/professional.md#cross-occupation-expert-work) | 1844 Elo | Elo; GDPval-AA v2.1, max effort, run by Artificial Analysis (pre-release deployment with a structured-outputs bug fixed later) | [Anthropic](https://www.anthropic.com/news/claude-sonnet-5-5), Sep 28, 2026 |
 | [OfficeQA](../domains/professional.md#documents-spreadsheets-and-data) | 76.9% | accuracy; max effort | [Anthropic](https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf), Sep 28, 2026 |
 | [OfficeQA Pro](../domains/professional.md#documents-spreadsheets-and-data) | 65.6% | accuracy; hard subset, max effort | [Anthropic](https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf), Sep 28, 2026 |
+| [Workgrade](../domains/professional.md#workplace-and-office-agents) | 86.75 points ◦ | mean of four suite scores (out of 100); Wave 1, 12 business scenarios, without tools, high effort | [workgrade.org](https://workgrade.org/results/?study=core#model-claude-sonnet-5-5), Dec 11, 2026 |
 
 ## Law
 

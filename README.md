@@ -72,20 +72,20 @@ Maintained by [Frontier Mining Lab](https://frontiermining.ai) with contribution
 
 ## By model
 
-What **21 current frontier models** scored: **707 scores**, each as the model's lab reported it or as an independent leaderboard measured it, with the page it came from. Settings differ between sources (tools, effort, attempts), so compare with care. **[Compare them side by side on the site →](https://frontiermining.ai/bench/?view=model)**
+What **21 current frontier models** scored: **716 scores**, each as the model's lab reported it or as an independent leaderboard measured it, with the page it came from. Settings differ between sources (tools, effort, attempts), so compare with care. **[Compare them side by side on the site →](https://frontiermining.ai/bench/?view=model)**
 
 | Model | Lab | Released | Scores | On this list |
 |---|---|---|---:|---:|
-| **[Claude Fable 5.2](models/claude-fable-5-2.md)** ★ | Anthropic | Nov 9, 2026 | 64 <sub>(30 lab · 34 independent)</sub> | 49 |
-| **[Claude Sonnet 5.5](models/claude-sonnet-5-5.md)** | Anthropic | Sep 28, 2026 | 38 <sub>(38 lab · 0 independent)</sub> | 23 |
-| **[Claude Opus 5.5](models/claude-opus-5-5.md)** | Anthropic | Sep 22, 2026 | 74 <sub>(37 lab · 37 independent)</sub> | 51 |
-| **[GPT-6.2 Astra](models/gpt-6-2-astra.md)** ★ | OpenAI | Nov 17, 2026 | 44 <sub>(19 lab · 25 independent)</sub> | 22 |
-| **[GPT-6.2 Sol](models/gpt-6-2-sol.md)** | OpenAI | Nov 17, 2026 | 40 <sub>(16 lab · 24 independent)</sub> | 20 |
+| **[Claude Fable 5.2](models/claude-fable-5-2.md)** ★ | Anthropic | Nov 9, 2026 | 65 <sub>(30 lab · 35 independent)</sub> | 50 |
+| **[Claude Sonnet 5.5](models/claude-sonnet-5-5.md)** | Anthropic | Sep 28, 2026 | 39 <sub>(38 lab · 1 independent)</sub> | 24 |
+| **[Claude Opus 5.5](models/claude-opus-5-5.md)** | Anthropic | Sep 22, 2026 | 75 <sub>(37 lab · 38 independent)</sub> | 52 |
+| **[GPT-6.2 Astra](models/gpt-6-2-astra.md)** ★ | OpenAI | Nov 17, 2026 | 45 <sub>(19 lab · 26 independent)</sub> | 23 |
+| **[GPT-6.2 Sol](models/gpt-6-2-sol.md)** | OpenAI | Nov 17, 2026 | 41 <sub>(16 lab · 25 independent)</sub> | 21 |
 | **[GPT-6.1 Terra](models/gpt-6-1-terra.md)** | OpenAI | Oct 26, 2026 | 13 <sub>(13 lab · 0 independent)</sub> | 4 |
-| **[Gemini 4 Carbon](models/gemini-4-carbon.md)** ★ | Google DeepMind | Nov 10, 2026 | 17 <sub>(17 lab · 0 independent)</sub> | 14 |
-| **[Gemini 4 Neon](models/gemini-4-neon.md)** | Google DeepMind | Nov 18, 2026 | 46 <sub>(19 lab · 27 independent)</sub> | 34 |
-| **[Gemini 4 Hydrogen](models/gemini-4-hydrogen.md)** | Google DeepMind | Nov 12, 2026 | 10 <sub>(10 lab · 0 independent)</sub> | 9 |
-| **[Grok 4.7](models/grok-4-7.md)** ★ | xAI | Sep 21, 2026 | 38 <sub>(9 lab · 29 independent)</sub> | 28 |
+| **[Gemini 4 Carbon](models/gemini-4-carbon.md)** ★ | Google DeepMind | Nov 10, 2026 | 18 <sub>(17 lab · 1 independent)</sub> | 15 |
+| **[Gemini 4 Neon](models/gemini-4-neon.md)** | Google DeepMind | Nov 18, 2026 | 47 <sub>(19 lab · 28 independent)</sub> | 35 |
+| **[Gemini 4 Hydrogen](models/gemini-4-hydrogen.md)** | Google DeepMind | Nov 12, 2026 | 11 <sub>(10 lab · 1 independent)</sub> | 10 |
+| **[Grok 4.7](models/grok-4-7.md)** ★ | xAI | Sep 21, 2026 | 39 <sub>(9 lab · 30 independent)</sub> | 29 |
 | **[Muse Spark 1.3](models/muse-spark-1-3.md)** ★ | Meta | Sep 2, 2026 | 49 <sub>(27 lab · 22 independent)</sub> | 29 |
 | **[Muse Wonder Full](models/muse-wonder-full.md)** | Meta | Oct 12, 2026 | 25 <sub>(25 lab · 0 independent)</sub> | 10 |
 | **[Muse Wonder](models/muse-wonder.md)** | Meta | Oct 12, 2026 | 20 <sub>(0 lab · 20 independent)</sub> | 14 |

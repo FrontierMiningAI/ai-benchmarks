@@ -2,7 +2,7 @@
 
 OpenAI · released Nov 17, 2026 · [model card](https://openai.com/index/introducing-gpt-6-2-astra-sol/) · the lab's flagship
 
-44 scores: 19 reported by OpenAI, 25 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=gpt-6-2-astra)
+45 scores: 19 reported by OpenAI, 26 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=gpt-6-2-astra)
 
 ## Knowledge Work & Enterprise
 
@@ -11,6 +11,7 @@ OpenAI · released Nov 17, 2026 · [model card](https://openai.com/index/introdu
 | [AA-AnalystAgent](../domains/professional.md#documents-spreadsheets-and-data) | 62.5% | questions answered correctly on all five independent attempts; Artificial Analysis benchmark run on the model | [OpenAI](https://openai.com/index/introducing-gpt-6-2-astra-sol/), Nov 17, 2026 |
 | [APEX-Agents](../domains/professional.md#cross-occupation-expert-work) | 72.2% ◦ | Pass@1; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | [GDP.pdf](../domains/professional.md#documents-spreadsheets-and-data) | 49.2% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
+| [Workgrade](../domains/professional.md#workplace-and-office-agents) | 86.75 points ◦ | mean of four suite scores (out of 100); Wave 1, 12 business scenarios, without tools, max effort | [workgrade.org](https://workgrade.org/results/?study=core#model-gpt-6.2-astra), Dec 11, 2026 |
 
 ## Medicine & Health
 

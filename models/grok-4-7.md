@@ -2,7 +2,7 @@
 
 xAI · released Sep 21, 2026 · [model card](https://x.ai/news/grok-4-7) · the lab's flagship
 
-38 scores: 9 reported by xAI, 29 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=grok-4-7)
+39 scores: 9 reported by xAI, 30 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=grok-4-7)
 
 ## Knowledge Work & Enterprise
 
@@ -11,6 +11,7 @@ xAI · released Sep 21, 2026 · [model card](https://x.ai/news/grok-4-7) · the 
 | [APEX-Agents](../domains/professional.md#cross-occupation-expert-work) | 70% ◦ | Pass@1 | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | [GDP.pdf](../domains/professional.md#documents-spreadsheets-and-data) | 48.8% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | [GDPval](../domains/professional.md#cross-occupation-expert-work) | 1695 Elo | Elo; xHigh | [xAI](https://x.ai/news/grok-4-7), Sep 21, 2026 |
+| [Workgrade](../domains/professional.md#workplace-and-office-agents) | 86.75 points ◦ | mean of four suite scores (out of 100); Wave 1, 12 business scenarios, without tools, high effort | [workgrade.org](https://workgrade.org/results/?study=core#model-grok-4.7), Dec 11, 2026 |
 
 ## Law
 

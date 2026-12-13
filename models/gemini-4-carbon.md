@@ -2,7 +2,13 @@
 
 Google DeepMind · released Nov 10, 2026 · [model card](https://deepmind.google/models/model-cards/gemini-4-carbon/) · the lab's flagship
 
-17 scores: 17 reported by Google DeepMind, 0 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=gemini-4-carbon)
+18 scores: 17 reported by Google DeepMind, 1 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=gemini-4-carbon)
+
+## Knowledge Work & Enterprise
+
+| Benchmark | Score | Setting | Source |
+|---|---:|---|---|
+| [Workgrade](../domains/professional.md#workplace-and-office-agents) | 86 points ◦ | mean of four suite scores (out of 100); Wave 1, 12 business scenarios, without tools, high effort | [workgrade.org](https://workgrade.org/results/?study=core#model-gemini-4-carbon), Dec 11, 2026 |
 
 ## Software Engineering
 

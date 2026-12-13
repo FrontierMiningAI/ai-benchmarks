@@ -2,7 +2,7 @@
 
 Google DeepMind · released Nov 18, 2026 · [model card](https://deepmind.google/models/model-cards/gemini-4-neon/)
 
-46 scores: 19 reported by Google DeepMind, 27 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=gemini-4-neon)
+47 scores: 19 reported by Google DeepMind, 28 measured independently. [All models](../README.md#by-model) · [Compare on the site](https://frontiermining.ai/bench/?view=model&models=gemini-4-neon)
 
 ## Knowledge Work & Enterprise
 
@@ -11,6 +11,7 @@ Google DeepMind · released Nov 18, 2026 · [model card](https://deepmind.google
 | [APEX-Agents](../domains/professional.md#cross-occupation-expert-work) | 82.9% ◦ | Pass@1; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | [GDP.pdf](../domains/professional.md#documents-spreadsheets-and-data) | 53.4% ◦ | score; high effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | [MKA (Multimodal Knowledge Agent)](../domains/professional.md#documents-spreadsheets-and-data) | 56.5% | Climb WSR; All Gemini scores pass@1, Gemini API highest thinking setting; sourced from Artificial Analysis leaderboard | [Google DeepMind](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_model_evaluation.pdf), Nov 18, 2026 |
+| [Workgrade](../domains/professional.md#workplace-and-office-agents) | 86.5 points ◦ | mean of four suite scores (out of 100); Wave 1, 12 business scenarios, without tools, xhigh effort | [workgrade.org](https://workgrade.org/results/?study=core#model-gemini-4-neon), Dec 11, 2026 |
 
 ## Science & Engineering
 
