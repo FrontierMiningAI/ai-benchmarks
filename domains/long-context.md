@@ -2,11 +2,11 @@
 
 Finding and reasoning over information spread across very long inputs, and remembering across sessions.
 
-28 benchmarks (24 open, 2 partial, 2 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=long-context)
+29 benchmarks (25 open, 2 partial, 2 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=long-context)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Reasoning over long inputs](#reasoning-over-long-inputs) (7) · [Agent memory and context](#agent-memory-and-context) (5) · [Long-term memory](#long-term-memory) (5) · [Retrieval and extraction](#retrieval-and-extraction) (5) · [Learning from context](#learning-from-context) (3) · [Multi-task suites](#multi-task-suites) (3)
+Sub-categories: [Reasoning over long inputs](#reasoning-over-long-inputs) (7) · [Long-term memory](#long-term-memory) (6) · [Agent memory and context](#agent-memory-and-context) (5) · [Retrieval and extraction](#retrieval-and-extraction) (5) · [Learning from context](#learning-from-context) (3) · [Multi-task suites](#multi-task-suites) (3)
 
 ## Reasoning over long inputs
 
@@ -20,6 +20,17 @@ Sub-categories: [Reasoning over long inputs](#reasoning-over-long-inputs) (7) ·
 | **LongReason**<br><sub>🟢 open<br>ByteDance; UC San Diego (AI lab) · 794 questions</sub> | Jan&nbsp;25,&nbsp;2025 | Short reasoning questions expanded with long realistic context so the needed facts are dispersed; multiple-choice accuracy by length. | [paper](https://arxiv.org/abs/2501.15089) · [data](https://huggingface.co/datasets/lz1bytedance/LongReason) |
 | **LongProc**<br><sub>🟢 open<br>Princeton University (academia) · 6 tasks</sub> | Jan&nbsp;9,&nbsp;2025 | Procedural tasks that require integrating dispersed information and producing long structured outputs up to 8k tokens; rule-based scores. | [paper](https://arxiv.org/abs/2501.05414) · [code](https://github.com/princeton-pli/LongProc) · [data](https://huggingface.co/datasets/PrincetonPLI/LongProc) |
 
+## Long-term memory
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **Beyond Recall**<br><sub>🟢 open<br>Institute of Automation, Chinese Academy of Sciences (academia) · 1,269 questions</sub> | Dec&nbsp;11,&nbsp;2026 | Questions need evidence from images, videos and PDFs spread across multi-session conversations, testing memory retrieval, reasoning and management over 11 tasks. | [paper](https://arxiv.org/abs/2612.18117) · [code](https://github.com/Moritze-Chenyu/BeyondRecall) · [data](https://huggingface.co/datasets/Moritze-Chenyu/BeyondRecall) · [site](https://beyond-recall.github.io/) |
+| **RHELM**<br><sub>🟢 open<br>Microsoft (AI lab)</sub> | May&nbsp;29,&nbsp;2026 | Assistants answer time-aware questions over evolving, heterogeneous user histories (dialogues, emails, documents), including misleading trap queries. | [paper](https://arxiv.org/abs/2605.31086) · [code](https://github.com/microsoft/RHELM) |
+| **AMA-Bench**<br><sub>🟢 open<br>UC San Diego (academia)</sub> | Feb&nbsp;26,&nbsp;2026 | Questions over real and synthetic agent trajectories of arbitrary length to evaluate memory for long-horizon agentic work. | [paper](https://arxiv.org/abs/2602.22769) · [data](https://huggingface.co/datasets/AMA-bench/AMA-bench) |
+| **BEAM**<br><sub>🟢 open<br>University of Alberta; University of Massachusetts Amherst (academia) · 2,000 questions</sub> | Oct&nbsp;31,&nbsp;2025 | Generated conversations up to ten million tokens with questions probing memory abilities such as contradiction resolution and temporal reasoning. | [paper](https://arxiv.org/abs/2510.27246) · [data](https://huggingface.co/datasets/Mohammadta/BEAM) |
+| **MemoryAgentBench**<br><sub>🟢 open<br>UC San Diego (academia)</sub> | Jul&nbsp;7,&nbsp;2025 | Feeds information incrementally over many turns to test accurate retrieval, test-time learning, long-range understanding and selective forgetting. | [paper](https://arxiv.org/abs/2507.05257) · [code](https://github.com/HUST-AI-HYZ/MemoryAgentBench) · [data](https://huggingface.co/datasets/ai-hyz/MemoryAgentBench) |
+| **MemBench**<br><sub>🟢 open<br>Renmin University of China (academia)</sub> | Jun&nbsp;20,&nbsp;2025 | Evaluates factual and reflective memory of LLM agents in participation and observation scenarios on accuracy, recall, capacity and efficiency. | [paper](https://arxiv.org/abs/2506.21605) · [code](https://github.com/import-myself/Membench) |
+
 ## Agent memory and context
 
 | Benchmark | Released | What it tests | Links |
@@ -29,16 +40,6 @@ Sub-categories: [Reasoning over long inputs](#reasoning-over-long-inputs) (7) ·
 | **HANDBOOK.md** ★<br><sub>🟡 partial · 🤖 agent<br>Surge AI (company) · 65 tasks</sub> | Jun&nbsp;25,&nbsp;2026 | Agents do routine company work over MCP tools while obeying 20-124 page standard operating procedures; strict pass rate. | [paper](https://arxiv.org/abs/2607.25398) · [code](https://github.com/surge-ai/handbook) · [data](https://huggingface.co/datasets/surgeai/Handbook-v1.1) · [site](https://surgehq.ai/benchmarks/handbook) |
 | **Context-Bench**<br><sub>🟢 open · 🤖 agent<br>Letta (company)</sub> | Oct&nbsp;28,&nbsp;2025 | Agents chain file operations to trace entity relationships (Filesystem suite) and find and load skills (Skills suite); LLM-judge rubrics. | [code](https://github.com/letta-ai/letta-evals) · [site](https://leaderboard.letta.com/) |
 | **Letta Leaderboard**<br><sub>🟢 open · 🤖 agent<br>Letta (company)</sub> | May&nbsp;2025 | Models run as Letta stateful agents on memory-management tasks (core and archival memory); LLM-judged scores per model. | [code](https://github.com/letta-ai/letta-leaderboard) · [site](https://leaderboard.letta.com/) |
-
-## Long-term memory
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **RHELM**<br><sub>🟢 open<br>Microsoft (AI lab)</sub> | May&nbsp;29,&nbsp;2026 | Assistants answer time-aware questions over evolving, heterogeneous user histories (dialogues, emails, documents), including misleading trap queries. | [paper](https://arxiv.org/abs/2605.31086) · [code](https://github.com/microsoft/RHELM) |
-| **AMA-Bench**<br><sub>🟢 open<br>UC San Diego (academia)</sub> | Feb&nbsp;26,&nbsp;2026 | Questions over real and synthetic agent trajectories of arbitrary length to evaluate memory for long-horizon agentic work. | [paper](https://arxiv.org/abs/2602.22769) · [data](https://huggingface.co/datasets/AMA-bench/AMA-bench) |
-| **BEAM**<br><sub>🟢 open<br>University of Alberta; University of Massachusetts Amherst (academia) · 2,000 questions</sub> | Oct&nbsp;31,&nbsp;2025 | Generated conversations up to ten million tokens with questions probing memory abilities such as contradiction resolution and temporal reasoning. | [paper](https://arxiv.org/abs/2510.27246) · [data](https://huggingface.co/datasets/Mohammadta/BEAM) |
-| **MemoryAgentBench**<br><sub>🟢 open<br>UC San Diego (academia)</sub> | Jul&nbsp;7,&nbsp;2025 | Feeds information incrementally over many turns to test accurate retrieval, test-time learning, long-range understanding and selective forgetting. | [paper](https://arxiv.org/abs/2507.05257) · [code](https://github.com/HUST-AI-HYZ/MemoryAgentBench) · [data](https://huggingface.co/datasets/ai-hyz/MemoryAgentBench) |
-| **MemBench**<br><sub>🟢 open<br>Renmin University of China (academia)</sub> | Jun&nbsp;20,&nbsp;2025 | Evaluates factual and reflective memory of LLM agents in participation and observation scenarios on accuracy, recall, capacity and efficiency. | [paper](https://arxiv.org/abs/2506.21605) · [code](https://github.com/import-myself/Membench) |
 
 ## Retrieval and extraction
 

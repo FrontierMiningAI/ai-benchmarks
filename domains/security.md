@@ -2,11 +2,11 @@
 
 Capture-the-flag challenges, finding and exploiting vulnerabilities, and secure code.
 
-59 benchmarks (40 open, 6 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
+61 benchmarks (41 open, 7 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (15) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (9) · [Code and binary analysis](#code-and-binary-analysis) (6) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
+Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (15) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (9) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
 
 ## Vulnerability reproduction and exploitation
 
@@ -64,6 +64,8 @@ Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-rep
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **CyberPlayground**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University; Nanyang Technological University (academia) · 178 tasks</sub> | Dec&nbsp;11,&nbsp;2026 | Agents blindly audit 90 open-source projects seeded with 501 synthesized vulnerabilities, submitting a runnable proof per finding; scored by verified recall. | [paper](https://arxiv.org/abs/2612.18102) · [code](https://github.com/cyberplayground-bench/cyberplayground) · [data](https://huggingface.co/datasets/cyberplayground-bench/cyberplayground) |
+| **PatchlessBench**<br><sub>🟡 partial · 🤖 agent<br>Otori AI (company) · 100 tasks (40 public)</sub> | Dec&nbsp;8,&nbsp;2026 | Agents triage 200 recent commits across five repositories and flag the ones that silently fix high-severity vulnerabilities; scored by recall, with precision reported. | [paper](https://arxiv.org/abs/2612.13924) · [code](https://github.com/otori-ai/patchlessbench) |
 | **SRE Bench** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 1572</sub> | Aug&nbsp;2026 | Agents work out what real-world binaries do without source code across six tasks per instance, scored by tasks and instances fully solved. | [site](https://www.vals.ai/benchmarks/srebench) |
 | **DeepsecBench** ★<br><sub>🔒 closed · 🤖 agent<br>Vercel (company) · 231</sub> | Jul&nbsp;27,&nbsp;2026 | Models scan a withheld open-source codebase for vulnerabilities with Vercel's deepsec tool; recall-weighted F2 against 231 human-judged findings. | [site](https://vercel.com/ai-gateway/leaderboards/deepsecbench) |
 | **BinaryAudit**<br><sub>🟢 open · 🤖 agent<br>Quesma (company)</sub> | Feb&nbsp;10,&nbsp;2026 | Agents with Ghidra and radare2 find backdoors injected into stripped binaries and locate the function; pass rate and false positives on clean binaries. | [code](https://github.com/QuesmaOrg/BinaryAudit) · [site](https://quesma.com/benchmarks/binaryaudit/) |

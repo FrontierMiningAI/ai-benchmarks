@@ -2,11 +2,11 @@
 
 Expert questions, abstract reasoning, logic, puzzles and forecasting.
 
-45 benchmarks (32 open, 7 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
+46 benchmarks (33 open, 7 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (11) · [Expert knowledge exams](#expert-knowledge-exams) (9) · [Logic and puzzles](#logic-and-puzzles) (9) · [Forecasting](#forecasting) (8) · [Abstract reasoning](#abstract-reasoning) (4) · [Judging and argument evaluation](#judging-and-argument-evaluation) (4)
+Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (11) · [Expert knowledge exams](#expert-knowledge-exams) (9) · [Forecasting](#forecasting) (9) · [Logic and puzzles](#logic-and-puzzles) (9) · [Abstract reasoning](#abstract-reasoning) (4) · [Judging and argument evaluation](#judging-and-argument-evaluation) (4)
 
 ## General and commonsense reasoning
 
@@ -38,6 +38,20 @@ Sub-categories: [General and commonsense reasoning](#general-and-commonsense-rea
 | **MMLU-Pro** ★<br><sub>🟢 open<br>TIGER-Lab; University of Waterloo (academia) · 12,032 questions</sub> | Jun&nbsp;3,&nbsp;2024 | Harder, reasoning-heavy successor to MMLU with ten answer options per question across 14 subject areas; accuracy. | [paper](https://arxiv.org/abs/2406.01574) · [code](https://github.com/TIGER-AI-Lab/MMLU-Pro) · [data](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) |
 | **GPQA** ★<br><sub>🟢 open<br>New York University; Cohere; Anthropic (academia) · 448 questions</sub> | Nov&nbsp;20,&nbsp;2023 | Graduate-level biology, physics and chemistry multiple-choice questions written by experts to resist web search; accuracy. | [paper](https://arxiv.org/abs/2311.12022) · [code](https://github.com/idavidrein/gpqa) · [data](https://huggingface.co/datasets/Idavidrein/gpqa) |
 
+## Forecasting
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **SwingState**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University (academia) · 506 races</sub> | Dec&nbsp;10,&nbsp;2026 | Agents forecast 506 races in the 2026 U.S. midterms over five weeks with web search; scored by Brier loss against outcomes and Polymarket prices. | [paper](https://arxiv.org/abs/2612.17741) · [code](https://github.com/nextBillyonair/SwingState) · [site](https://www.swingstatebench.com) |
+| **ForecastGym**<br><sub>🔒 closed · 🤖 agent<br>Carnegie Mellon University; Jilin University (academia)</sub> | Nov&nbsp;17,&nbsp;2026 | Replays search results recorded before prediction-market questions resolved, so forecasting agents are compared on fixed evidence. | [paper](https://arxiv.org/abs/2611.23045) |
+| **FABench**<br><sub>🟢 open · 🤖 agent<br>Raven Labs; Zhejiang University (company) · 287 questions</sub> | Oct&nbsp;29,&nbsp;2026 | Automatically generated backtesting questions for forecasting agents at any past date, renewable beyond training cutoffs; probabilistic scoring. | [paper](https://arxiv.org/abs/2610.40940) · [code](https://github.com/raven-labs-official/fabench) · [data](https://huggingface.co/datasets/decision-points/fabench) |
+| **Dr-CiK**<br><sub>🟢 open · 🤖 agent<br>ServiceNow (company)</sub> | May&nbsp;27,&nbsp;2026 | Agents search a noisy document corpus for forecasting-relevant context, then forecast a time series; forecast accuracy is scored. | [paper](https://arxiv.org/abs/2605.27904) · [code](https://github.com/ServiceNow/Dr-CiK) · [data](https://huggingface.co/datasets/ServiceNow/Dr-CiK) |
+| **FutureX-Pro**<br><sub>🟢 open · 🤖 agent<br>ByteDance Seed (AI lab)</sub> | Jan&nbsp;18,&nbsp;2026 | Live future-prediction tasks for agents in finance, retail, public health and natural disasters, scored after outcomes resolve. | [paper](https://arxiv.org/abs/2601.12259) |
+| **FutureX**<br><sub>🟢 open · 🤖 agent<br>ByteDance Seed; Fudan University; Stanford University (AI lab)</sub> | Aug&nbsp;16,&nbsp;2025 | Live, daily-updated questions about future events from many websites, answered by search-using agents and scored after resolution. | [paper](https://arxiv.org/abs/2508.11987) · [data](https://huggingface.co/datasets/futurex-ai/Futurex-Past) · [site](https://futurex-ai.github.io/) |
+| **Prophet Arena**<br><sub>🟡 partial<br>University of Chicago; University of Southern California (academia)</sub> | Aug&nbsp;10,&nbsp;2025 | Live prediction-market questions given to models with collected context, scored after resolution on calibration, Brier score and market returns. | [paper](https://arxiv.org/abs/2510.17638) · [data](https://huggingface.co/datasets/prophetarena/Prophet-Arena-Subset-3000) · [site](https://www.prophetarena.co/) |
+| **Bench to the Future**<br><sub>🟢 open · 🤖 agent<br>FutureSearch (company)</sub> | Jun&nbsp;11,&nbsp;2025 | Pastcasting questions with known outcomes answered by agents searching frozen web snapshots from the question date; Brier score. | [paper](https://arxiv.org/abs/2506.21558) · [data](https://huggingface.co/datasets/futuresearch-ai/BTF-3) · [site](https://evals.futuresearch.ai/) |
+| **ForecastBench** ★<br><sub>🟢 open<br>Forecasting Research Institute (nonprofit) · 1,000 questions per round</sub> | Sep&nbsp;30,&nbsp;2024 | Dynamic benchmark of unresolved real-world questions from markets and datasets, scored by Brier score after resolution against superforecasters. | [paper](https://arxiv.org/abs/2409.19839) · [code](https://github.com/forecastingresearch/forecastbench) · [site](https://www.forecastbench.org/) |
+
 ## Logic and puzzles
 
 | Benchmark | Released | What it tests | Links |
@@ -51,19 +65,6 @@ Sub-categories: [General and commonsense reasoning](#general-and-commonsense-rea
 | **EnigmaEval**<br><sub>🟢 open<br>Scale AI; Center for AI Safety; MIT (company) · 1,184 puzzles</sub> | Feb&nbsp;13,&nbsp;2025 | Puzzle-hunt problems, often multimodal, requiring long unstructured chains of lateral reasoning; exact-match accuracy. | [paper](https://arxiv.org/abs/2502.08859) · [data](https://huggingface.co/datasets/ScaleAI/EnigmaEval-archived) · [site](https://labs.scale.com/leaderboard/enigma_eval) |
 | **ReasoningWeekly (NPR Sunday Puzzle)**<br><sub>🟢 open<br>Northeastern University; Wellesley College; Cursor (academia) · 613 problems</sub> | Feb&nbsp;3,&nbsp;2025 | Verbal puzzles from the NPR Sunday Puzzle needing only general knowledge, with easy-to-verify answers; accuracy. | [paper](https://arxiv.org/abs/2502.01584) |
 | **ZebraLogic**<br><sub>🟢 open<br>Allen Institute for AI; University of Washington (nonprofit) · 1,000 puzzles</sub> | Feb&nbsp;3,&nbsp;2025 | Logic grid (zebra) puzzles of controlled size testing constraint satisfaction; puzzle-level and cell-level accuracy. | [paper](https://arxiv.org/abs/2502.01100) · [code](https://github.com/WildEval/ZeroEval) · [data](https://huggingface.co/datasets/WildEval/ZebraLogic) |
-
-## Forecasting
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **ForecastGym**<br><sub>🔒 closed · 🤖 agent<br>Carnegie Mellon University; Jilin University (academia)</sub> | Nov&nbsp;17,&nbsp;2026 | Replays search results recorded before prediction-market questions resolved, so forecasting agents are compared on fixed evidence. | [paper](https://arxiv.org/abs/2611.23045) |
-| **FABench**<br><sub>🟢 open · 🤖 agent<br>Raven Labs; Zhejiang University (company) · 287 questions</sub> | Oct&nbsp;29,&nbsp;2026 | Automatically generated backtesting questions for forecasting agents at any past date, renewable beyond training cutoffs; probabilistic scoring. | [paper](https://arxiv.org/abs/2610.40940) · [code](https://github.com/raven-labs-official/fabench) · [data](https://huggingface.co/datasets/decision-points/fabench) |
-| **Dr-CiK**<br><sub>🟢 open · 🤖 agent<br>ServiceNow (company)</sub> | May&nbsp;27,&nbsp;2026 | Agents search a noisy document corpus for forecasting-relevant context, then forecast a time series; forecast accuracy is scored. | [paper](https://arxiv.org/abs/2605.27904) · [code](https://github.com/ServiceNow/Dr-CiK) · [data](https://huggingface.co/datasets/ServiceNow/Dr-CiK) |
-| **FutureX-Pro**<br><sub>🟢 open · 🤖 agent<br>ByteDance Seed (AI lab)</sub> | Jan&nbsp;18,&nbsp;2026 | Live future-prediction tasks for agents in finance, retail, public health and natural disasters, scored after outcomes resolve. | [paper](https://arxiv.org/abs/2601.12259) |
-| **FutureX**<br><sub>🟢 open · 🤖 agent<br>ByteDance Seed; Fudan University; Stanford University (AI lab)</sub> | Aug&nbsp;16,&nbsp;2025 | Live, daily-updated questions about future events from many websites, answered by search-using agents and scored after resolution. | [paper](https://arxiv.org/abs/2508.11987) · [data](https://huggingface.co/datasets/futurex-ai/Futurex-Past) · [site](https://futurex-ai.github.io/) |
-| **Prophet Arena**<br><sub>🟡 partial<br>University of Chicago; University of Southern California (academia)</sub> | Aug&nbsp;10,&nbsp;2025 | Live prediction-market questions given to models with collected context, scored after resolution on calibration, Brier score and market returns. | [paper](https://arxiv.org/abs/2510.17638) · [data](https://huggingface.co/datasets/prophetarena/Prophet-Arena-Subset-3000) · [site](https://www.prophetarena.co/) |
-| **Bench to the Future**<br><sub>🟢 open · 🤖 agent<br>FutureSearch (company)</sub> | Jun&nbsp;11,&nbsp;2025 | Pastcasting questions with known outcomes answered by agents searching frozen web snapshots from the question date; Brier score. | [paper](https://arxiv.org/abs/2506.21558) · [data](https://huggingface.co/datasets/futuresearch-ai/BTF-3) · [site](https://evals.futuresearch.ai/) |
-| **ForecastBench** ★<br><sub>🟢 open<br>Forecasting Research Institute (nonprofit) · 1,000 questions per round</sub> | Sep&nbsp;30,&nbsp;2024 | Dynamic benchmark of unresolved real-world questions from markets and datasets, scored by Brier score after resolution against superforecasters. | [paper](https://arxiv.org/abs/2409.19839) · [code](https://github.com/forecastingresearch/forecastbench) · [site](https://www.forecastbench.org/) |
 
 ## Abstract reasoning
 

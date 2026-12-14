@@ -2,11 +2,11 @@
 
 Writing, fixing and reviewing code, from functions to whole repositories, kernels and data work.
 
-167 benchmarks (126 open, 17 partial, 24 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
+169 benchmarks (127 open, 18 partial, 24 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Repository issues and features](#repository-issues-and-features) (46) · [Building apps, sites and programs](#building-apps-sites-and-programs) (31) · [Code generation and competitions](#code-generation-and-competitions) (28) · [Code review, testing and understanding](#code-review-testing-and-understanding) (18) · [Performance and GPU kernels](#performance-and-gpu-kernels) (17) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (10) · [Indexes and suites](#indexes-and-suites) (5)
+Sub-categories: [Repository issues and features](#repository-issues-and-features) (46) · [Building apps, sites and programs](#building-apps-sites-and-programs) (31) · [Code generation and competitions](#code-generation-and-competitions) (28) · [Code review, testing and understanding](#code-review-testing-and-understanding) (19) · [Performance and GPU kernels](#performance-and-gpu-kernels) (17) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (10) · [Indexes and suites](#indexes-and-suites) (6)
 
 ## Repository issues and features
 
@@ -132,6 +132,7 @@ Sub-categories: [Repository issues and features](#repository-issues-and-features
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **GoodCodeBench**<br><sub>🟢 open · 🤖 agent<br>Peking University; Microsoft Research (academia) · 100 tasks</sub> | Dec&nbsp;4,&nbsp;2026 | Agents edit repositories to address real maintainability review comments; patches that pass tests are graded by three LLM judges and static complexity and duplication checks. | [paper](https://arxiv.org/abs/2612.07307) · [code](https://github.com/PeiYangLiu/GoodCodeBench) · [data](https://huggingface.co/datasets/PeiyangLiu/GoodCodeBench) · [site](https://peiyangliu.github.io/GoodCodeBench/) |
 | **Envil**<br><sub>🟢 open · 🤖 agent<br>Patronus AI (company) · 336</sub> | Nov&nbsp;30,&nbsp;2026 | Auditors read tasks and runner code from 64 agent benchmarks to find reward hacks, grader flaws and isolation gaps; precision/recall against verified findings. | [data](https://huggingface.co/datasets/PatronusAI/envil) · [site](https://www.patronus.ai/benchmarks) |
 | **Arena WebDev Correctness (Interaction-as-a-Judge)**<br><sub>🟢 open · 🤖 agent<br>Arena (arena.ai) (company) · 189</sub> | Nov&nbsp;12,&nbsp;2026 | 189 agent-built game versions labeled working or broken against human-verified requirements, used to test computer-use agents as app judges. | [paper](https://arxiv.org/abs/2610.17895) · [data](https://huggingface.co/datasets/lmarena-ai/arena-webdev-correctness) · [site](https://arena.ai/blog/interaction-as-a-judge) |
 | **SlackBench**<br><sub>🟢 open · 🤖 agent<br>UC Berkeley (academia)</sub> | Nov&nbsp;3,&nbsp;2026 | Workplace questions on research and engineering projects that require reasoning over Slack-style conversations and evolving repository state. | [paper](https://arxiv.org/abs/2611.05512) · [data](https://huggingface.co/datasets/HuanzhiMao/SlackBench) |
@@ -209,6 +210,7 @@ Sub-categories: [Repository issues and features](#repository-issues-and-features
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Harness Benchmark (Vals)**<br><sub>🟡 partial · 🤖 agent<br>Vals AI (company) · 155 tasks</sub> | Dec&nbsp;10,&nbsp;2026 | Runs three frontier models in their lab's harness and in Pi and OpenCode on 155 tasks from five coding benchmarks; reports score, cost and duration. | [site](https://www.vals.ai/benchmarks/harness-benchmark) |
 | **Factory Enterprise Intelligence Index (FEII)**<br><sub>🟡 partial · 🤖 agent<br>Factory (company) · 61</sub> | Dec&nbsp;8,&nbsp;2026 | Models run 61 vetted enterprise engineering tasks from five public suites in Factory's harness; average pass rate over three trials plus cost. | [site](https://factory.com/enterprise-intelligence-index) |
 | **WorkBuddy Bench**<br><sub>🟢 open · 🤖 agent<br>Tencent (AI lab) · 260</sub> | Jul&nbsp;23,&nbsp;2026 | Coding agents in sandboxed workspaces produce patches, artifacts or reports for code, web, office and security work; graded by test suites. | [paper](https://arxiv.org/abs/2607.20911) · [code](https://github.com/Tencent/workbuddy-bench) · [data](https://huggingface.co/datasets/tencent/workbuddy-bench) |
 | **KiloBench**<br><sub>🟡 partial · 🤖 agent<br>Kilo Code (company) · 89</sub> | Jul&nbsp;2026 | Models run Terminal-Bench 2.0's 89 tasks through Kilo's agent harness; ranked by completion rate and real cost per attempt. | [site](https://kilo.ai/kilobench) |
