@@ -1,8 +1,8 @@
 # Help wanted
 
-Entries that need something a contributor could find in a few minutes. Fix one by editing its object in `data/benchmarks/<domain>.json` (the domain is in the table) and opening a pull request, or [tell us in an issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/new/choose). This page is rebuilt from the data, so a fixed entry leaves it by itself.
+Entries that need something a contributor could find in a few minutes. Fix one by editing its object in `data/benchmarks/<domain>.json` (the domain is in the table) and opening a pull request, or [tell us in an issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose). This page is rebuilt from the data, so a fixed entry leaves it by itself.
 
-The same entries are split into a few [good first issues](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/labels/good%20first%20issue), where you can also just comment with what you found.
+The same entries are split into a few [good first issues](https://github.com/FrontierMiningAI/ai-benchmarks/labels/good%20first%20issue), where you can also just comment with what you found.
 
 Spotted something else, such as a wrong date, a benchmark that is really closed, or a dead link? Fix it the same way. [CONTRIBUTING.md](CONTRIBUTING.md) has the fields.
 

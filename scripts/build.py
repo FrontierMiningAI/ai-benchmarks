@@ -30,7 +30,7 @@ HELP = ROOT / "help-wanted.md"
 
 SITE_URL = scores.SITE   # https://frontiermining.ai/bench/
 LAB_URL = "https://frontiermining.ai"
-REPO_URL = "https://github.com/FrontierMiningLab/awesome-ai-benchmarks"
+REPO_URL = "https://github.com/FrontierMiningAI/ai-benchmarks"
 SUGGEST_URL = REPO_URL + "/issues/new/choose"
 MISSING_URL = REPO_URL + "/issues/1"                      # the pinned "missing a benchmark?" issue
 STARTER_URL = REPO_URL + "/labels/good%20first%20issue"
@@ -353,7 +353,7 @@ def site_data(domains, entries, models=(), rows=None):
     axis = scores.site_data(list(models), rows or {}, entries)
     stamps = [str(x.get("date") or "") for x in bench + axis["scores"]]
     generated = max((s for s in stamps if len(s) >= 7), default="")
-    return json.dumps({"generated": generated, "repo": "FrontierMiningLab/awesome-ai-benchmarks", "domains": domains,
+    return json.dumps({"generated": generated, "repo": "FrontierMiningAI/ai-benchmarks", "domains": domains,
                        "benchmarks": bench, **axis}, ensure_ascii=False, indent=1) + "\n"
 
 

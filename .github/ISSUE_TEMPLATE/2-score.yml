@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Every score on the list links to where it was published. Scores are taken as the source states them: no rounding, no conversion.
-        Prefer a pull request? Add a row to `data/scores/<model id>.json` as [CONTRIBUTING.md](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/blob/main/CONTRIBUTING.md) describes.
+        Prefer a pull request? Add a row to `data/scores/<model id>.json` as [CONTRIBUTING.md](https://github.com/FrontierMiningAI/ai-benchmarks/blob/main/CONTRIBUTING.md) describes.
   - type: input
     id: model
     attributes:

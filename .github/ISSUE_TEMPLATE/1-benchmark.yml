@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for adding to the map. Fill in what you know; a maintainer or a later contributor can fill the rest.
-        Prefer a pull request? Add an entry to `data/benchmarks/<domain>.json` as [CONTRIBUTING.md](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/blob/main/CONTRIBUTING.md) describes.
+        Prefer a pull request? Add an entry to `data/benchmarks/<domain>.json` as [CONTRIBUTING.md](https://github.com/FrontierMiningAI/ai-benchmarks/blob/main/CONTRIBUTING.md) describes.
   - type: input
     id: name
     attributes:
@@ -32,7 +32,7 @@ body:
     id: domain
     attributes:
       label: Domain
-      description: "If two fit, a benchmark set in one field of work goes in that field, even an agent one. The full rule: https://github.com/FrontierMiningLab/awesome-ai-benchmarks/blob/main/CONTRIBUTING.md#which-domain"
+      description: "If two fit, a benchmark set in one field of work goes in that field, even an agent one. The full rule: https://github.com/FrontierMiningAI/ai-benchmarks/blob/main/CONTRIBUTING.md#which-domain"
       options:
         - Knowledge Work & Enterprise (professional)
         - Law (law)

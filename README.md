@@ -4,7 +4,7 @@ A map of **1,388 benchmarks** for LLMs, AI agents and physical AI, focused on wh
 
 **[Browse them by domain and by model, search and filter them on the site →](https://frontiermining.ai/bench/)**
 
-> **Know a benchmark that's missing?** [Comment on this issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/1) with its name and a link; that's all we need. Spot a mistake? [Tell us in an issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/new/choose), or [fix it yourself](CONTRIBUTING.md) by editing one JSON file, right in the browser. See [Contribute](#contribute).
+> **Know a benchmark that's missing?** [Comment on this issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/1) with its name and a link; that's all we need. Spot a mistake? [Tell us in an issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose), or [fix it yourself](CONTRIBUTING.md) by editing one JSON file, right in the browser. See [Contribute](#contribute).
 
 - **1340** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
 - **998 open, 175 partial, 215 closed**; 5 are announced and not out yet.
@@ -465,10 +465,10 @@ Benchmarks their makers have announced, with no tasks or results out yet.
 
 This list stays current only if people who build and use benchmarks add to it. Four ways to help, from quickest to most involved:
 
-1. **Suggest a benchmark.** [Comment on the pinned issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/1) with its name and a link, or [open one](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/new/choose). No code, no format to follow; a maintainer writes the entry.
+1. **Suggest a benchmark.** [Comment on the pinned issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/1) with its name and a link, or [open one](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose). No code, no format to follow; a maintainer writes the entry.
 2. **Add or fix an entry yourself.** Every benchmark is one JSON object in `data/benchmarks/<domain>.json`. Edit it on GitHub with the pencil icon and open a pull request; a check validates it, and the README, domain pages and site rebuild by themselves once it is merged. [CONTRIBUTING.md](CONTRIBUTING.md) has the fields.
-3. **Pick a [good first issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/labels/good%20first%20issue).** 125 entries are dated to the month only and need the day; 76 open benchmarks have no code or data link yet. All of them are on [help wanted](help-wanted.md).
-4. **Add a model's score.** Each model on the list has a file, `data/scores/<model>.json`: one row per score with the page it came from. Add a score its lab or an independent leaderboard published, or [open a score issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/new/choose).
+3. **Pick a [good first issue](https://github.com/FrontierMiningAI/ai-benchmarks/labels/good%20first%20issue).** 125 entries are dated to the month only and need the day; 76 open benchmarks have no code or data link yet. All of them are on [help wanted](help-wanted.md).
+4. **Add a model's score.** Each model on the list has a file, `data/scores/<model>.json`: one row per score with the page it came from. Add a score its lab or an independent leaderboard published, or [open a score issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose).
 
 Benchmark authors are especially welcome: you know your release date, access terms and links better than anyone.
 

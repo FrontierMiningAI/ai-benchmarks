@@ -2,12 +2,12 @@
 
 Thanks for helping keep this list current. There are four ways in, from quickest to most involved.
 
-1. **Suggest a benchmark or report a mistake.** Comment on the [pinned issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/1)
-   with a name and a link, or [open an issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/new/choose).
+1. **Suggest a benchmark or report a mistake.** Comment on the [pinned issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/1)
+   with a name and a link, or [open an issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose).
    No code and no format to follow; a maintainer writes the entry.
 2. **Add or fix an entry yourself.** Edit one JSON file and open a pull request (below). You can do it all in the
    browser: open `data/benchmarks/<domain>.json` on GitHub and click the pencil icon.
-3. **Pick a [good first issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/labels/good%20first%20issue):**
+3. **Pick a [good first issue](https://github.com/FrontierMiningAI/ai-benchmarks/labels/good%20first%20issue):**
    entries that need a release day or a code or data link (all of them are on [help wanted](help-wanted.md)).
 4. **Add a model's score** with the page it came from (below).
 
