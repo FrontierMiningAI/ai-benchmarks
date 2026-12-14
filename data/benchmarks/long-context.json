@@ -1,5 +1,23 @@
 [
   {
+    "name": "Beyond Recall",
+    "domain": "long-context",
+    "category": "Long-term memory",
+    "date": "2026-12-11",
+    "org": "Institute of Automation, Chinese Academy of Sciences",
+    "maker": "academia",
+    "description": "Questions need evidence from images, videos and PDFs spread across multi-session conversations, testing memory retrieval, reasoning and management over 11 tasks.",
+    "size": "1,269 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.18117",
+    "site": "https://beyond-recall.github.io/",
+    "code": "https://github.com/Moritze-Chenyu/BeyondRecall",
+    "data": "https://huggingface.co/datasets/Moritze-Chenyu/BeyondRecall"
+  },
+  {
     "name": "DejaVuBench",
     "domain": "long-context",
     "category": "Agent memory and context",

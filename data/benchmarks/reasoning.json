@@ -1,5 +1,22 @@
 [
   {
+    "name": "SwingState",
+    "domain": "reasoning",
+    "category": "Forecasting",
+    "date": "2026-12-10",
+    "org": "Carnegie Mellon University",
+    "maker": "academia",
+    "description": "Agents forecast 506 races in the 2026 U.S. midterms over five weeks with web search; scored by Brier loss against outcomes and Polymarket prices.",
+    "size": "506 races",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.17741",
+    "site": "https://www.swingstatebench.com",
+    "code": "https://github.com/nextBillyonair/SwingState"
+  },
+  {
     "name": "ARC-AGI-4",
     "domain": "reasoning",
     "category": "Abstract reasoning",

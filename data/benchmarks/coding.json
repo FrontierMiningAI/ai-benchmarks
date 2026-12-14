@@ -1,5 +1,38 @@
 [
   {
+    "name": "Harness Benchmark (Vals)",
+    "domain": "coding",
+    "category": "Indexes and suites",
+    "date": "2026-12-10",
+    "org": "Vals AI",
+    "maker": "company",
+    "description": "Runs three frontier models in their lab's harness and in Pi and OpenCode on 155 tasks from five coding benchmarks; reports score, cost and duration.",
+    "size": "155 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://www.vals.ai/benchmarks/harness-benchmark"
+  },
+  {
+    "name": "GoodCodeBench",
+    "domain": "coding",
+    "category": "Code review, testing and understanding",
+    "date": "2026-12-04",
+    "org": "Peking University; Microsoft Research",
+    "maker": "academia",
+    "description": "Agents edit repositories to address real maintainability review comments; patches that pass tests are graded by three LLM judges and static complexity and duplication checks.",
+    "size": "100 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.07307",
+    "site": "https://peiyangliu.github.io/GoodCodeBench/",
+    "code": "https://github.com/PeiYangLiu/GoodCodeBench",
+    "data": "https://huggingface.co/datasets/PeiyangLiu/GoodCodeBench"
+  },
+  {
     "name": "OntologyBench",
     "domain": "coding",
     "category": "Data science and SQL",

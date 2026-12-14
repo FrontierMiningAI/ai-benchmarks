@@ -1,5 +1,38 @@
 [
   {
+    "name": "CyberPlayground",
+    "domain": "security",
+    "category": "Code and binary analysis",
+    "date": "2026-12-11",
+    "org": "Tsinghua University; Nanyang Technological University",
+    "maker": "academia",
+    "description": "Agents blindly audit 90 open-source projects seeded with 501 synthesized vulnerabilities, submitting a runnable proof per finding; scored by verified recall.",
+    "size": "178 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.18102",
+    "code": "https://github.com/cyberplayground-bench/cyberplayground",
+    "data": "https://huggingface.co/datasets/cyberplayground-bench/cyberplayground"
+  },
+  {
+    "name": "PatchlessBench",
+    "domain": "security",
+    "category": "Code and binary analysis",
+    "date": "2026-12-08",
+    "org": "Otori AI",
+    "maker": "company",
+    "description": "Agents triage 200 recent commits across five repositories and flag the ones that silently fix high-severity vulnerabilities; scored by recall, with precision reported.",
+    "size": "100 tasks (40 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.13924",
+    "code": "https://github.com/otori-ai/patchlessbench"
+  },
+  {
     "name": "ExploitBench PLUS",
     "domain": "security",
     "category": "Vulnerability reproduction and exploitation",
