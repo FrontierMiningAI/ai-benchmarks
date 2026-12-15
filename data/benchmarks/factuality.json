@@ -238,7 +238,9 @@
     "access": "open",
     "status": "released",
     "agentic": false,
-    "paper": "https://arxiv.org/abs/2504.11975"
+    "paper": "https://arxiv.org/abs/2504.11975",
+    "code": "https://github.com/Helsinki-NLP/mu-shroom",
+    "data": "https://huggingface.co/datasets/Helsinki-NLP/mu-shroom"
   },
   {
     "name": "Open RAG Benchmark",
