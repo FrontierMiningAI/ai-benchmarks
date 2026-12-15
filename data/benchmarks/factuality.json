@@ -13,7 +13,8 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2602.23184",
-    "code": "https://github.com/IBM/mt-rag-benchmark"
+    "code": "https://github.com/IBM/mt-rag-benchmark",
+    "data": "https://github.com/IBM/mt-rag-benchmark/tree/main/mtragun-human"
   },
   {
     "name": "KGHaluBench",
@@ -53,8 +54,8 @@
     "org": "Google DeepMind; Kaggle",
     "maker": "ai-lab",
     "description": "Combines grounding, parametric recall, search-assisted and image-based factuality tests into one averaged FACTS score with private sets.",
-    "size": "3,513 examples",
-    "access": "open",
+    "size": "3,513 public examples",
+    "access": "partial",
     "status": "released",
     "agentic": false,
     "paper": "https://arxiv.org/abs/2512.10791",
@@ -300,7 +301,8 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2501.03468",
-    "code": "https://github.com/IBM/mt-rag-benchmark"
+    "code": "https://github.com/IBM/mt-rag-benchmark",
+    "data": "https://github.com/IBM/mt-rag-benchmark/tree/main/mtrag-human"
   },
   {
     "name": "FACTS Grounding",
