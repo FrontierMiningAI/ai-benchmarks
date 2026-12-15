@@ -2,16 +2,17 @@
 
 Expert questions, abstract reasoning, logic, puzzles and forecasting.
 
-46 benchmarks (33 open, 7 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
+47 benchmarks (34 open, 7 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (11) · [Expert knowledge exams](#expert-knowledge-exams) (9) · [Forecasting](#forecasting) (9) · [Logic and puzzles](#logic-and-puzzles) (9) · [Abstract reasoning](#abstract-reasoning) (4) · [Judging and argument evaluation](#judging-and-argument-evaluation) (4)
+Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (12) · [Expert knowledge exams](#expert-knowledge-exams) (9) · [Forecasting](#forecasting) (9) · [Logic and puzzles](#logic-and-puzzles) (9) · [Abstract reasoning](#abstract-reasoning) (4) · [Judging and argument evaluation](#judging-and-argument-evaluation) (4)
 
 ## General and commonsense reasoning
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **PreferTripPlan**<br><sub>🟢 open<br>Technical University of Darmstadt; Queen's University (academia) · 225 test queries; 1,000 in the large split</sub> | Dec&nbsp;14,&nbsp;2026 | Models write multi-day, multi-city travel plans that honor structured user preferences and long-term profiles; verifiers check each preference component. | [paper](https://arxiv.org/abs/2612.22794) · [code](https://github.com/UKPLab/arxiv2026-prefertripplan) · [data](https://huggingface.co/datasets/UKPLab/PreferTripPlan) |
 | **AA-Symmetry** ★<br><sub>🔒 closed<br>Artificial Analysis (company) · 120</sub> | Nov&nbsp;8,&nbsp;2026 | Model must give the same answer and stable probabilities when options are reordered, reworded or negated; scored by a Symmetry Score. | [site](https://artificialanalysis.ai/evaluations/aa-symmetry) |
 | **LongCoT**<br><sub>🟢 open<br>University of Oxford; Lawrence Livermore National Laboratory (academia) · 2,500 problems</sub> | Apr&nbsp;15,&nbsp;2026 | Short problems in chemistry, math, computing, chess and logic whose solutions require very long chains of dependent steps; accuracy. | [paper](https://arxiv.org/abs/2604.14140) · [data](https://huggingface.co/datasets/LongHorizonReasoning/longcot) |
 | **General365**<br><sub>🟢 open<br>Meituan (AI lab) · 1,460 problems</sub> | Apr&nbsp;13,&nbsp;2026 | General reasoning problems needing only K-12 knowledge across eight categories, each seed with variants to curb memorization; accuracy. | [paper](https://arxiv.org/abs/2604.11778) · [code](https://github.com/meituan-longcat/General365) · [data](https://huggingface.co/datasets/meituan-longcat/General365_Public) · [site](https://general365.github.io/) |

@@ -31,7 +31,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **PWS-Health**<br><sub>Parallel Web Systems</sub> | [Medicine & Health](domains/medicine.md) | Nov&nbsp;2026 | [site](https://parallel.ai/benchmarks) | the day: `YYYY-MM-DD` |
 | **PWS-Legal**<br><sub>Parallel Web Systems</sub> | [Law](domains/law.md) | Nov&nbsp;2026 | [site](https://parallel.ai/benchmarks) | the day: `YYYY-MM-DD` |
 | **RealmPathology**<br><sub>micro1</sub> | [Medicine & Health](domains/medicine.md) | Nov&nbsp;2026 | [site](https://www.micro1.ai/benchmarks/realm-pathology) | the day: `YYYY-MM-DD` |
-| **SWE-kernel-bench**<br><sub>IBM Research</sub> | [Software Engineering](domains/coding.md) | Nov&nbsp;2026 | [code](https://github.com/IBM/swe-kernel-bench) | the day: `YYYY-MM-DD` |
+| **SWE-kernel-bench**<br><sub>IBM Research</sub> | [Software Engineering](domains/coding.md) | Nov&nbsp;2026 | [paper](https://arxiv.org/abs/2612.21630) · [code](https://github.com/IBM/swe-kernel-bench) | the day: `YYYY-MM-DD` |
 | **Tax Bench (Turing)**<br><sub>Turing</sub> | [Finance & Accounting](domains/finance.md) | Nov&nbsp;2026 | [site](https://bench.turing.com/tax-bench/) | the day: `YYYY-MM-DD` |
 | **Toloka Arena**<br><sub>Toloka</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Nov&nbsp;2026 | [site](https://toloka.ai/arena) | the day: `YYYY-MM-DD` |
 | **a2-bench**<br><sub>Salesforce AI Research</sub> | [General Agents](domains/general-agents.md) | Oct&nbsp;2026 | [code](https://github.com/SalesforceAIResearch/a2-bench) | the day: `YYYY-MM-DD` |

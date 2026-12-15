@@ -2,11 +2,11 @@
 
 Physics, chemistry, biology and engineering problems, lab work and scientific discovery.
 
-83 benchmarks (63 open, 11 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
+84 benchmarks (64 open, 11 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (20) · [Scientific discovery](#scientific-discovery) (16) · [Chemistry and materials](#chemistry-and-materials) (14) · [Physics](#physics) (13) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Literature and research coding](#literature-and-research-coding) (4) · [Earth and space science](#earth-and-space-science) (3)
+Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (20) · [Scientific discovery](#scientific-discovery) (17) · [Chemistry and materials](#chemistry-and-materials) (14) · [Physics](#physics) (13) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Literature and research coding](#literature-and-research-coding) (4) · [Earth and space science](#earth-and-space-science) (3)
 
 ## Biology and life sciences
 
@@ -37,6 +37,7 @@ Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (20) · 
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **ChemVerse**<br><sub>🟢 open · 🤖 agent<br>Henlius; Qingyan Technology (company) · 40 worlds</sub> | Dec&nbsp;12,&nbsp;2026 | Agents experiment in generated chemical worlds with hidden reaction networks to find and make compounds meeting value, toxicity and yield targets; the simulator scores runs. | [paper](https://arxiv.org/abs/2612.19752) · [code](https://github.com/WorldEditors/chemical_discovery_agents) |
 | **AI4Sci-Bench** ★<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 100</sub> | Dec&nbsp;7,&nbsp;2026 | Agents run full scientific analyses from raw data or simulators for hours with no method given, verified by rerunning code against sealed references. | [code](https://github.com/scaleapi/ai4sci-benchmark-public) · [data](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) · [site](https://labs.scale.com/leaderboard) |
 | **FrontierExperiment**<br><sub>🔒 closed · 🤖 agent<br>Deep Principle (company) · 100 lab records from ten labs</sub> | Dec&nbsp;7,&nbsp;2026 | Agents design experiments, write protocols and read raw data from unpublished lab records, failed runs included; a pass needs 8/10 and every critical check. | [site](https://blog.deepprinciple.com/introducing-frontierexperiment/) |
 | **Newtonometry**<br><sub>🟡 partial · 🤖 agent<br>Surge AI (company)</sub> | Dec&nbsp;1,&nbsp;2026 | Agents investigate messy real evidence (recordings, instrument data, scans, code) to reach scientific conclusions; expert rubrics plus computational checks, pass at 95% criteria. | [data](https://huggingface.co/datasets/surgeai/Newtonometry) · [site](https://surgehq.ai/benchmarks/newtonometry) |

@@ -2,11 +2,11 @@
 
 Operating desktop and mobile interfaces, and getting work done in a shell.
 
-46 benchmarks (39 open, 2 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=computer-use)
+47 benchmarks (40 open, 2 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=computer-use)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Desktop tasks](#desktop-tasks) (13) · [Terminal and shell](#terminal-and-shell) (11) · [Office and enterprise work](#office-and-enterprise-work) (7) · [GUI grounding](#gui-grounding) (5) · [Scientific and creative software](#scientific-and-creative-software) (4) · [Mobile apps](#mobile-apps) (3) · [Suites and trajectory judges](#suites-and-trajectory-judges) (3)
+Sub-categories: [Desktop tasks](#desktop-tasks) (13) · [Terminal and shell](#terminal-and-shell) (11) · [Office and enterprise work](#office-and-enterprise-work) (7) · [GUI grounding](#gui-grounding) (5) · [Scientific and creative software](#scientific-and-creative-software) (5) · [Mobile apps](#mobile-apps) (3) · [Suites and trajectory judges](#suites-and-trajectory-judges) (3)
 
 ## Desktop tasks
 
@@ -68,6 +68,7 @@ Sub-categories: [Desktop tasks](#desktop-tasks) (13) · [Terminal and shell](#te
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **BlenderArena**<br><sub>🟢 open · 🤖 agent<br>Seele AI (company) · 202 tasks</sub> | Dec&nbsp;12,&nbsp;2026 | Agents complete technical-art production tasks inside Blender, from modeling to rigging and retargeting; a task-specific evaluator grades only the final deliverable. | [paper](https://arxiv.org/abs/2612.19785) · [code](https://github.com/SeeleAI/BlenderArena) · [data](https://huggingface.co/datasets/SEELE-AI/BlenderArena) |
 | **Euterpe**<br><sub>🟢 open · 🤖 agent<br>Halluminate (company) · 75 clips</sub> | Dec&nbsp;4,&nbsp;2026 | Computer-use agents on an offline Ubuntu desktop transcribe an instrument from 10-second music clips to MIDI; scored against answer keys. | [code](https://github.com/Halluminate/EuterpeBench) · [site](https://halluminate.ai/blog/euterpe) |
 | **BlenderWorld**<br><sub>🟢 open · 🤖 agent<br>Alibaba Qwen (AI lab) · 223</sub> | Oct&nbsp;14,&nbsp;2026 | Visual agents build Blender projects from text, image or video references; renders are graded on 2,651 binary rubric items plus visual quality. | [paper](https://arxiv.org/abs/2610.23986) · [code](https://github.com/QwenLM/BlenderWorld) · [data](https://huggingface.co/datasets/Qwen/BlenderWorld) |
 | **OSWorld-Science**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University; UCLA; University of Waterloo (academia) · 146 tasks</sub> | Sep&nbsp;30,&nbsp;2026 | Computer-use agents learn and operate scientific desktop software (chemistry, pathology, statistics, simulation) in virtual machines; tasks verified by execution checks. | [paper](https://arxiv.org/abs/2609.39903) · [code](https://github.com/DiscoAILab/OSWorld-Science) · [data](https://huggingface.co/datasets/SciAILab/OSWorld-Science-data) |

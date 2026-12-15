@@ -2,11 +2,11 @@
 
 Games, business simulations and text worlds.
 
-31 benchmarks (23 open, 2 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+32 benchmarks (23 open, 2 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (13) · [Board and card games](#board-and-card-games) (5) · [Building and management simulations](#building-and-management-simulations) (4) · [Minecraft](#minecraft) (3) · [Puzzles](#puzzles) (3) · [Text games](#text-games) (3)
+Sub-categories: [Video games](#video-games) (13) · [Board and card games](#board-and-card-games) (5) · [Building and management simulations](#building-and-management-simulations) (5) · [Minecraft](#minecraft) (3) · [Puzzles](#puzzles) (3) · [Text games](#text-games) (3)
 
 ## Video games
 
@@ -40,6 +40,7 @@ Sub-categories: [Video games](#video-games) (13) · [Board and card games](#boar
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Subway Bench**<br><sub>🔒 closed · 🤖 agent<br>Basis (company)</sub> | Dec&nbsp;14,&nbsp;2026 | Agents run a simulated New York subway for 30 years through 48 tools, setting service, fares, repairs and new lines; ranked by adjusted daily trips. | [site](https://subwaybench.com/) |
 | **RollerCoasterTycoonBench** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company)</sub> | Nov&nbsp;19,&nbsp;2026 | Decision models run a RollerCoaster Tycoon 2 park for three in-game years, one multiple-choice decision a week, scored on guests, rating and value. | [site](https://www.vals.ai/benchmarks/rctbench) |
 | **Time Horizon Index: KSP** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 30</sub> | Jul&nbsp;2026 | An agent builds and flies rockets in Kerbal Space Program across 30 missions, scored by refereed telemetry of completed missions. | [site](https://www.vals.ai/benchmarks/time_horizon_index) |
 | **StarDojo**<br><sub>🟢 open · 🤖 agent<br>Nanyang Technological University; Harbin Institute of Technology, Shenzhen (academia)</sub> | Jul&nbsp;10,&nbsp;2025 | Stardew Valley tasks in farming, crafting, exploration, combat and social life for agentic multimodal LLMs; success rate. | [paper](https://arxiv.org/abs/2507.07445) · [code](https://github.com/WeihaoTan/StarDojo) |
