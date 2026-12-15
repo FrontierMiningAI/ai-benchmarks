@@ -1,5 +1,21 @@
 [
   {
+    "name": "ChemVerse",
+    "domain": "science",
+    "category": "Scientific discovery",
+    "date": "2026-12-12",
+    "org": "Henlius; Qingyan Technology",
+    "maker": "company",
+    "description": "Agents experiment in generated chemical worlds with hidden reaction networks to find and make compounds meeting value, toxicity and yield targets; the simulator scores runs.",
+    "size": "40 worlds",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.19752",
+    "code": "https://github.com/WorldEditors/chemical_discovery_agents"
+  },
+  {
     "name": "FrontierEE Bench",
     "domain": "science",
     "category": "Scientific discovery",

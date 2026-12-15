@@ -1,5 +1,22 @@
 [
   {
+    "name": "PreferTripPlan",
+    "domain": "reasoning",
+    "category": "General and commonsense reasoning",
+    "date": "2026-12-14",
+    "org": "Technical University of Darmstadt; Queen's University",
+    "maker": "academia",
+    "description": "Models write multi-day, multi-city travel plans that honor structured user preferences and long-term profiles; verifiers check each preference component.",
+    "size": "225 test queries; 1,000 in the large split",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.22794",
+    "code": "https://github.com/UKPLab/arxiv2026-prefertripplan",
+    "data": "https://huggingface.co/datasets/UKPLab/PreferTripPlan"
+  },
+  {
     "name": "SwingState",
     "domain": "reasoning",
     "category": "Forecasting",
