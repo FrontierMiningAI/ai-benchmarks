@@ -138,7 +138,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Artificial Analysis Intelligence Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Jan&nbsp;2024 | [site](https://artificialanalysis.ai/) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (76)
+## A code or data link (75)
 
 These are open or partly open, but we have no link to their code or tasks.
 
@@ -209,7 +209,6 @@ These are open or partly open, but we have no link to their code or tasks.
 | **Bar Exam QA and Housing Statute QA**<br><sub>Stanford University</sub> | [Law](domains/law.md) | May&nbsp;6,&nbsp;2025 | [paper](https://arxiv.org/abs/2505.03970) | `code` or `data` |
 | **Deep Research Bench (FutureSearch)**<br><sub>FutureSearch</sub> | [Web Browsing & Deep Research](domains/web.md) | May&nbsp;6,&nbsp;2025 | [paper](https://arxiv.org/abs/2506.06287) · [site](https://drb.futuresearch.ai/) | `code` or `data` |
 | **Virology Capabilities Test (VCT)**<br><sub>SecureBio; Center for AI Safety</sub> | [Safety & Alignment](domains/safety.md) | Apr&nbsp;21,&nbsp;2025 | [paper](https://arxiv.org/abs/2504.16137) · [site](https://securebio.org/virologytest/) | `code` or `data` |
-| **Mu-SHROOM**<br><sub>University of Helsinki</sub> | [Factuality & Hallucination](domains/factuality.md) | Apr&nbsp;16,&nbsp;2025 | [paper](https://arxiv.org/abs/2504.11975) | `code` or `data` |
 | **ASIMOV**<br><sub>Google DeepMind</sub> | [Embodied & Spatial Reasoning](domains/embodied.md) | Mar&nbsp;11,&nbsp;2025 | [paper](https://arxiv.org/abs/2503.08663) · [site](https://asimov-benchmark.github.io/) | `code` or `data` |
 | **BEARCUBS**<br><sub>UMass Amherst; University of Maryland</sub> | [Web Browsing & Deep Research](domains/web.md) | Mar&nbsp;10,&nbsp;2025 | [paper](https://arxiv.org/abs/2503.07919) · [site](https://bear-cubs.github.io/) | `code` or `data` |
 | **OTIS Mock AIME**<br><sub>Epoch AI</sub> | [Math](domains/math.md) | Mar&nbsp;6,&nbsp;2025 | [site](https://epoch.ai/benchmarks/otis-mock-aime-2024-2025) | `code` or `data` |

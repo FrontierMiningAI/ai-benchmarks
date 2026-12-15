@@ -43,7 +43,7 @@ Sub-categories: [Grounded and retrieval answers](#grounded-and-retrieval-answers
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **CiteEval**<br><sub>🟢 open<br>Amazon (AI lab)</sub> | Jun&nbsp;2,&nbsp;2025 | Principle-driven benchmark and metric for judging citation quality in source-attributed answers; agreement with human judgments. | [paper](https://arxiv.org/abs/2506.01829) · [code](https://github.com/amazon-science/CiteEval) |
-| **Mu-SHROOM**<br><sub>🟢 open<br>University of Helsinki (academia)</sub> | Apr&nbsp;16,&nbsp;2025 | SemEval-2025 shared task: mark hallucinated spans in model answers across 14 languages; span-level IoU and correlation. | [paper](https://arxiv.org/abs/2504.11975) |
+| **Mu-SHROOM**<br><sub>🟢 open<br>University of Helsinki (academia)</sub> | Apr&nbsp;16,&nbsp;2025 | SemEval-2025 shared task: mark hallucinated spans in model answers across 14 languages; span-level IoU and correlation. | [paper](https://arxiv.org/abs/2504.11975) · [code](https://github.com/Helsinki-NLP/mu-shroom) · [data](https://huggingface.co/datasets/Helsinki-NLP/mu-shroom) |
 | **MEMERAG**<br><sub>🟢 open<br>Amazon (AI lab)</sub> | Feb&nbsp;24,&nbsp;2025 | Automatic RAG evaluators judge faithfulness and relevance of answers in several languages; agreement with expert human labels. | [paper](https://arxiv.org/abs/2502.17163) · [code](https://github.com/amazon-science/MEMERAG) |
 
 ## Hallucination suites
