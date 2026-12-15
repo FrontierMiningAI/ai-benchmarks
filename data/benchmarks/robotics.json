@@ -1,5 +1,21 @@
 [
   {
+    "name": "CurrentDojo",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-12-12",
+    "org": "Current Robotics",
+    "maker": "company",
+    "description": "Frontier LLMs directly control four real robots, including a humanoid and dexterous hands, on tasks from terrain traversal to tool use; scored by mean progress.",
+    "size": "18 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.19531",
+    "site": "https://current-robotics.com/currentdojo"
+  },
+  {
     "name": "Robot Daily Exam",
     "domain": "robotics",
     "category": "LLM agents controlling robots",

@@ -1,5 +1,19 @@
 [
   {
+    "name": "Subway Bench",
+    "domain": "games",
+    "category": "Building and management simulations",
+    "date": "2026-12-14",
+    "org": "Basis",
+    "maker": "company",
+    "description": "Agents run a simulated New York subway for 30 years through 48 tools, setting service, fares, repairs and new lines; ranked by adjusted daily trips.",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://subwaybench.com/"
+  },
+  {
     "name": "GameStation",
     "domain": "games",
     "category": "Video games",

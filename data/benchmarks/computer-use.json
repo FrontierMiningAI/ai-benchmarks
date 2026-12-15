@@ -1,5 +1,22 @@
 [
   {
+    "name": "BlenderArena",
+    "domain": "computer-use",
+    "category": "Scientific and creative software",
+    "date": "2026-12-12",
+    "org": "Seele AI",
+    "maker": "company",
+    "description": "Agents complete technical-art production tasks inside Blender, from modeling to rigging and retargeting; a task-specific evaluator grades only the final deliverable.",
+    "size": "202 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.19785",
+    "code": "https://github.com/SeeleAI/BlenderArena",
+    "data": "https://huggingface.co/datasets/SEELE-AI/BlenderArena"
+  },
+  {
     "name": "Euterpe",
     "domain": "computer-use",
     "category": "Scientific and creative software",
