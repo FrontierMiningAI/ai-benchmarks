@@ -50,7 +50,7 @@
     "name": "FACTS Benchmark Suite",
     "domain": "factuality",
     "category": "Hallucination suites",
-    "date": "2025-12-11",
+    "date": "2025-12-09",
     "org": "Google DeepMind; Kaggle",
     "maker": "ai-lab",
     "description": "Combines grounding, parametric recall, search-assisted and image-based factuality tests into one averaged FACTS score with private sets.",
