@@ -2,7 +2,7 @@
 
 Whether answers are true, grounded in their sources and honest about what the model doesn't know.
 
-21 benchmarks (19 open, 1 partial, 1 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=factuality)
+21 benchmarks (18 open, 2 partial, 1 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=factuality)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
@@ -12,12 +12,12 @@ Sub-categories: [Grounded and retrieval answers](#grounded-and-retrieval-answers
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
-| **MTRAG-UN**<br><sub>🟢 open<br>IBM Research (AI lab) · 666</sub> | Feb&nbsp;26,&nbsp;2026 | Multi-turn RAG conversations probing open challenges such as unanswerable and underspecified questions across six domains with corpora. | [paper](https://arxiv.org/abs/2602.23184) · [code](https://github.com/IBM/mt-rag-benchmark) |
+| **MTRAG-UN**<br><sub>🟢 open<br>IBM Research (AI lab) · 666</sub> | Feb&nbsp;26,&nbsp;2026 | Multi-turn RAG conversations probing open challenges such as unanswerable and underspecified questions across six domains with corpora. | [paper](https://arxiv.org/abs/2602.23184) · [code](https://github.com/IBM/mt-rag-benchmark) · [data](https://github.com/IBM/mt-rag-benchmark/tree/main/mtragun-human) |
 | **GaRAGe**<br><sub>🟢 open<br>Amazon (AI lab) · 2366</sub> | Jun&nbsp;9,&nbsp;2025 | Models write long-form RAG answers; grounding passages are annotated so relevance use, attribution and deflection are scored. | [paper](https://arxiv.org/abs/2506.07671) · [code](https://github.com/amazon-science/GaRAGe) |
 | **BenchmarkQED**<br><sub>🟢 open<br>Microsoft Research (AI lab)</sub> | Jun&nbsp;5,&nbsp;2025 | Synthesises local-to-global queries over datasets and judges RAG answers pairwise on comprehensiveness, diversity, empowerment and relevance. | [code](https://github.com/microsoft/benchmark-qed) · [site](https://www.microsoft.com/en-us/research/blog/benchmarkqed-automated-benchmarking-of-rag-systems/) |
 | **SealQA**<br><sub>🟢 open<br>Virginia Tech (academia)</sub> | Jun&nbsp;1,&nbsp;2025 | Fact-seeking questions where web search returns conflicting, noisy or unhelpful results; accuracy with and without search. | [paper](https://arxiv.org/abs/2506.01062) · [data](https://huggingface.co/datasets/vtllms/sealqa) |
 | **Open RAG Benchmark**<br><sub>🟢 open<br>Vectara (company)</sub> | Apr&nbsp;2025 | RAG systems answer queries over 1,000 arXiv PDFs mixing text, tables and images; evaluated end to end with Open RAG Eval. | [code](https://github.com/vectara/open-rag-eval) · [data](https://huggingface.co/datasets/vectara/open_ragbench) |
-| **MTRAG**<br><sub>🟢 open<br>IBM Research (AI lab) · 842</sub> | Jan&nbsp;7,&nbsp;2025 | Systems answer multi-turn conversational questions with retrieval across four domains; generation judged by human and automatic metrics. | [paper](https://arxiv.org/abs/2501.03468) · [code](https://github.com/IBM/mt-rag-benchmark) |
+| **MTRAG**<br><sub>🟢 open<br>IBM Research (AI lab) · 842</sub> | Jan&nbsp;7,&nbsp;2025 | Systems answer multi-turn conversational questions with retrieval across four domains; generation judged by human and automatic metrics. | [paper](https://arxiv.org/abs/2501.03468) · [code](https://github.com/IBM/mt-rag-benchmark) · [data](https://github.com/IBM/mt-rag-benchmark/tree/main/mtrag-human) |
 | **FACTS Grounding**<br><sub>🟢 open<br>Google DeepMind; Google Research (AI lab) · 1,719 examples</sub> | Jan&nbsp;6,&nbsp;2025 | Long documents with user requests; responses must be fully grounded in the document, judged by several LLM judges. | [paper](https://arxiv.org/abs/2501.03200) · [data](https://huggingface.co/datasets/google/FACTS-grounding-public) · [site](https://www.kaggle.com/benchmarks/google/facts-grounding) |
 
 ## Long-form and multi-turn factuality
@@ -50,6 +50,6 @@ Sub-categories: [Grounded and retrieval answers](#grounded-and-retrieval-answers
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
-| **FACTS Benchmark Suite**<br><sub>🟢 open<br>Google DeepMind; Kaggle (AI lab) · 3,513 examples</sub> | Dec&nbsp;11,&nbsp;2025 | Combines grounding, parametric recall, search-assisted and image-based factuality tests into one averaged FACTS score with private sets. | [paper](https://arxiv.org/abs/2512.10791) · [site](https://www.kaggle.com/benchmarks/google/facts) |
+| **FACTS Benchmark Suite**<br><sub>🟡 partial<br>Google DeepMind; Kaggle (AI lab) · 3,513 public examples</sub> | Dec&nbsp;9,&nbsp;2025 | Combines grounding, parametric recall, search-assisted and image-based factuality tests into one averaged FACTS score with private sets. | [paper](https://arxiv.org/abs/2512.10791) · [site](https://www.kaggle.com/benchmarks/google/facts) |
 | **HalluLens**<br><sub>🟢 open<br>Meta FAIR (AI lab)</sub> | Apr&nbsp;24,&nbsp;2025 | Taxonomy-based suite of dynamically generated extrinsic and intrinsic hallucination tasks, including refusal and false-premise cases. | [paper](https://arxiv.org/abs/2504.17550) · [code](https://github.com/facebookresearch/HalluLens) |
 | **HALoGEN**<br><sub>🟢 open<br>University of Washington (academia) · 10,923 prompts</sub> | Jan&nbsp;14,&nbsp;2025 | Prompts in nine domains (code, citations, summaries and more) with automatic verifiers that check atomic generated facts. | [paper](https://arxiv.org/abs/2501.08292) · [code](https://github.com/AbhilashaRavichander/HALoGEN) · [data](https://huggingface.co/datasets/lasha-nlp/HALoGEN-prompts) |

@@ -8748,7 +8748,8 @@
    "featured": false,
    "agentic": false,
    "paper": "https://arxiv.org/abs/2602.23184",
-   "code": "https://github.com/IBM/mt-rag-benchmark"
+   "code": "https://github.com/IBM/mt-rag-benchmark",
+   "data": "https://github.com/IBM/mt-rag-benchmark/tree/main/mtragun-human"
   },
   {
    "name": "Putnam 2025",
@@ -10251,21 +10252,6 @@
    "data": "https://huggingface.co/datasets/google/deepsearchqa"
   },
   {
-   "name": "FACTS Benchmark Suite",
-   "domain": "factuality",
-   "category": "Hallucination suites",
-   "date": "2025-12-11",
-   "org": "Google DeepMind; Kaggle",
-   "maker": "ai-lab",
-   "description": "Combines grounding, parametric recall, search-assisted and image-based factuality tests into one averaged FACTS score with private sets.",
-   "size": "3,513 examples",
-   "access": "open",
-   "status": "released",
-   "agentic": false,
-   "paper": "https://arxiv.org/abs/2512.10791",
-   "site": "https://www.kaggle.com/benchmarks/google/facts"
-  },
-  {
    "name": "Investment Banking Modeling Tasks (OpenAI internal)",
    "domain": "finance",
    "category": "Banking, deals and modeling",
@@ -10340,6 +10326,21 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2512.08868",
    "data": "https://huggingface.co/datasets/Alibaba-NLP/EcomBench"
+  },
+  {
+   "name": "FACTS Benchmark Suite",
+   "domain": "factuality",
+   "category": "Hallucination suites",
+   "date": "2025-12-09",
+   "org": "Google DeepMind; Kaggle",
+   "maker": "ai-lab",
+   "description": "Combines grounding, parametric recall, search-assisted and image-based factuality tests into one averaged FACTS score with private sets.",
+   "size": "3,513 public examples",
+   "access": "partial",
+   "status": "released",
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2512.10791",
+   "site": "https://www.kaggle.com/benchmarks/google/facts"
   },
   {
    "name": "OfficeQA",
@@ -20783,7 +20784,8 @@
    "featured": false,
    "agentic": false,
    "paper": "https://arxiv.org/abs/2501.03468",
-   "code": "https://github.com/IBM/mt-rag-benchmark"
+   "code": "https://github.com/IBM/mt-rag-benchmark",
+   "data": "https://github.com/IBM/mt-rag-benchmark/tree/main/mtrag-human"
   },
   {
    "name": "FACTS Grounding",
