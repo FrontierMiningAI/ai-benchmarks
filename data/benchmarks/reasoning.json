@@ -1,5 +1,36 @@
 [
   {
+    "name": "HighSchoolBench",
+    "domain": "reasoning",
+    "category": "Expert knowledge exams",
+    "date": "2026-11-12",
+    "org": "Leibniz University Hannover; TIB Leibniz Information Centre for Science and Technology",
+    "maker": "academia",
+    "description": "Multiple-choice and open-ended questions from US grade 9-12 assessments and competitions, some with images; scored by exact match and answer-form metrics.",
+    "size": "9,856 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.20086",
+    "data": "https://huggingface.co/datasets/SciKnowOrg/HighSchoolBench-MCQ"
+  },
+  {
+    "name": "Human Behavior Bench",
+    "domain": "reasoning",
+    "category": "Forecasting",
+    "date": "2026-10-20",
+    "org": "Rehearsals; Google DeepMind; Kaggle",
+    "maker": "company",
+    "description": "Models predict how a given group of US adults splits across survey answers; scored by agreement with the group's real responses.",
+    "size": "1,199 tasks (239 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "site": "https://www.runrehearsals.com/human-behavior-bench"
+  },
+  {
     "name": "PreferTripPlan",
     "domain": "reasoning",
     "category": "General and commonsense reasoning",

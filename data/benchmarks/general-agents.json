@@ -1,5 +1,37 @@
 [
   {
+    "name": "AS1Bench",
+    "domain": "general-agents",
+    "category": "Indexes and suites",
+    "date": "2026-12-14",
+    "org": "Tencent WeChat",
+    "maker": "ai-lab",
+    "description": "Fast decision models make the small calls inside agent runs, from skill selection and memory relevance to verification and safety; scored by exact match.",
+    "size": "15,696 items",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.22634",
+    "data": "https://huggingface.co/datasets/tencent/AS1Bench"
+  },
+  {
+    "name": "ConstructionBench",
+    "domain": "general-agents",
+    "category": "Multi-agent collaboration",
+    "date": "2026-12-14",
+    "org": "Princeton University",
+    "maker": "academia",
+    "description": "Teams of up to 32 agents assemble jigsaw puzzles and 3D brick structures on a shared table without turns; measured by solve rate and speedup.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.22831",
+    "site": "https://addisonwu05.github.io/constructionbench-site/",
+    "code": "https://github.com/addisonwu05/ConstructionCollabBench"
+  },
+  {
     "name": "MuddleBench",
     "domain": "general-agents",
     "category": "Clarifying user intent",

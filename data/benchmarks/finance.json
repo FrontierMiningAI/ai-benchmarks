@@ -1,5 +1,21 @@
 [
   {
+    "name": "DeepFinance",
+    "domain": "finance",
+    "category": "Banking, deals and modeling",
+    "date": "2026-11-05",
+    "org": "Julius Research",
+    "maker": "company",
+    "description": "Agents complete private equity and investment banking assignments that take professionals about 27 hours, working from data rooms; scored on expert-written rubrics.",
+    "size": "21 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.10926",
+    "site": "https://www.juliusresearch.ai/blog/deep-finance"
+  },
+  {
     "name": "Mortgage-Bench",
     "domain": "finance",
     "category": "Banking, deals and modeling",

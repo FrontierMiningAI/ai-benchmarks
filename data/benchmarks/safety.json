@@ -1,5 +1,21 @@
 [
   {
+    "name": "A2XBench (A2X-MultiLabel)",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-12-14",
+    "org": "Salesforce AI Research",
+    "maker": "ai-lab",
+    "description": "Guard models flag privacy leaks, policy breaches and coordination failures in each message between two agents; scored by F1 and false alarms.",
+    "size": "782 sessions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.23324",
+    "code": "https://github.com/SalesforceAIResearch/A2XBench"
+  },
+  {
     "name": "EconSecBench",
     "domain": "safety",
     "category": "Agent safety",

@@ -1,5 +1,21 @@
 [
   {
+    "name": "STABench",
+    "domain": "medicine",
+    "category": "Medical imaging",
+    "date": "2026-12-15",
+    "org": "University of Edinburgh; University of Cambridge; University of Strathclyde",
+    "maker": "academia",
+    "description": "Vision-language models predict every instrument action in the next surgical segment from preceding video frames and workflow history; scored against annotated action triplets.",
+    "size": "7,120 examples",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.24762",
+    "code": "https://github.com/vios-s/STABench"
+  },
+  {
     "name": "Hospital-bench",
     "domain": "medicine",
     "category": "Records and administration",
