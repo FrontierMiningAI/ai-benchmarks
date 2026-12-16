@@ -1249,6 +1249,24 @@
     "code": "https://github.com/IBM/FailureSensorIQ"
   },
   {
+    "name": "ESGenius",
+    "domain": "professional",
+    "category": "Industry and public sector",
+    "date": "2025-06-02",
+    "org": "Nanyang Technological University",
+    "maker": "academia",
+    "description": "Multiple-choice questions on ESG and sustainability frameworks and standards, each linked to its source text; scored by accuracy, zero-shot and with retrieval.",
+    "size": "1,136 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2506.01646",
+    "site": "https://angel-ntu.github.io/ESGenius/",
+    "code": "https://github.com/ANGEL-NTU/ESGenius",
+    "data": "https://huggingface.co/datasets/cy0307/ESGenius"
+  },
+  {
     "name": "HERB",
     "domain": "professional",
     "category": "Documents, spreadsheets and data",
