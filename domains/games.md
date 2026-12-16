@@ -2,16 +2,17 @@
 
 Games, business simulations and text worlds.
 
-32 benchmarks (23 open, 2 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+34 benchmarks (24 open, 3 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (13) · [Board and card games](#board-and-card-games) (5) · [Building and management simulations](#building-and-management-simulations) (5) · [Minecraft](#minecraft) (3) · [Puzzles](#puzzles) (3) · [Text games](#text-games) (3)
+Sub-categories: [Video games](#video-games) (14) · [Board and card games](#board-and-card-games) (5) · [Building and management simulations](#building-and-management-simulations) (5) · [Puzzles](#puzzles) (4) · [Minecraft](#minecraft) (3) · [Text games](#text-games) (3)
 
 ## Video games
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **FactorioBench**<br><sub>🟢 open · 🤖 agent<br>Olam Labs (company) · 41 tasks</sub> | Dec&nbsp;14,&nbsp;2026 | Agents repair and build factories in Factorio worlds through ordinary Linux computer use; a replay of the saved game grades each world pass or fail. | [code](https://github.com/olamlabs/factorio-bench) · [data](https://huggingface.co/datasets/olamlabs/factorio-bench) · [site](https://olamlabs.ai/research/factorio-bench) |
 | **GameStation**<br><sub>🟢 open · 🤖 agent<br>University of Science and Technology of China; Ant Group (academia) · 130 tasks</sub> | Dec&nbsp;2,&nbsp;2026 | Multimodal agents play nine modern PC games from screenshots over hundreds of steps; an evaluator scores native task completion and milestone-based 0–100 progress. | [paper](https://arxiv.org/abs/2612.05164) · [code](https://github.com/xrose3159/GameStation) · [site](https://xrose3159.github.io/GameStation/) |
 | **SpeedrunBench**<br><sub>🟢 open · 🤖 agent<br>Patronus AI; University of Washington; Institute of Science Tokyo (company) · 9 games</sub> | Oct&nbsp;6,&nbsp;2026 | Agents try to finish games as fast as possible; completion times are compared with best-known human speedrun records. | [paper](https://arxiv.org/abs/2610.08076) · [code](https://github.com/patronus-ai/speedrun_bench) · [data](https://huggingface.co/datasets/PatronusAI/speedrunbench) |
 | **SpireClimb** ★<br><sub>🔒 closed · 🤖 agent<br>Epoch AI (nonprofit) · 135</sub> | Oct&nbsp;2026 | Models play Slay the Spire 1 and 2 at maximum difficulty through a computer-use harness, scored by averaged win rates. | [site](https://epoch.ai/benchmarks/spireclimb) |
@@ -46,6 +47,15 @@ Sub-categories: [Video games](#video-games) (13) · [Board and card games](#boar
 | **StarDojo**<br><sub>🟢 open · 🤖 agent<br>Nanyang Technological University; Harbin Institute of Technology, Shenzhen (academia)</sub> | Jul&nbsp;10,&nbsp;2025 | Stardew Valley tasks in farming, crafting, exploration, combat and social life for agentic multimodal LLMs; success rate. | [paper](https://arxiv.org/abs/2507.07445) · [code](https://github.com/WeihaoTan/StarDojo) |
 | **Factorio Learning Environment**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community)</sub> | Mar&nbsp;6,&nbsp;2025 | Agents write Python to build automated factories in Factorio; structured lab-play tasks and open-ended play scored by production throughput. | [paper](https://arxiv.org/abs/2503.09617) · [code](https://github.com/JackHopkins/factorio-learning-environment) · [site](https://jackhopkins.github.io/factorio-learning-environment/) |
 
+## Puzzles
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **WitnessBench**<br><sub>🟢 open · 🤖 agent<br>Fleet (company)</sub> | Sep&nbsp;26,&nbsp;2026 | Agents play unseen Witness-style line puzzles and must discover hidden rules by experiment; beaten levels scored against shortest solutions. | [paper](https://arxiv.org/abs/2609.32208) · [code](https://github.com/fleet-ai/witnessbench) · [site](https://witnessbench.ai) |
+| **DiG-bench**<br><sub>🟡 partial · 🤖 agent<br>Prefrontal (company) · 70 games (21 public)</sub> | Aug&nbsp;12,&nbsp;2026 | Agents play text-based games with unstated rules and win conditions, finding them by experiment; scored by the share of games won. | [paper](https://arxiv.org/abs/2608.12593) · [code](https://github.com/discos-research/dig-bench) · [site](https://digbench.ai) |
+| **BabaIsBench**<br><sub>🟢 open · 🤖 agent<br>Quesma (company) · 23</sub> | Jul&nbsp;16,&nbsp;2026 | Agents play Baba Is You levels through a text interface, rewriting rules to win; compared on levels solved, pass@k, time and cost. | [code](https://github.com/stared/baba-is-harbor) · [site](https://quesma.com/benchmarks/babaisbench/) |
+| **Chess Puzzles** ★<br><sub>🟢 open<br>Epoch AI (nonprofit) · 100</sub> | Dec&nbsp;10,&nbsp;2025 | Models receive a chess position in FEN and must give the single best move, scored by exact match with a Stockfish-derived key. | [code](https://github.com/epoch-research/chess-puzzles-mirror) · [site](https://epoch.ai/benchmarks/chess-puzzles) |
+
 ## Minecraft
 
 | Benchmark | Released | What it tests | Links |
@@ -53,14 +63,6 @@ Sub-categories: [Video games](#video-games) (13) · [Board and card games](#boar
 | **MineExplorer**<br><sub>🟢 open · 🤖 agent<br>Shanghai Jiao Tong University (academia)</sub> | May&nbsp;29,&nbsp;2026 | Open-world exploration tasks for multimodal agents in Minecraft, composed into implicit multi-hop goals that need little game-specific knowledge. | [paper](https://arxiv.org/abs/2605.30931) · [data](https://huggingface.co/datasets/meituan-longcat/MineExplorer) |
 | **MineAnyBuild**<br><sub>🟢 open · 🤖 agent<br>Sun Yat-sen University; Shanghai Jiao Tong University (academia)</sub> | May&nbsp;26,&nbsp;2025 | Agents generate executable building plans for Minecraft structures from multimodal instructions; evaluates spatial understanding, reasoning and creativity. | [paper](https://arxiv.org/abs/2505.20148) · [code](https://github.com/MineAnyBuild/MineAnyBuild) |
 | **MineCollab (MINDcraft)**<br><sub>🟢 open · 🤖 agent<br>UC San Diego (academia)</sub> | Apr&nbsp;24,&nbsp;2025 | Multi-agent Minecraft cooking, crafting and construction tasks requiring LLM agents to communicate and coordinate; success rate. | [paper](https://arxiv.org/abs/2504.17950) · [code](https://github.com/mindcraft-bots/mindcraft) · [site](https://mindcraft-minecollab.github.io/) |
-
-## Puzzles
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **WitnessBench**<br><sub>🟢 open · 🤖 agent<br>Fleet (company)</sub> | Sep&nbsp;26,&nbsp;2026 | Agents play unseen Witness-style line puzzles and must discover hidden rules by experiment; beaten levels scored against shortest solutions. | [paper](https://arxiv.org/abs/2609.32208) · [code](https://github.com/fleet-ai/witnessbench) · [site](https://witnessbench.ai) |
-| **BabaIsBench**<br><sub>🟢 open · 🤖 agent<br>Quesma (company) · 23</sub> | Jul&nbsp;16,&nbsp;2026 | Agents play Baba Is You levels through a text interface, rewriting rules to win; compared on levels solved, pass@k, time and cost. | [code](https://github.com/stared/baba-is-harbor) · [site](https://quesma.com/benchmarks/babaisbench/) |
-| **Chess Puzzles** ★<br><sub>🟢 open<br>Epoch AI (nonprofit) · 100</sub> | Dec&nbsp;10,&nbsp;2025 | Models receive a chess position in FEN and must give the single best move, scored by exact match with a Stockfish-derived key. | [code](https://github.com/epoch-research/chess-puzzles-mirror) · [site](https://epoch.ai/benchmarks/chess-puzzles) |
 
 ## Text games
 

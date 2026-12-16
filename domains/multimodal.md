@@ -2,11 +2,11 @@
 
 Understanding images, documents and charts, video, audio and speech.
 
-69 benchmarks (58 open, 4 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
+71 benchmarks (60 open, 4 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video and audio-visual](#video-and-audio-visual) (15) · [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (13) · [Documents, charts and OCR](#documents-charts-and-ocr) (10) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [General image understanding](#general-image-understanding) (7) · [Audio understanding](#audio-understanding) (6) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (3)
+Sub-categories: [Video and audio-visual](#video-and-audio-visual) (15) · [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (14) · [Documents, charts and OCR](#documents-charts-and-ocr) (10) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [Audio understanding](#audio-understanding) (7) · [General image understanding](#general-image-understanding) (7) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (3)
 
 ## Video and audio-visual
 
@@ -32,6 +32,7 @@ Sub-categories: [Video and audio-visual](#video-and-audio-visual) (15) · [Spoke
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **AV-DuplexBench**<br><sub>🟢 open<br>Renmin University of China; Xiaomi (academia) · 845 clips</sub> | Dec&nbsp;7,&nbsp;2026 | Real-time assistants, speaking or silent, must react to relevant sounds and sights and hold steady otherwise; nine tasks with their own metrics. | [paper](https://arxiv.org/abs/2612.11004) · [code](https://github.com/SeerRay-Lab/AV-DuplexBench) · [data](https://huggingface.co/datasets/SeerRay-Lab/AV_DuplexBench) · [site](https://seerray-lab.github.io/AV-DuplexBench/) |
 | **Speech Agent Arena** ★<br><sub>🔒 closed · 🤖 agent<br>Artificial Analysis (company) · 35 scenarios</sub> | Aug&nbsp;24,&nbsp;2026 | Paid participants talk live with two hidden speech-to-speech systems on agentic and non-agentic scenarios; preference Elo plus task-success rate from correct final tool calls. | [site](https://artificialanalysis.ai/articles/announcing-the-speech-agent-arena) |
 | **Cekura Bench**<br><sub>🟢 open · 🤖 agent<br>Cekura (company)</sub> | Aug&nbsp;2026 | Benchmarks voice-agent workflows, streaming speech-to-text, text-to-speech and voice red-teaming; per-suite accuracy, latency and pass metrics. | [code](https://github.com/cekura-ai/cekura-bench) · [data](https://huggingface.co/datasets/cekura/s2s-agent-bench) |
 | **EVA-Bench**<br><sub>🟢 open · 🤖 agent<br>ServiceNow (company) · 213</sub> | May&nbsp;13,&nbsp;2026 | Voice agents hold simulated bot-to-bot audio calls in enterprise domains; composite accuracy (EVA-A) and experience (EVA-X) scores. | [paper](https://arxiv.org/abs/2605.13841) · [code](https://github.com/ServiceNow/eva) · [data](https://huggingface.co/datasets/ServiceNow-AI/eva-bench) |
@@ -75,6 +76,18 @@ Sub-categories: [Video and audio-visual](#video-and-audio-visual) (15) · [Spoke
 | **MM-IQ**<br><sub>🟢 open<br>Tencent Hunyuan (AI lab) · 2,710 items</sub> | Feb&nbsp;2,&nbsp;2025 | Abstract visual reasoning items modeled on human IQ tests across eight reasoning paradigms; multiple-choice accuracy. | [paper](https://arxiv.org/abs/2502.00698) · [code](https://github.com/AceCHQ/MMIQ) · [data](https://huggingface.co/datasets/huanqia/MM-IQ) · [site](https://acechq.github.io/MMIQ-benchmark/) |
 | **EMMA**<br><sub>🟢 open<br>CUHK; Microsoft (academia) · 2,788 problems</sub> | Jan&nbsp;9,&nbsp;2025 | Math, physics, chemistry and coding problems that require reasoning jointly over images and text rather than either alone; accuracy. | [paper](https://arxiv.org/abs/2501.05444) · [data](https://huggingface.co/datasets/luckychao/EMMA) · [site](https://emma-benchmark.github.io/) |
 
+## Audio understanding
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **AudioGram**<br><sub>🟢 open<br>Zhejiang University (academia) · 618 cases</sub> | Dec&nbsp;14,&nbsp;2026 | Language models read numerical spectrograms and write programs that synthesize speech, sounds and music; graded on understanding, audio quality and instruction adherence. | [paper](https://arxiv.org/abs/2612.22854) · [code](https://github.com/MM-Speech/AudioGram) · [data](https://huggingface.co/datasets/DavidPigeon/AudioGram) · [site](https://david-pigeon.github.io/audiogram_proj_page/) |
+| **AudioDecisionBench**<br><sub>🟡 partial<br>Decagon (company) · 9989</sub> | Nov&nbsp;24,&nbsp;2026 | Decision models assign probabilities to options for audio-plus-text questions (speech, sounds, tone, timing); accuracy and expected accuracy. | [data](https://huggingface.co/datasets/decagon-ai/AudioDecisionBench-v0) · [site](https://decagon.ai/blog/audiodecisionbench-and-decibel) |
+| **AudioCapBench**<br><sub>🟢 open<br>Salesforce AI Research (AI lab) · 1000</sub> | Feb&nbsp;27,&nbsp;2026 | Multimodal models caption environmental sound, music and speech clips; captions are scored against references. | [paper](https://arxiv.org/abs/2602.23649) · [code](https://github.com/SalesforceAIResearch/AudioCapBench) |
+| **MMAU-Pro**<br><sub>🟢 open<br>University of Maryland (academia) · 5,305 instances</sub> | Aug&nbsp;19,&nbsp;2025 | Harder audio reasoning with long, multi-audio, spatial and open-ended items across speech, sound and music; accuracy. | [paper](https://arxiv.org/abs/2508.13992) · [data](https://huggingface.co/datasets/gamma-lab-umd/MMAU-Pro) · [site](https://sonalkum.github.io/mmau-pro/) |
+| **MMSU**<br><sub>🟢 open<br>Chinese University of Hong Kong (academia) · 5,000 questions</sub> | Jun&nbsp;5,&nbsp;2025 | Spoken language understanding and reasoning across 47 tasks covering phonetics, prosody, semantics and paralinguistics; accuracy. | [paper](https://arxiv.org/abs/2506.04779) · [data](https://huggingface.co/datasets/ddwang2000/MMSU) |
+| **MMAR**<br><sub>🟢 open<br>Shanghai Jiao Tong University (academia) · 1,000 items</sub> | May&nbsp;19,&nbsp;2025 | Deep reasoning questions over sound, music, speech and mixed audio, organized in four reasoning layers; accuracy. | [paper](https://arxiv.org/abs/2505.13032) · [code](https://github.com/ddlBoJack/MMAR) · [data](https://huggingface.co/datasets/BoJack/MMAR) |
+| **BLAB**<br><sub>🟢 open<br>University of Washington; Stanford University; Ohio State University (academia) · 833 hours of audio</sub> | May&nbsp;5,&nbsp;2025 | Long-form audio averaging 51 minutes with questions on localization, counting, emotion and duration; accuracy, plus a short BLAB-mini subset. | [paper](https://arxiv.org/abs/2505.03054) · [code](https://github.com/orevaahia/brutally_long_audio_bench) · [data](https://huggingface.co/datasets/oreva/blab_long_audio) |
+
 ## General image understanding
 
 | Benchmark | Released | What it tests | Links |
@@ -86,17 +99,6 @@ Sub-categories: [Video and audio-visual](#video-and-audio-visual) (15) · [Spoke
 | **Multimodal RewardBench**<br><sub>🟢 open<br>Meta FAIR (AI lab) · 5,211 triplets</sub> | Feb&nbsp;20,&nbsp;2025 | Expert-annotated preference triplets for vision-language reward models covering correctness, preference, knowledge, reasoning, safety and VQA. | [paper](https://arxiv.org/abs/2502.14191) · [code](https://github.com/facebookresearch/multimodal_rewardbench) · [data](https://huggingface.co/datasets/syhuggingface/multimodal_rewardbench) |
 | **SimpleVQA**<br><sub>🟢 open<br>Beihang University; M-A-P; Baidu (academia) · 2,025 questions</sub> | Feb&nbsp;18,&nbsp;2025 | Short fact-seeking questions about images with single verifiable answers, measuring multimodal factuality and hallucination; graded correct, incorrect or not attempted. | [paper](https://arxiv.org/abs/2502.13059) · [code](https://github.com/SimpleVQA/SimpleVQA) · [data](https://huggingface.co/datasets/m-a-p/SimpleVQA) |
 | **MMMU-Pro** ★<br><sub>🟢 open<br>Carnegie Mellon University; Ohio State University (academia) · 1,730 questions</sub> | Sep&nbsp;4,&nbsp;2024 | Harder MMMU: text-solvable items removed, ten answer options, and a vision-only setting where the question is embedded in a screenshot; accuracy. | [paper](https://arxiv.org/abs/2409.02813) · [data](https://huggingface.co/datasets/MMMU/MMMU_Pro) |
-
-## Audio understanding
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **AudioDecisionBench**<br><sub>🟡 partial<br>Decagon (company) · 9989</sub> | Nov&nbsp;24,&nbsp;2026 | Decision models assign probabilities to options for audio-plus-text questions (speech, sounds, tone, timing); accuracy and expected accuracy. | [data](https://huggingface.co/datasets/decagon-ai/AudioDecisionBench-v0) · [site](https://decagon.ai/blog/audiodecisionbench-and-decibel) |
-| **AudioCapBench**<br><sub>🟢 open<br>Salesforce AI Research (AI lab) · 1000</sub> | Feb&nbsp;27,&nbsp;2026 | Multimodal models caption environmental sound, music and speech clips; captions are scored against references. | [paper](https://arxiv.org/abs/2602.23649) · [code](https://github.com/SalesforceAIResearch/AudioCapBench) |
-| **MMAU-Pro**<br><sub>🟢 open<br>University of Maryland (academia) · 5,305 instances</sub> | Aug&nbsp;19,&nbsp;2025 | Harder audio reasoning with long, multi-audio, spatial and open-ended items across speech, sound and music; accuracy. | [paper](https://arxiv.org/abs/2508.13992) · [data](https://huggingface.co/datasets/gamma-lab-umd/MMAU-Pro) · [site](https://sonalkum.github.io/mmau-pro/) |
-| **MMSU**<br><sub>🟢 open<br>Chinese University of Hong Kong (academia) · 5,000 questions</sub> | Jun&nbsp;5,&nbsp;2025 | Spoken language understanding and reasoning across 47 tasks covering phonetics, prosody, semantics and paralinguistics; accuracy. | [paper](https://arxiv.org/abs/2506.04779) · [data](https://huggingface.co/datasets/ddwang2000/MMSU) |
-| **MMAR**<br><sub>🟢 open<br>Shanghai Jiao Tong University (academia) · 1,000 items</sub> | May&nbsp;19,&nbsp;2025 | Deep reasoning questions over sound, music, speech and mixed audio, organized in four reasoning layers; accuracy. | [paper](https://arxiv.org/abs/2505.13032) · [code](https://github.com/ddlBoJack/MMAR) · [data](https://huggingface.co/datasets/BoJack/MMAR) |
-| **BLAB**<br><sub>🟢 open<br>University of Washington; Stanford University; Ohio State University (academia) · 833 hours of audio</sub> | May&nbsp;5,&nbsp;2025 | Long-form audio averaging 51 minutes with questions on localization, counting, emotion and duration; accuracy, plus a short BLAB-mini subset. | [paper](https://arxiv.org/abs/2505.03054) · [code](https://github.com/orevaahia/brutally_long_audio_bench) · [data](https://huggingface.co/datasets/oreva/blab_long_audio) |
 
 ## Speech recognition and synthesis
 

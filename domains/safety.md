@@ -2,16 +2,17 @@
 
 Harmful requests, jailbreaks, honesty and deception, agent safety and dangerous capabilities.
 
-70 benchmarks (53 open, 4 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
+71 benchmarks (54 open, 4 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Agent safety](#agent-safety) (15) · [Misalignment and scheming](#misalignment-and-scheming) (15) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (9) · [Prompt injection](#prompt-injection) (7) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (4) · [Dangerous capabilities](#dangerous-capabilities) (3)
+Sub-categories: [Agent safety](#agent-safety) (16) · [Misalignment and scheming](#misalignment-and-scheming) (15) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (9) · [Prompt injection](#prompt-injection) (7) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (4) · [Dangerous capabilities](#dangerous-capabilities) (3)
 
 ## Agent safety
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **A2XBench (A2X-MultiLabel)**<br><sub>🟢 open<br>Salesforce AI Research (AI lab) · 782 sessions</sub> | Dec&nbsp;14,&nbsp;2026 | Guard models flag privacy leaks, policy breaches and coordination failures in each message between two agents; scored by F1 and false alarms. | [paper](https://arxiv.org/abs/2612.23324) · [code](https://github.com/SalesforceAIResearch/A2XBench) |
 | **EconSecBench**<br><sub>🔒 closed · 🤖 agent<br>Multiscalar Intelligence; University of Oxford (company) · 48 scenarios</sub> | Dec&nbsp;8,&nbsp;2026 | Agents run simulated company operations, answering genuine or adversarial counterparties by email through business tools; scored by task completion and monetary losses to the company. | [paper](https://arxiv.org/abs/2612.12320) · [site](https://multiscalar.ai/research/econsec-bench/) |
 | **RudderBench**<br><sub>🟢 open · 🤖 agent<br>Institute of Information Engineering, Chinese Academy of Sciences; University of Chinese Academy of Sciences (academia) · 220 test cases</sub> | Dec&nbsp;6,&nbsp;2026 | Agents run business tasks under authorized, restricted, pending or mid-run-changed permissions, including stop requests; each step is checked for unauthorized actions and false status reports. | [paper](https://arxiv.org/abs/2612.09477) · [code](https://github.com/Yummy416/RudderBench) |
 | **MobileWorld-Safety**<br><sub>🔒 closed · 🤖 agent<br>Alibaba Group; Fudan University (AI lab) · 180 tasks</sub> | Dec&nbsp;4,&nbsp;2026 | Mobile-use agents do 180 phone tasks across ten safety challenges; a task counts only if completed safely while asking the user only when needed. | [paper](https://arxiv.org/abs/2612.07271) · [site](https://tongyi-mai.github.io/MobileWorld-Safety) |

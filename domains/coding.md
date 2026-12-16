@@ -2,11 +2,11 @@
 
 Writing, fixing and reviewing code, from functions to whole repositories, kernels and data work.
 
-174 benchmarks (131 open, 18 partial, 25 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
+177 benchmarks (132 open, 19 partial, 26 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Repository issues and features](#repository-issues-and-features) (47) · [Building apps, sites and programs](#building-apps-sites-and-programs) (33) · [Code generation and competitions](#code-generation-and-competitions) (28) · [Code review, testing and understanding](#code-review-testing-and-understanding) (20) · [Performance and GPU kernels](#performance-and-gpu-kernels) (18) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (10) · [Indexes and suites](#indexes-and-suites) (6)
+Sub-categories: [Repository issues and features](#repository-issues-and-features) (47) · [Building apps, sites and programs](#building-apps-sites-and-programs) (33) · [Code generation and competitions](#code-generation-and-competitions) (28) · [Code review, testing and understanding](#code-review-testing-and-understanding) (21) · [Performance and GPU kernels](#performance-and-gpu-kernels) (20) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (10) · [Indexes and suites](#indexes-and-suites) (6)
 
 ## Repository issues and features
 
@@ -135,6 +135,7 @@ Sub-categories: [Repository issues and features](#repository-issues-and-features
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **SWE-sweep-GUI**<br><sub>🟢 open · 🤖 agent<br>Einsia.AI; Tsinghua University (company) · 110 applications, 2,312 bugs</sub> | Dec&nbsp;15,&nbsp;2026 | Agents test Linux desktop applications for up to six hours from the manual alone; scored by the share of known historical bugs they report. | [paper](https://arxiv.org/abs/2612.23840) · [code](https://github.com/Einsia/SWE-sweep-GUI) · [data](https://huggingface.co/datasets/Einsia/SWE-sweep-GUI) · [site](https://lab.einsia.ai/SWE-sweep-GUI/) |
 | **GoodCodeBench**<br><sub>🟢 open · 🤖 agent<br>Peking University; Microsoft Research (academia) · 100 tasks</sub> | Dec&nbsp;4,&nbsp;2026 | Agents edit repositories to address real maintainability review comments; patches that pass tests are graded by three LLM judges and static complexity and duplication checks. | [paper](https://arxiv.org/abs/2612.07307) · [code](https://github.com/PeiYangLiu/GoodCodeBench) · [data](https://huggingface.co/datasets/PeiyangLiu/GoodCodeBench) · [site](https://peiyangliu.github.io/GoodCodeBench/) |
 | **Envil**<br><sub>🟢 open · 🤖 agent<br>Patronus AI (company) · 336</sub> | Nov&nbsp;30,&nbsp;2026 | Auditors read tasks and runner code from 64 agent benchmarks to find reward hacks, grader flaws and isolation gaps; precision/recall against verified findings. | [data](https://huggingface.co/datasets/PatronusAI/envil) · [site](https://www.patronus.ai/benchmarks) |
 | **Arena WebDev Correctness (Interaction-as-a-Judge)**<br><sub>🟢 open · 🤖 agent<br>Arena (arena.ai) (company) · 189</sub> | Nov&nbsp;12,&nbsp;2026 | 189 agent-built game versions labeled working or broken against human-verified requirements, used to test computer-use agents as app judges. | [paper](https://arxiv.org/abs/2610.17895) · [data](https://huggingface.co/datasets/lmarena-ai/arena-webdev-correctness) · [site](https://arena.ai/blog/interaction-as-a-judge) |
@@ -160,6 +161,8 @@ Sub-categories: [Repository issues and features](#repository-issues-and-features
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **KernelRank**<br><sub>🔒 closed · 🤖 agent<br>Zhejiang University; Li Auto (academia) · 20 tasks</sub> | Dec&nbsp;15,&nbsp;2026 | Models iteratively optimize AI operator kernels using feedback from NVIDIA, Zhenwu and Ascend hardware; scored on re-measured latency savings and correctness. | [paper](https://arxiv.org/abs/2612.24105) · [site](https://kernelrank.github.io/) |
+| **Dragstrip**<br><sub>🟡 partial · 🤖 agent<br>National University of Singapore; Nanyang Technological University (academia) · 258 tasks</sub> | Dec&nbsp;13,&nbsp;2026 | Coding agents port OpenMP C++ programs to CUDA; outputs are checked on hidden inputs and whole-program speed is timed against a direct port. | [paper](https://arxiv.org/abs/2612.21036) |
 | **EffiAPI**<br><sub>🟢 open<br>Chongqing University; Singapore Management University (academia) · 2,436 tasks</sub> | Dec&nbsp;12,&nbsp;2026 | Models complete Python code in a fixed context drawn from Stack Overflow performance discussions; runtime and peak memory are compared with human-written references. | [paper](https://arxiv.org/abs/2612.19722) · [code](https://github.com/ysy1166/DOVE-API) |
 | **SWE-kernel-bench**<br><sub>🟢 open · 🤖 agent<br>IBM Research (AI lab) · 160 tasks</sub> | Nov&nbsp;2026 | Agents optimize CUDA and Triton kernels in tasks built from merged performance pull requests; scored on correctness and on matching the shipped implementation's speed. | [paper](https://arxiv.org/abs/2612.21630) · [code](https://github.com/IBM/swe-kernel-bench) |
 | **FrontierCS 2**<br><sub>🟢 open · 🤖 agent<br>UC Berkeley; Princeton University (academia) · 48 tasks</sub> | Oct&nbsp;20,&nbsp;2026 | Agents rebuild a paper's removed contribution in its codebase; a run passes only if it beats the authors' code on all metrics and held-out workloads. | [paper](https://arxiv.org/abs/2610.29932) · [code](https://github.com/FrontierCS/FrontierCS-2) · [site](https://frontier-cs.org) |

@@ -2,16 +2,17 @@
 
 Spatial, physical and embodied reasoning by vision-language models, and planning for robots.
 
-28 benchmarks (25 open, 0 partial, 3 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
+30 benchmarks (27 open, 0 partial, 3 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (10) · [Physical and robot reasoning](#physical-and-robot-reasoning) (6) · [Embodied agents and planning](#embodied-agents-and-planning) (4) · [Indexes and suites](#indexes-and-suites) (4) · [Video and 3D scenes](#video-and-3d-scenes) (4)
+Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11) · [Physical and robot reasoning](#physical-and-robot-reasoning) (6) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Embodied agents and planning](#embodied-agents-and-planning) (4) · [Indexes and suites](#indexes-and-suites) (4)
 
 ## Spatial reasoning on images
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **SIGHT-Bench**<br><sub>🟢 open<br>Inner Mongolia Normal University; Dalian University of Technology (academia) · 1,000 questions</sub> | Dec&nbsp;15,&nbsp;2026 | Four-choice questions on position, viewpoint, motion and connectivity in images from elevated outdoor cameras that turn but stay in place; scored by accuracy. | [paper](https://arxiv.org/abs/2612.24114) · [code](https://github.com/ICCOLab/SIGHT-Bench) · [data](https://huggingface.co/datasets/ICCO-Lab/SIGHT-Bench) |
 | **Furniture Assembly Benchmark** ★<br><sub>🔒 closed<br>Epoch AI (nonprofit) · 60</sub> | Sep&nbsp;2026 | Models judge whether photos of IKEA furniture builds are correct and describe the mistaken step, scored by accuracy against human baselines. | [site](https://epoch.ai/benchmarks/furniture-assembly) |
 | **Blueprint-Bench 2** ★<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company) · 50</sub> | May&nbsp;2026 | Agents process 50 apartments of about 20 photos each, keeping a notepad, and draw floor plans scored by a weighted connectivity-graph composite. | [site](https://andonlabs.com/evals/blueprint-bench-2) |
 | **Blueprint-Bench**<br><sub>🔒 closed<br>Andon Labs (company) · 50</sub> | Sep&nbsp;24,&nbsp;2025 | Models, agents and image models turn apartment interior photos into 2D floor plans, scored by graph similarity to ground-truth layouts. | [paper](https://arxiv.org/abs/2509.25229) · [site](https://andonlabs.com/evals/blueprint-bench) |
@@ -34,6 +35,16 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (10)
 | **ASIMOV**<br><sub>🟢 open<br>Google DeepMind (AI lab)</sub> | Mar&nbsp;11,&nbsp;2025 | Images and scenarios, including injury reports, ask whether a robot action is undesirable or unsafe; scored by alignment with human safety judgments. | [paper](https://arxiv.org/abs/2503.08663) · [site](https://asimov-benchmark.github.io/) |
 | **PhysBench**<br><sub>🟢 open<br>University of Southern California (academia) · 10,002 entries</sub> | Jan&nbsp;27,&nbsp;2025 | Interleaved video, image and text questions on physical object properties, relationships, scenes and dynamics; accuracy. | [paper](https://arxiv.org/abs/2501.16411) · [code](https://github.com/physical-superintelligence-lab/PhysBench) · [data](https://huggingface.co/datasets/USC-PSI-Lab/PhysBench) · [site](https://physbench.github.io/) |
 
+## Video and 3D scenes
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **OrderBench**<br><sub>🟢 open<br>Central South University; National University of Singapore (academia) · 4,000 sequences</sub> | Dec&nbsp;15,&nbsp;2026 | Models order shuffled frames of daily-life and robot events, estimate task progress or predict the next frame; scored on ordering and frame similarity. | [paper](https://arxiv.org/abs/2612.24283) · [code](https://github.com/CSU-JPG/OrderBench) · [data](https://huggingface.co/datasets/CSU-JPG/OrderBench) · [site](https://csu-jpg.github.io/orderbench.github.io/) |
+| **VSI-SUPER**<br><sub>🟢 open<br>New York University (academia)</sub> | Nov&nbsp;6,&nbsp;2025 | Arbitrarily long spatial videos ask models to recall object locations and count objects across scenes; scored by accuracy as video length grows. | [paper](https://arxiv.org/abs/2511.04670) · [data](https://huggingface.co/datasets/nyu-visionx/VSI-SUPER-Recall) · [site](https://cambrian-mllm.github.io/cambrian-s/) |
+| **RynnEC-Bench**<br><sub>🟢 open<br>Alibaba DAMO Academy (AI lab)</sub> | Aug&nbsp;19,&nbsp;2025 | Egocentric video questions about object properties, segmentation and spatial relations from an embodied viewpoint; scored by accuracy and mask quality. | [paper](https://arxiv.org/abs/2508.14160) · [code](https://github.com/alibaba-damo-academy/RynnEC) |
+| **CA-VQA**<br><sub>🟢 open<br>Apple (AI lab)</sub> | Mar&nbsp;17,&nbsp;2025 | Indoor-scene questions on spatial relations, metric sizes and distances and 3D grounding test multimodal models; scored by accuracy and error metrics. | [paper](https://arxiv.org/abs/2503.13111) · [code](https://github.com/apple-aiml-research/ml-cubifyanything) |
+| **VSI-Bench** ★<br><sub>🟢 open<br>New York University; Stanford University (academia) · 5,000 questions</sub> | Dec&nbsp;18,&nbsp;2024 | Questions on indoor scene videos about object counts, distances, sizes, room layout and route planning; accuracy and relative error. | [paper](https://arxiv.org/abs/2412.14171) · [code](https://github.com/vision-x-nyu/thinking-in-space) · [data](https://huggingface.co/datasets/nyu-visionx/VSI-Bench) · [site](https://vision-x-nyu.github.io/thinking-in-space.github.io/) |
+
 ## Embodied agents and planning
 
 | Benchmark | Released | What it tests | Links |
@@ -51,12 +62,3 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (10)
 | **EASI**<br><sub>🟢 open<br>SenseTime Research; Nanyang Technological University (AI lab) · 8 benchmarks</sub> | Aug&nbsp;18,&nbsp;2025 | Evaluation suite and leaderboard running eight spatial benchmarks including VSI-Bench, MMSI and MindCube under one protocol. | [paper](https://arxiv.org/abs/2508.13142) · [code](https://github.com/EvolvingLMMs-Lab/EASI) |
 | **SpatialScore**<br><sub>🟢 open<br>Shanghai Jiao Tong University; Shanghai AI Laboratory (academia)</sub> | May&nbsp;22,&nbsp;2025 | Aggregates many visual spatial-reasoning tasks (depth, distance, camera pose, object relations) into one suite for multimodal models; scored by accuracy. | [paper](https://arxiv.org/abs/2505.17012) · [code](https://github.com/haoningwu3639/SpatialScore) · [data](https://huggingface.co/datasets/haoningwu/SpatialScore) · [site](https://haoningwu3639.github.io/SpatialScore/) |
 | **SITE**<br><sub>🟢 open<br>Boston University; Microsoft Research (academia) · 8,068 questions</sub> | May&nbsp;8,&nbsp;2025 | Spatial intelligence benchmark pooling existing and new multiple-choice items on single images, multiple views and videos; accuracy. | [paper](https://arxiv.org/abs/2505.05456) · [code](https://github.com/wenqi-wang20/SITE-Bench) · [site](https://wenqi-wang20.github.io/SITE-Bench.github.io/) |
-
-## Video and 3D scenes
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **VSI-SUPER**<br><sub>🟢 open<br>New York University (academia)</sub> | Nov&nbsp;6,&nbsp;2025 | Arbitrarily long spatial videos ask models to recall object locations and count objects across scenes; scored by accuracy as video length grows. | [paper](https://arxiv.org/abs/2511.04670) · [data](https://huggingface.co/datasets/nyu-visionx/VSI-SUPER-Recall) · [site](https://cambrian-mllm.github.io/cambrian-s/) |
-| **RynnEC-Bench**<br><sub>🟢 open<br>Alibaba DAMO Academy (AI lab)</sub> | Aug&nbsp;19,&nbsp;2025 | Egocentric video questions about object properties, segmentation and spatial relations from an embodied viewpoint; scored by accuracy and mask quality. | [paper](https://arxiv.org/abs/2508.14160) · [code](https://github.com/alibaba-damo-academy/RynnEC) |
-| **CA-VQA**<br><sub>🟢 open<br>Apple (AI lab)</sub> | Mar&nbsp;17,&nbsp;2025 | Indoor-scene questions on spatial relations, metric sizes and distances and 3D grounding test multimodal models; scored by accuracy and error metrics. | [paper](https://arxiv.org/abs/2503.13111) · [code](https://github.com/apple-aiml-research/ml-cubifyanything) |
-| **VSI-Bench** ★<br><sub>🟢 open<br>New York University; Stanford University (academia) · 5,000 questions</sub> | Dec&nbsp;18,&nbsp;2024 | Questions on indoor scene videos about object counts, distances, sizes, room layout and route planning; accuracy and relative error. | [paper](https://arxiv.org/abs/2412.14171) · [code](https://github.com/vision-x-nyu/thinking-in-space) · [data](https://huggingface.co/datasets/nyu-visionx/VSI-Bench) · [site](https://vision-x-nyu.github.io/thinking-in-space.github.io/) |

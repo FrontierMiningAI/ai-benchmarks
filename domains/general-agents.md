@@ -2,11 +2,11 @@
 
 General assistants, suites spanning many environments, and agents working together.
 
-45 benchmarks (34 open, 5 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=general-agents)
+47 benchmarks (36 open, 5 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=general-agents)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (11) · [General assistants](#general-assistants) (9) · [Multi-agent collaboration](#multi-agent-collaboration) (8) · [Clarifying user intent](#clarifying-user-intent) (5) · [Indexes and suites](#indexes-and-suites) (5) · [Negotiation and social reasoning](#negotiation-and-social-reasoning) (4) · [Trace and failure analysis](#trace-and-failure-analysis) (3)
+Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (11) · [General assistants](#general-assistants) (9) · [Multi-agent collaboration](#multi-agent-collaboration) (9) · [Indexes and suites](#indexes-and-suites) (6) · [Clarifying user intent](#clarifying-user-intent) (5) · [Negotiation and social reasoning](#negotiation-and-social-reasoning) (4) · [Trace and failure analysis](#trace-and-failure-analysis) (3)
 
 ## Personal and work assistants
 
@@ -42,6 +42,7 @@ Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (1
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **ConstructionBench**<br><sub>🟢 open · 🤖 agent<br>Princeton University (academia)</sub> | Dec&nbsp;14,&nbsp;2026 | Teams of up to 32 agents assemble jigsaw puzzles and 3D brick structures on a shared table without turns; measured by solve rate and speedup. | [paper](https://arxiv.org/abs/2612.22831) · [code](https://github.com/addisonwu05/ConstructionCollabBench) · [site](https://addisonwu05.github.io/constructionbench-site/) |
 | **Vals Swarm Speed** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 76</sub> | Nov&nbsp;24,&nbsp;2026 | Four-agent teams and single agents of one model tackle eight-hour tasks with deterministic graders; compares team speedup and token efficiency. | [site](https://www.vals.ai/benchmarks/swarm_speed) |
 | **Multi Agent Coordination Bench**<br><sub>🟢 open · 🤖 agent<br>Bespoke Labs (company) · 12 tasks</sub> | Nov&nbsp;18,&nbsp;2026 | Long-horizon tasks run by single agents and teams with and without a shared message board, separating gains from coordination. | [code](https://github.com/bespokelabsai/multi-agent-coordination-bench) · [site](https://benchmarks.bespokelabs.ai/multi-agent-coordination-bench/) |
 | **Collaborative Intelligence Benchmark**<br><sub>🟡 partial · 🤖 agent<br>Stanford University; Vals AI (academia) · 240</sub> | Nov&nbsp;2,&nbsp;2026 | Model works as a teammate in multi-agent scenarios where a teammate causes trouble; judges and checkers score eight teamwork dimensions. | [paper](https://arxiv.org/abs/2611.02633) · [code](https://github.com/zou-group/collaborative-intelligence) · [site](https://www.vals.ai/community/collaborative_intelligence) |
@@ -50,6 +51,17 @@ Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (1
 | **MultiAgentBench (MARBLE)**<br><sub>🟢 open · 🤖 agent<br>University of Illinois Urbana-Champaign (academia)</sub> | Mar&nbsp;3,&nbsp;2025 | Collaborative and competitive scenarios such as research, coding, games and bargaining that score multi-agent systems with milestone-based KPIs. | [paper](https://arxiv.org/abs/2503.01935) · [code](https://github.com/MultiagentBench/MARBLE) |
 | **Collab-Overcooked**<br><sub>🟢 open · 🤖 agent<br>Beijing University of Posts and Telecommunications (academia) · 30 tasks</sub> | Feb&nbsp;27,&nbsp;2025 | Overcooked-AI kitchen tasks where two LLM agents must communicate and coordinate, with process-oriented collaboration metrics. | [paper](https://arxiv.org/abs/2502.20073) · [code](https://github.com/YusaeMeow/Collab-Overcooked) |
 | **REALM-Bench**<br><sub>🟢 open · 🤖 agent<br>Stanford University (academia) · 14 problems</sub> | Feb&nbsp;26,&nbsp;2025 | Real-world planning and scheduling problems with inter-agent dependencies and disruptions, for single LLMs and multi-agent systems. | [paper](https://arxiv.org/abs/2502.18836) · [code](https://github.com/genglongling/REALM-Bench) · [data](https://huggingface.co/datasets/GloriaGeng/REALM-Bench) |
+
+## Indexes and suites
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **AS1Bench**<br><sub>🟢 open<br>Tencent WeChat (AI lab) · 15,696 items</sub> | Dec&nbsp;14,&nbsp;2026 | Fast decision models make the small calls inside agent runs, from skill selection and memory relevance to verification and safety; scored by exact match. | [paper](https://arxiv.org/abs/2612.22634) · [data](https://huggingface.co/datasets/tencent/AS1Bench) |
+| **Agent Arena Index** ★<br><sub>🔒 closed · 🤖 agent<br>Arena (LMArena) (company)</sub> | Nov&nbsp;18,&nbsp;2026 | Refreshes Arena's Agent leaderboard into one index combining human-preference ratings with agentic benchmarks. | [site](https://arena.ai/blog/introducing-the-agent-arena-index) |
+| **EGI-Bench**<br><sub>🟢 open · 🤖 agent<br>Salesforce AI Research (AI lab)</sub> | Oct&nbsp;2026 | Runs a model through eight enterprise agent benchmarks and combines six weighted metrics into one Enterprise General Intelligence score. | [code](https://github.com/SalesforceAIResearch/egi-bench) |
+| **Harbor-Index**<br><sub>🟢 open · 🤖 agent<br>Laude Institute; Stanford University (nonprofit) · 82</sub> | Jun&nbsp;29,&nbsp;2026 | Agent solves 82 hard tasks distilled from 29 benchmarks (HLE, SWE-bench, ARC-AGI-2, Gaia2...) run through Harbor; scored by pass rate and cost. | [data](https://hub.harborframework.com/datasets/harbor-index/harbor-index-1.0) · [site](https://www.tbench.ai/news/harbor-index) |
+| **Exgentic (General Agent Evaluation)**<br><sub>🟢 open · 🤖 agent<br>IBM Research (AI lab)</sub> | Feb&nbsp;26,&nbsp;2026 | Unified protocol and harness that runs general-purpose agent architectures across six benchmarks without domain-specific adaptation; open leaderboard. | [paper](https://arxiv.org/abs/2602.22953) · [code](https://github.com/Exgentic/exgentic) · [data](https://huggingface.co/datasets/Exgentic/results) · [site](https://www.exgentic.ai/) |
+| **General AgentBench**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University (academia)</sub> | Feb&nbsp;22,&nbsp;2026 | Unified search, coding, reasoning and tool-use tasks for general agents, used to study sequential and parallel test-time scaling. | [paper](https://arxiv.org/abs/2602.18998) · [code](https://github.com/cxcscmu/General-AgentBench) |
 
 ## Clarifying user intent
 
@@ -60,16 +72,6 @@ Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (1
 | **Implicit Intelligence**<br><sub>🔒 closed · 🤖 agent<br>Labelbox (company) · 205 scenarios</sub> | Feb&nbsp;23,&nbsp;2026 | Agents handle deliberately underspecified requests whose unstated accessibility, privacy, risk and context requirements must be inferred; scored on scenario pass rate. | [paper](https://arxiv.org/abs/2602.20424) · [site](https://labelbox.com/leaderboards/implicit-intelligence/) |
 | **LHAW (Long-Horizon Augmented Workflows)**<br><sub>🟢 open · 🤖 agent<br>Scale AI (company) · 285</sub> | Feb&nbsp;12,&nbsp;2026 | Agent runs deliberately underspecified long-horizon tasks, optionally asking a simulated user for clarification; scored by Pass@3 and checkpoint progress. | [paper](https://arxiv.org/abs/2602.10525) · [data](https://huggingface.co/datasets/ScaleAI/lhaw) · [site](https://labs.scale.com/blog/LHAW) |
 | **UserBench**<br><sub>🟢 open · 🤖 agent<br>Salesforce AI Research; UIUC (AI lab)</sub> | Jul&nbsp;29,&nbsp;2025 | Simulated users reveal underspecified preferences gradually; agents must clarify intent and use tools to choose options that fit them. | [paper](https://arxiv.org/abs/2507.22034) · [code](https://github.com/SalesforceAIResearch/UserBench) |
-
-## Indexes and suites
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **Agent Arena Index** ★<br><sub>🔒 closed · 🤖 agent<br>Arena (LMArena) (company)</sub> | Nov&nbsp;18,&nbsp;2026 | Refreshes Arena's Agent leaderboard into one index combining human-preference ratings with agentic benchmarks. | [site](https://arena.ai/blog/introducing-the-agent-arena-index) |
-| **EGI-Bench**<br><sub>🟢 open · 🤖 agent<br>Salesforce AI Research (AI lab)</sub> | Oct&nbsp;2026 | Runs a model through eight enterprise agent benchmarks and combines six weighted metrics into one Enterprise General Intelligence score. | [code](https://github.com/SalesforceAIResearch/egi-bench) |
-| **Harbor-Index**<br><sub>🟢 open · 🤖 agent<br>Laude Institute; Stanford University (nonprofit) · 82</sub> | Jun&nbsp;29,&nbsp;2026 | Agent solves 82 hard tasks distilled from 29 benchmarks (HLE, SWE-bench, ARC-AGI-2, Gaia2...) run through Harbor; scored by pass rate and cost. | [data](https://hub.harborframework.com/datasets/harbor-index/harbor-index-1.0) · [site](https://www.tbench.ai/news/harbor-index) |
-| **Exgentic (General Agent Evaluation)**<br><sub>🟢 open · 🤖 agent<br>IBM Research (AI lab)</sub> | Feb&nbsp;26,&nbsp;2026 | Unified protocol and harness that runs general-purpose agent architectures across six benchmarks without domain-specific adaptation; open leaderboard. | [paper](https://arxiv.org/abs/2602.22953) · [code](https://github.com/Exgentic/exgentic) · [data](https://huggingface.co/datasets/Exgentic/results) · [site](https://www.exgentic.ai/) |
-| **General AgentBench**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University (academia)</sub> | Feb&nbsp;22,&nbsp;2026 | Unified search, coding, reasoning and tool-use tasks for general agents, used to study sequential and parallel test-time scaling. | [paper](https://arxiv.org/abs/2602.18998) · [code](https://github.com/cxcscmu/General-AgentBench) |
 
 ## Negotiation and social reasoning
 

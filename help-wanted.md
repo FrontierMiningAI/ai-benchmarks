@@ -138,12 +138,13 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Artificial Analysis Intelligence Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Jan&nbsp;2024 | [site](https://artificialanalysis.ai/) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (73)
+## A code or data link (75)
 
 These are open or partly open, but we have no link to their code or tasks.
 
 | Benchmark | Domain | Released | Links we have | Needed |
 |---|---|---|---|---|
+| **Dragstrip**<br><sub>National University of Singapore; Nanyang Technological University</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;13,&nbsp;2026 | [paper](https://arxiv.org/abs/2612.21036) | `code` or `data` |
 | **Harness Benchmark (Vals)**<br><sub>Vals AI</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;10,&nbsp;2026 | [site](https://www.vals.ai/benchmarks/harness-benchmark) | `code` or `data` |
 | **Factory Enterprise Intelligence Index (FEII)**<br><sub>Factory</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;8,&nbsp;2026 | [site](https://factory.com/enterprise-intelligence-index) | `code` or `data` |
 | **Malpractice Bench**<br><sub>Litil Labs</sub> | [Law](domains/law.md) | Dec&nbsp;8,&nbsp;2026 | [paper](https://litil.ai/malpractice-bench-paper) · [site](https://litil.ai/malpractice-bench) | `code` or `data` |
@@ -155,6 +156,7 @@ These are open or partly open, but we have no link to their code or tasks.
 | **Tax Bench (Turing)**<br><sub>Turing</sub> | [Finance & Accounting](domains/finance.md) | Nov&nbsp;2026 | [site](https://bench.turing.com/tax-bench/) | `code` or `data` |
 | **Artificial Analysis Progress Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Oct&nbsp;27,&nbsp;2026 | [site](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5) | `code` or `data` |
 | **ClaimBench**<br><sub>Vals AI</sub> | [Finance & Accounting](domains/finance.md) | Oct&nbsp;20,&nbsp;2026 | [site](https://www.vals.ai/benchmarks/claimbench) | `code` or `data` |
+| **Human Behavior Bench**<br><sub>Rehearsals; Google DeepMind; Kaggle</sub> | [Knowledge & Reasoning](domains/reasoning.md) | Oct&nbsp;20,&nbsp;2026 | [site](https://www.runrehearsals.com/human-behavior-bench) | `code` or `data` |
 | **AA-PersonalityBench**<br><sub>Artificial Analysis</sub> | [Instruction Following & Chat](domains/instruction-chat.md) | Oct&nbsp;19,&nbsp;2026 | [site](https://artificialanalysis.ai/evaluations/aa-personalitybench) | `code` or `data` |
 | **Vals Science Index**<br><sub>Vals AI</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Oct&nbsp;16,&nbsp;2026 | [site](https://www.vals.ai/benchmarks/science_index) | `code` or `data` |
 | **SciΠvot**<br><sub>University of Maryland; Stanford University</sub> | [Long-horizon & AI R&D](domains/autonomy.md) | Oct&nbsp;15,&nbsp;2026 | [paper](https://arxiv.org/abs/2610.21082) | `code` or `data` |

@@ -2,11 +2,11 @@
 
 Clinical reasoning, patient conversations, health records and health-system tasks.
 
-60 benchmarks (38 open, 5 partial, 17 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
+61 benchmarks (38 open, 6 partial, 17 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (10) · [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (10) · [Consultations and health chat](#consultations-and-health-chat) (9) · [Records and administration](#records-and-administration) (9) · [Medical imaging](#medical-imaging) (8) · [Evidence and research](#evidence-and-research) (6) · [Mental health](#mental-health) (5) · [Suites and leaderboards](#suites-and-leaderboards) (3)
+Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (10) · [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (10) · [Consultations and health chat](#consultations-and-health-chat) (9) · [Medical imaging](#medical-imaging) (9) · [Records and administration](#records-and-administration) (9) · [Evidence and research](#evidence-and-research) (6) · [Mental health](#mental-health) (5) · [Suites and leaderboards](#suites-and-leaderboards) (3)
 
 ## Clinical workflow agents
 
@@ -52,6 +52,20 @@ Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (10) · [D
 | **HealthBench** ★<br><sub>🟢 open<br>OpenAI (AI lab) · 5,000 conversations</sub> | May&nbsp;12,&nbsp;2025 | Multi-turn health conversations graded against physician-written rubrics covering accuracy, completeness, communication, context seeking and safety. | [paper](https://arxiv.org/abs/2505.08775) · [code](https://github.com/openai/simple-evals) · [data](https://huggingface.co/datasets/mindbench-ai/healthbench-psych) · [site](https://openai.com/index/healthbench) |
 | **HealthBench Hard** ★<br><sub>🟢 open<br>OpenAI (AI lab) · 1,000 conversations</sub> | May&nbsp;12,&nbsp;2025 | Subset of HealthBench conversations on which frontier models scored lowest, reported separately as a harder target. | [paper](https://arxiv.org/abs/2505.08775) · [code](https://github.com/openai/simple-evals) |
 
+## Medical imaging
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **STABench**<br><sub>🟡 partial<br>University of Edinburgh; University of Cambridge; University of Strathclyde (academia) · 7,120 examples</sub> | Dec&nbsp;15,&nbsp;2026 | Vision-language models predict every instrument action in the next surgical segment from preceding video frames and workflow history; scored against annotated action triplets. | [paper](https://arxiv.org/abs/2612.24762) · [code](https://github.com/vios-s/STABench) |
+| **MedRCube**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Apr&nbsp;15,&nbsp;2026 | Radiology-focused framework scoring multimodal models along several dimensions such as modality, anatomy and task type. | [paper](https://arxiv.org/abs/2604.13756) · [data](https://huggingface.co/datasets/Flmc/MedRCube) |
+| **MedFlowBench**<br><sub>🟡 partial · 🤖 agent<br>multi-institution (academia)</sub> | Mar&nbsp;25,&nbsp;2026 | Full-study medical imaging workflows where agents navigate imaging studies with tools and must reach study-level conclusions. | [paper](https://arxiv.org/abs/2603.24649) · [code](https://github.com/JakobShen/Med_Flow_Bench) · [site](https://jakobshen.github.io/MedOpenClaw/) |
+| **MEDSYN**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Feb&nbsp;25,&nbsp;2026 | Multilingual complex clinical cases where each question requires synthesizing several types of visual evidence. | [paper](https://arxiv.org/abs/2602.21950) · [data](https://huggingface.co/datasets/Frank-xd/MEDSYN) |
+| **RadImageNet-VQA**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Dec&nbsp;19,&nbsp;2025 | CT and MRI visual questions on anatomy recognition, abnormality detection and pathology identification. | [paper](https://arxiv.org/abs/2512.17396) · [data](https://huggingface.co/datasets/raidium/RadImageNet-VQA) |
+| **Med-CMR**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Nov&nbsp;30,&nbsp;2025 | Fine-grained multimodal clinical reasoning questions that combine visual evidence with clinical logic, beyond simple image recognition. | [paper](https://arxiv.org/abs/2512.00818) · [code](https://github.com/LsmnBmnc/Med-CMR) · [data](https://huggingface.co/datasets/aaassddaadf/Med-CMR) |
+| **MedVLMBench**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Jun&nbsp;19,&nbsp;2025 | Compares generalist and medical vision-language models on diagnosis classification and VQA across radiology, pathology, dermatology and ophthalmology. | [paper](https://arxiv.org/abs/2506.17337) · [code](https://github.com/ubc-tea/MedVLMBench) |
+| **ReXVQA**<br><sub>🟢 open<br>Harvard University; multi-institution (academia)</sub> | Jun&nbsp;4,&nbsp;2025 | Large chest X-ray visual question answering set covering presence, location, negation, differential diagnosis and geometry questions. | [paper](https://arxiv.org/abs/2506.04353) · [data](https://huggingface.co/datasets/rajpurkarlab/ReXVQA) |
+| **MedFrameQA**<br><sub>🟢 open<br>UC Santa Cruz; multi-institution (academia) · 2,851 questions</sub> | May&nbsp;22,&nbsp;2025 | Questions that require reasoning across several related medical images from educational videos, scored by multiple-choice accuracy. | [paper](https://arxiv.org/abs/2505.16964) · [code](https://github.com/haojinw0027/MedFrameQA) |
+
 ## Records and administration
 
 | Benchmark | Released | What it tests | Links |
@@ -65,19 +79,6 @@ Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (10) · [D
 | **HealthAdminBench**<br><sub>🟢 open · 🤖 agent<br>Stanford University; Stanford Health Care (academia) · 135 tasks</sub> | Apr&nbsp;10,&nbsp;2026 | Computer-use agents handle prior authorization, appeals and equipment orders across EHR, payer portal and fax interfaces, graded on every subtask. | [paper](https://arxiv.org/abs/2604.09937) · [code](https://github.com/som-shahlab/health-admin-bench) · [site](https://healthadminbench.stanford.edu) |
 | **MedCode** ★<br><sub>🔒 closed<br>Vals AI (company) · 2,755 records</sub> | Feb&nbsp;2026 | Assign primary and secondary ICD-10-CM diagnosis codes to de-identified hospital stays, scored on code-level accuracy. | [data](https://huggingface.co/datasets/vals-ai/medcode) · [site](https://www.vals.ai/benchmarks/medcode) |
 | **MedScribe** ★<br><sub>🔒 closed<br>Vals AI (company) · 80 transcripts</sub> | Feb&nbsp;2026 | Generate clinical SOAP notes from doctor-patient conversation transcripts, scored against expert-written rubrics of what a clinical reviewer checks. | [site](https://www.vals.ai/benchmarks/medscribe) |
-
-## Medical imaging
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **MedRCube**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Apr&nbsp;15,&nbsp;2026 | Radiology-focused framework scoring multimodal models along several dimensions such as modality, anatomy and task type. | [paper](https://arxiv.org/abs/2604.13756) · [data](https://huggingface.co/datasets/Flmc/MedRCube) |
-| **MedFlowBench**<br><sub>🟡 partial · 🤖 agent<br>multi-institution (academia)</sub> | Mar&nbsp;25,&nbsp;2026 | Full-study medical imaging workflows where agents navigate imaging studies with tools and must reach study-level conclusions. | [paper](https://arxiv.org/abs/2603.24649) · [code](https://github.com/JakobShen/Med_Flow_Bench) · [site](https://jakobshen.github.io/MedOpenClaw/) |
-| **MEDSYN**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Feb&nbsp;25,&nbsp;2026 | Multilingual complex clinical cases where each question requires synthesizing several types of visual evidence. | [paper](https://arxiv.org/abs/2602.21950) · [data](https://huggingface.co/datasets/Frank-xd/MEDSYN) |
-| **RadImageNet-VQA**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Dec&nbsp;19,&nbsp;2025 | CT and MRI visual questions on anatomy recognition, abnormality detection and pathology identification. | [paper](https://arxiv.org/abs/2512.17396) · [data](https://huggingface.co/datasets/raidium/RadImageNet-VQA) |
-| **Med-CMR**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Nov&nbsp;30,&nbsp;2025 | Fine-grained multimodal clinical reasoning questions that combine visual evidence with clinical logic, beyond simple image recognition. | [paper](https://arxiv.org/abs/2512.00818) · [code](https://github.com/LsmnBmnc/Med-CMR) · [data](https://huggingface.co/datasets/aaassddaadf/Med-CMR) |
-| **MedVLMBench**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Jun&nbsp;19,&nbsp;2025 | Compares generalist and medical vision-language models on diagnosis classification and VQA across radiology, pathology, dermatology and ophthalmology. | [paper](https://arxiv.org/abs/2506.17337) · [code](https://github.com/ubc-tea/MedVLMBench) |
-| **ReXVQA**<br><sub>🟢 open<br>Harvard University; multi-institution (academia)</sub> | Jun&nbsp;4,&nbsp;2025 | Large chest X-ray visual question answering set covering presence, location, negation, differential diagnosis and geometry questions. | [paper](https://arxiv.org/abs/2506.04353) · [data](https://huggingface.co/datasets/rajpurkarlab/ReXVQA) |
-| **MedFrameQA**<br><sub>🟢 open<br>UC Santa Cruz; multi-institution (academia) · 2,851 questions</sub> | May&nbsp;22,&nbsp;2025 | Questions that require reasoning across several related medical images from educational videos, scored by multiple-choice accuracy. | [paper](https://arxiv.org/abs/2505.16964) · [code](https://github.com/haojinw0027/MedFrameQA) |
 
 ## Evidence and research
 
