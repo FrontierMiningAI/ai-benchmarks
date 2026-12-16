@@ -6390,13 +6390,14 @@
    "date": "2026-06-04",
    "org": "Max Planck Institute for Mathematics in the Sciences",
    "maker": "academia",
-   "description": "Research-level questions with known answers compiled by 49 mathematicians, tracked over staged multi-run model evaluations.",
+   "description": "Models solve research-level mathematics problems over staged evaluations; all 100 prompts are public, but the reference answers are withheld.",
    "size": "100 questions",
    "access": "partial",
    "status": "released",
    "agentic": false,
    "paper": "https://arxiv.org/abs/2606.05818",
-   "site": "https://math.sciencebench.ai"
+   "site": "https://math.sciencebench.ai/benchmarks",
+   "data": "https://math.sciencebench.ai/samples/private/sampleset_01a7e701-66e5-45df-b974-d3f72d14b2e8"
   },
   {
    "name": "SWE-Marathon",
@@ -15728,6 +15729,24 @@
    "code": "https://github.com/amazon-science/CiteEval"
   },
   {
+   "name": "ESGenius",
+   "domain": "professional",
+   "category": "Industry and public sector",
+   "date": "2025-06-02",
+   "org": "Nanyang Technological University",
+   "maker": "academia",
+   "description": "Multiple-choice questions on ESG and sustainability frameworks and standards, each linked to its source text; scored by accuracy, zero-shot and with retrieval.",
+   "size": "1,136 questions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2506.01646",
+   "site": "https://angel-ntu.github.io/ESGenius/",
+   "code": "https://github.com/ANGEL-NTU/ESGenius",
+   "data": "https://huggingface.co/datasets/cy0307/ESGenius"
+  },
+  {
    "name": "ResearchCodeBench",
    "domain": "autonomy",
    "category": "Paper replication",
@@ -19389,7 +19408,8 @@
    "access": "open",
    "status": "released",
    "agentic": false,
-   "paper": "https://arxiv.org/abs/2502.21228"
+   "paper": "https://arxiv.org/abs/2502.21228",
+   "data": "https://www.kaggle.com/datasets/googleai/eclektic"
   },
   {
    "name": "LexRAG",

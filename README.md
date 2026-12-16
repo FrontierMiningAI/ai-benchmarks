@@ -1,14 +1,14 @@
 # Awesome AI Benchmarks
 
-A map of **1,399 benchmarks** for LLMs, AI agents and physical AI, focused on what came out since 2025: the frontier benchmarks every model card cites, and the domain benchmarks that AI labs, startups and universities publish for law, finance, medicine, science, software and other real work.
+A map of **1,400 benchmarks** for LLMs, AI agents and physical AI, focused on what came out since 2025: the frontier benchmarks every model card cites, and the domain benchmarks that AI labs, startups and universities publish for law, finance, medicine, science, software and other real work.
 
 **[Browse them by domain and by model, search and filter them on the site →](https://frontiermining.ai/bench/)**
 
 > **Know a benchmark that's missing?** [Comment on this issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/1) with its name and a link; that's all we need. Spot a mistake? [Tell us in an issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose), or [fix it yourself](CONTRIBUTING.md) by editing one JSON file, right in the browser. See [Contribute](#contribute).
 
-- **1351** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
-- **1004 open, 176 partial, 219 closed**; 4 are announced and not out yet.
-- **505** come from companies and startups, 276 from AI labs, 528 from universities, 72 from nonprofits and institutes and 18 from independent researchers and communities.
+- **1352** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
+- **1005 open, 176 partial, 219 closed**; 4 are announced and not out yet.
+- **505** come from companies and startups, 276 from AI labs, 529 from universities, 72 from nonprofits and institutes and 18 from independent researchers and communities.
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
@@ -22,7 +22,7 @@ Maintained by [Frontier Mining Lab](https://frontiermining.ai) with contribution
 
 | Domain | Benchmarks | Open · partial · closed | Sub-categories |
 |---|---:|---|---|
-| **[Knowledge Work & Enterprise](domains/professional.md)**<br><sub>Economically valuable work across occupations, office and enterprise agents, customer service and other industry verticals.</sub> | 85 | 38 · 16 · 31 | Workplace and office agents, Documents, spreadsheets and data, Cross-occupation expert work, Industry and public sector, Sales and marketing, Customer service and shopping, Education and tutoring, Consulting and management |
+| **[Knowledge Work & Enterprise](domains/professional.md)**<br><sub>Economically valuable work across occupations, office and enterprise agents, customer service and other industry verticals.</sub> | 86 | 39 · 16 · 31 | Workplace and office agents, Documents, spreadsheets and data, Cross-occupation expert work, Industry and public sector, Sales and marketing, Customer service and shopping, Education and tutoring, Consulting and management |
 | **[Law](domains/law.md)**<br><sub>Legal research, drafting, contracts, litigation and legal reasoning.</sub> | 39 | 19 · 7 · 13 | Legal agents and practice, Legal research and citations, Contracts, Exams and legal reasoning, Client advice and consultation, Litigation and drafting, Indexes and product comparisons |
 | **[Finance & Accounting](domains/finance.md)**<br><sub>Analyst and banking work, financial documents and numbers, accounting, tax and insurance.</sub> | 79 | 43 · 17 · 19 | Banking, deals and modeling, Research and advisory agents, Filings and document reading, Financial reasoning and QA, Accounting and tax, Trading and economic decisions, Insurance and fraud, Indexes and verifier tests |
 | **[Medicine & Health](domains/medicine.md)**<br><sub>Clinical reasoning, patient conversations, health records and health-system tasks.</sub> | 60 | 38 · 5 · 17 | Clinical workflow agents, Diagnosis and clinical reasoning, Consultations and health chat, Records and administration, Medical imaging, Evidence and research, Mental health, Suites and leaderboards |
@@ -466,7 +466,7 @@ This list stays current only if people who build and use benchmarks add to it. F
 
 1. **Suggest a benchmark.** [Comment on the pinned issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/1) with its name and a link, or [open one](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose). No code, no format to follow; a maintainer writes the entry.
 2. **Add or fix an entry yourself.** Every benchmark is one JSON object in `data/benchmarks/<domain>.json`. Edit it on GitHub with the pencil icon and open a pull request; a check validates it, and the README, domain pages and site rebuild by themselves once it is merged. [CONTRIBUTING.md](CONTRIBUTING.md) has the fields.
-3. **Pick a [good first issue](https://github.com/FrontierMiningAI/ai-benchmarks/labels/good%20first%20issue).** 125 entries are dated to the month only and need the day; 75 open benchmarks have no code or data link yet. All of them are on [help wanted](help-wanted.md).
+3. **Pick a [good first issue](https://github.com/FrontierMiningAI/ai-benchmarks/labels/good%20first%20issue).** 125 entries are dated to the month only and need the day; 73 open benchmarks have no code or data link yet. All of them are on [help wanted](help-wanted.md).
 4. **Add a model's score.** Each model on the list has a file, `data/scores/<model>.json`: one row per score with the page it came from. Add a score its lab or an independent leaderboard published, or [open a score issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose).
 
 Benchmark authors are especially welcome: you know your release date, access terms and links better than anyone.

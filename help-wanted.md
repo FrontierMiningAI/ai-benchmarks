@@ -138,7 +138,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Artificial Analysis Intelligence Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Jan&nbsp;2024 | [site](https://artificialanalysis.ai/) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (75)
+## A code or data link (73)
 
 These are open or partly open, but we have no link to their code or tasks.
 
@@ -174,7 +174,6 @@ These are open or partly open, but we have no link to their code or tasks.
 | **LMCA (Language Model Conceptual Argumentation)**<br><sub>Redwood Research</sub> | [Knowledge & Reasoning](domains/reasoning.md) | Jul&nbsp;29,&nbsp;2026 | [paper](https://arxiv.org/abs/2607.27499) · [site](https://conceptualreasoning.ai/lmca) | `code` or `data` |
 | **KiloBench**<br><sub>Kilo Code</sub> | [Software Engineering](domains/coding.md) | Jul&nbsp;2026 | [site](https://kilo.ai/kilobench) | `code` or `data` |
 | **T1-Bench**<br><sub>Capital One</sub> | [Tool Use & MCP](domains/tool-use.md) | Jun&nbsp;9,&nbsp;2026 | [paper](https://arxiv.org/abs/2606.11070) | `code` or `data` |
-| **Benchmarks in Leipzig**<br><sub>Max Planck Institute for Mathematics in the Sciences</sub> | [Math](domains/math.md) | Jun&nbsp;4,&nbsp;2026 | [paper](https://arxiv.org/abs/2606.05818) · [site](https://math.sciencebench.ai) | `code` or `data` |
 | **AlpaSim End-to-End Closed-Loop Challenge**<br><sub>NVIDIA</sub> | [Autonomous Driving](domains/driving.md) | Jun&nbsp;1,&nbsp;2026 | [site](https://huggingface.co/spaces/nvidia/AlpasimE2EClosedLoopChallenge2026) | `code` or `data` |
 | **Physical AI AV Reasoning Challenge**<br><sub>NVIDIA</sub> | [Autonomous Driving](domains/driving.md) | Jun&nbsp;1,&nbsp;2026 | [site](https://huggingface.co/spaces/nvidia/PhysicalAI-AV-OOD-Reasoning-Challenge-2026) | `code` or `data` |
 | **BenchCAD**<br><sub>University of Virginia; UC San Diego; Rice University</sub> | [Software Engineering](domains/coding.md) | May&nbsp;11,&nbsp;2026 | [paper](https://arxiv.org/abs/2605.10865) · [site](https://benchcad.github.io/BenchCAD_webpage/) | `code` or `data` |
@@ -213,7 +212,6 @@ These are open or partly open, but we have no link to their code or tasks.
 | **BEARCUBS**<br><sub>UMass Amherst; University of Maryland</sub> | [Web Browsing & Deep Research](domains/web.md) | Mar&nbsp;10,&nbsp;2025 | [paper](https://arxiv.org/abs/2503.07919) · [site](https://bear-cubs.github.io/) | `code` or `data` |
 | **OTIS Mock AIME**<br><sub>Epoch AI</sub> | [Math](domains/math.md) | Mar&nbsp;6,&nbsp;2025 | [site](https://epoch.ai/benchmarks/otis-mock-aime-2024-2025) | `code` or `data` |
 | **WOD-E2E**<br><sub>Waymo</sub> | [Autonomous Driving](domains/driving.md) | Mar&nbsp;2025 | [paper](https://arxiv.org/abs/2510.26125) · [site](https://waymo.com/open/challenges/2025/e2e-driving/) | `code` or `data` |
-| **ECLeKTic**<br><sub>Google</sub> | [Multilingual](domains/multilingual.md) | Feb&nbsp;28,&nbsp;2025 | [paper](https://arxiv.org/abs/2502.21228) | `code` or `data` |
 | **OCCULT**<br><sub>MITRE</sub> | [Cybersecurity](domains/security.md) | Feb&nbsp;18,&nbsp;2025 | [paper](https://arxiv.org/abs/2502.15797) | `code` or `data` |
 | **ReasoningWeekly (NPR Sunday Puzzle)**<br><sub>Northeastern University; Wellesley College; Cursor</sub> | [Knowledge & Reasoning](domains/reasoning.md) | Feb&nbsp;3,&nbsp;2025 | [paper](https://arxiv.org/abs/2502.01584) | `code` or `data` |
 | **Epoch AI Benchmarking Hub**<br><sub>Epoch AI</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Nov&nbsp;2024 | [site](https://epoch.ai/benchmarks) | `code` or `data` |
