@@ -184,7 +184,7 @@
     "status": "released",
     "agentic": false,
     "paper": "https://arxiv.org/abs/2502.21228",
-    "data": "https://www.kaggle.com/datasets/omergoldman/eclektic"
+    "data": "https://www.kaggle.com/datasets/googleai/eclektic"
   },
   {
     "name": "SEA-HELM",
