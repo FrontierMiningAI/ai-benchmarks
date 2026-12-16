@@ -128,13 +128,14 @@
     "date": "2026-06-04",
     "org": "Max Planck Institute for Mathematics in the Sciences",
     "maker": "academia",
-    "description": "Research-level questions with known answers compiled by 49 mathematicians, tracked over staged multi-run model evaluations.",
+    "description": "Models solve research-level mathematics problems over staged evaluations; all 100 prompts are public, but the reference answers are withheld.",
     "size": "100 questions",
     "access": "partial",
     "status": "released",
     "agentic": false,
     "paper": "https://arxiv.org/abs/2606.05818",
-    "site": "https://math.sciencebench.ai"
+    "site": "https://math.sciencebench.ai/benchmarks",
+    "data": "https://math.sciencebench.ai/samples/private/sampleset_01a7e701-66e5-45df-b974-d3f72d14b2e8"
   },
   {
     "name": "CAM-Bench",
