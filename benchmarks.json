@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "repo": "FrontierMiningAI/ai-benchmarks",
  "domains": [
   {
@@ -166,6 +166,23 @@
   }
  ],
  "benchmarks": [
+  {
+   "name": "FDA MAUDE classification benchmark",
+   "domain": "medicine",
+   "category": "Records and administration",
+   "date": "2026-12-16",
+   "org": "Gridline",
+   "maker": "company",
+   "description": "Code FDA MAUDE device adverse event narratives into event type, device problem, patient problem and medical specialty; scored on agreement with the codes as filed.",
+   "size": "1,800 test reports (TEST-FRESH), plus 1,200, 750 and development splits",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "site": "https://gridlinegpu.com/benchmarks/fda-maude",
+   "code": "https://github.com/GridlineGPU/fda-maude-classification-benchmark",
+   "data": "https://huggingface.co/datasets/gridlinegpu/fda-maude-classification-benchmark"
+  },
   {
    "name": "AI Energy Bench",
    "domain": "professional",
