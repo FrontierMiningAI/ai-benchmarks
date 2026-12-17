@@ -2,16 +2,17 @@
 
 Whether answers are true, grounded in their sources and honest about what the model doesn't know.
 
-21 benchmarks (18 open, 2 partial, 1 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=factuality)
+22 benchmarks (19 open, 2 partial, 1 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=factuality)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Grounded and retrieval answers](#grounded-and-retrieval-answers) (7) · [Long-form and multi-turn factuality](#long-form-and-multi-turn-factuality) (4) · [Short-form recall and abstention](#short-form-recall-and-abstention) (4) · [Hallucination and citation detection](#hallucination-and-citation-detection) (3) · [Hallucination suites](#hallucination-suites) (3)
+Sub-categories: [Grounded and retrieval answers](#grounded-and-retrieval-answers) (8) · [Long-form and multi-turn factuality](#long-form-and-multi-turn-factuality) (4) · [Short-form recall and abstention](#short-form-recall-and-abstention) (4) · [Hallucination and citation detection](#hallucination-and-citation-detection) (3) · [Hallucination suites](#hallucination-suites) (3)
 
 ## Grounded and retrieval answers
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **WikiPDF-VQA**<br><sub>🟢 open<br>Amazon (AI lab) · 376 questions, 4,136 document versions</sub> | Dec&nbsp;15,&nbsp;2026 | Vision-language models answer questions on Wikipedia PDFs whose answer cells were altered; scored against the displayed document, exposing recall and silent repair. | [paper](https://arxiv.org/abs/2612.24622) · [code](https://github.com/kenanemirak/wikipdf-vqa) · [site](https://kenanemirak.github.io/wikipdf-vqa/) |
 | **MTRAG-UN**<br><sub>🟢 open<br>IBM Research (AI lab) · 666</sub> | Feb&nbsp;26,&nbsp;2026 | Multi-turn RAG conversations probing open challenges such as unanswerable and underspecified questions across six domains with corpora. | [paper](https://arxiv.org/abs/2602.23184) · [code](https://github.com/IBM/mt-rag-benchmark) · [data](https://github.com/IBM/mt-rag-benchmark/tree/main/mtragun-human) |
 | **GaRAGe**<br><sub>🟢 open<br>Amazon (AI lab) · 2366</sub> | Jun&nbsp;9,&nbsp;2025 | Models write long-form RAG answers; grounding passages are annotated so relevance use, attribution and deflection are scored. | [paper](https://arxiv.org/abs/2506.07671) · [code](https://github.com/amazon-science/GaRAGe) |
 | **BenchmarkQED**<br><sub>🟢 open<br>Microsoft Research (AI lab)</sub> | Jun&nbsp;5,&nbsp;2025 | Synthesises local-to-global queries over datasets and judges RAG answers pairwise on comprehensiveness, diversity, empowerment and relevance. | [code](https://github.com/microsoft/benchmark-qed) · [site](https://www.microsoft.com/en-us/research/blog/benchmarkqed-automated-benchmarking-of-rag-systems/) |

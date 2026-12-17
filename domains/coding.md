@@ -2,11 +2,11 @@
 
 Writing, fixing and reviewing code, from functions to whole repositories, kernels and data work.
 
-177 benchmarks (132 open, 19 partial, 26 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
+178 benchmarks (133 open, 19 partial, 26 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Repository issues and features](#repository-issues-and-features) (47) · [Building apps, sites and programs](#building-apps-sites-and-programs) (33) · [Code generation and competitions](#code-generation-and-competitions) (28) · [Code review, testing and understanding](#code-review-testing-and-understanding) (21) · [Performance and GPU kernels](#performance-and-gpu-kernels) (20) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (10) · [Indexes and suites](#indexes-and-suites) (6)
+Sub-categories: [Repository issues and features](#repository-issues-and-features) (47) · [Building apps, sites and programs](#building-apps-sites-and-programs) (33) · [Code generation and competitions](#code-generation-and-competitions) (28) · [Code review, testing and understanding](#code-review-testing-and-understanding) (21) · [Performance and GPU kernels](#performance-and-gpu-kernels) (20) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (11) · [Indexes and suites](#indexes-and-suites) (6)
 
 ## Repository issues and features
 
@@ -203,6 +203,7 @@ Sub-categories: [Repository issues and features](#repository-issues-and-features
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **StatValidBench**<br><sub>🟢 open · 🤖 agent<br>University of Pittsburgh; University of Pennsylvania (academia) · 92 tasks</sub> | Dec&nbsp;16,&nbsp;2026 | Data-analysis agents answer statistical questions on simulated and public datasets; scored on whether the chosen conclusion matches an expert or executable answer key. | [paper](https://arxiv.org/abs/2612.26972) · [code](https://github.com/liangyou03/StatValidBench) |
 | **OntologyBench**<br><sub>🟢 open · 🤖 agent<br>The Hong Kong University of Science and Technology (academia) · 109 data units, 311 questions</sub> | Dec&nbsp;7,&nbsp;2026 | Agents build semantic-layer ontologies from raw enterprise data, use them to answer analytical questions, and repair them; scored against verified gold ontologies and answers. | [paper](https://arxiv.org/abs/2612.10226) · [code](https://github.com/HKUST-KnowComp/OntologyBench) · [data](https://huggingface.co/datasets/Eason-nuo/OntologyBench) |
 | **data-eng-bench**<br><sub>🟢 open · 🤖 agent<br>Snowflake (company) · 103</sub> | Aug&nbsp;2026 | Agents complete ticket-style dbt tasks on a retail warehouse in DuckDB or Snowflake; hidden pytest verifiers compare output tables row by row. | [code](https://github.com/Snowflake-Labs/data-eng-bench) · [site](https://www.snowflake.com/en/blog/engineering/data-eng-bench-data-engineering-agent-benchmark/) |
 | **DSAEval**<br><sub>🟢 open · 🤖 agent<br>Hong Kong Polytechnic University (academia) · 641 problems</sub> | Jan&nbsp;20,&nbsp;2026 | Data-science agent problems grounded in 285 real datasets, covering structured and unstructured data. | [paper](https://arxiv.org/abs/2601.13591) · [code](https://github.com/AMA-CMFAI/DSAEval) · [site](https://ama-cmfai.github.io/DSAEval/) |

@@ -2,17 +2,19 @@
 
 Vision-language-action models and robot policies, in simulation and on real robots.
 
-37 benchmarks (23 open, 8 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
+39 benchmarks (25 open, 8 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (9) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (7) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3) · [Robustness and generalization](#robustness-and-generalization) (3)
+Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (11) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (7) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3) · [Robustness and generalization](#robustness-and-generalization) (3)
 
 ## LLM agents controlling robots
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **RUABench**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University; RLinf (academia) · 73 task configurations</sub> | Dec&nbsp;15,&nbsp;2026 | Foundation-model agents control simulated robot arms and hands while scenes keep moving during inference; scored by physical success rate and subtask progress. | [paper](https://arxiv.org/abs/2612.25287) · [code](https://github.com/RLinf/RUABench) · [data](https://huggingface.co/datasets/RLinf/RUABench) · [site](https://ruabench.github.io/) |
 | **CurrentDojo**<br><sub>🔒 closed · 🤖 agent<br>Current Robotics (company) · 18 tasks</sub> | Dec&nbsp;12,&nbsp;2026 | Frontier LLMs directly control four real robots, including a humanoid and dexterous hands, on tasks from terrain traversal to tool use; scored by mean progress. | [paper](https://arxiv.org/abs/2612.19531) · [site](https://current-robotics.com/currentdojo) |
+| **RoboRookie**<br><sub>🟢 open · 🤖 agent<br>Shanghai Jiao Tong University; Boden AI (academia) · 5 tasks, 20 seeded scenes</sub> | Dec&nbsp;12,&nbsp;2026 | Multimodal agents drive a simulated dual-arm robot to search containers for hidden targets of unknown count; success needs every target cleared and an explicit stop. | [paper](https://arxiv.org/abs/2612.26252) · [code](https://github.com/Elvin-yk/RoboRookie) · [data](https://huggingface.co/datasets/Elvinky/RoboRookie-Assets) |
 | **Robot Daily Exam**<br><sub>🟢 open · 🤖 agent<br>Alibaba Group; Tencent (AI lab) · 6 workplaces, 10 workdays each</sub> | Dec&nbsp;9,&nbsp;2026 | LLM agents control simulated robots through ten consecutive workdays in six workplaces, keeping notes and code across days; a physical-state verifier scores each day. | [paper](https://arxiv.org/abs/2612.15352) · [code](https://github.com/tapeo-ai/robot-daily-exam) · [data](https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam) · [site](https://www.robot-daily-exam.com) |
 | **AgentDexBench**<br><sub>🔒 closed · 🤖 agent<br>Collinear AI (company) · 25 tasks</sub> | Dec&nbsp;3,&nbsp;2026 | LLM agents set every joint target of a simulated five-fingered robot hand from camera images to do kitchen tasks; scored by pass rate. | [site](https://blog.collinear.ai/p/agentdexbench) |
 | **AA-Robotics-Sim** ★<br><sub>🔒 closed · 🤖 agent<br>Artificial Analysis (company)</sub> | Nov&nbsp;25,&nbsp;2026 | Tests whether language models can drive a simulated humanoid robot to complete tasks. | [site](https://artificialanalysis.ai/articles) |
