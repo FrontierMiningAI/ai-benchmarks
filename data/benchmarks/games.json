@@ -516,5 +516,20 @@
     "paper": "https://arxiv.org/abs/2501.08328",
     "code": "https://github.com/pokerllm/pokerbench",
     "data": "https://huggingface.co/datasets/RZ412/PokerBench"
+  },
+  {
+    "name": "D20 Bench",
+    "domain": "games",
+    "category": "Text games",
+    "date": "2026-12-03",
+    "org": "D20 Adventures",
+    "maker": "community",
+    "description": "Models act as game master in a 5E tabletop engine through scripted playthroughs and single-turn rulings; every ruling and state change is graded in code.",
+    "size": "5 playthroughs, 48 ruling probes",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "site": "https://d20bench.com",
+    "code": "https://github.com/johnpolacek/d20adventures.com"
   }
 ]

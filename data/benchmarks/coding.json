@@ -2783,5 +2783,21 @@
     "paper": "https://arxiv.org/abs/2403.07974",
     "site": "https://livecodebench.github.io/",
     "code": "https://github.com/LiveCodeBench/LiveCodeBench"
+  },
+  {
+    "name": "StatValidBench",
+    "domain": "coding",
+    "category": "Data science and SQL",
+    "date": "2026-12-16",
+    "org": "University of Pittsburgh; University of Pennsylvania",
+    "maker": "academia",
+    "description": "Data-analysis agents answer statistical questions on simulated and public datasets; scored on whether the chosen conclusion matches an expert or executable answer key.",
+    "size": "92 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.26972",
+    "code": "https://github.com/liangyou03/StatValidBench"
   }
 ]

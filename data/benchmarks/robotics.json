@@ -593,5 +593,40 @@
     "paper": "https://arxiv.org/abs/2112.03227",
     "site": "http://calvin.cs.uni-freiburg.de/",
     "code": "https://github.com/mees/calvin"
+  },
+  {
+    "name": "RoboRookie",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-12-12",
+    "org": "Shanghai Jiao Tong University; Boden AI",
+    "maker": "academia",
+    "description": "Multimodal agents drive a simulated dual-arm robot to search containers for hidden targets of unknown count; success needs every target cleared and an explicit stop.",
+    "size": "5 tasks, 20 seeded scenes",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.26252",
+    "code": "https://github.com/Elvin-yk/RoboRookie",
+    "data": "https://huggingface.co/datasets/Elvinky/RoboRookie-Assets"
+  },
+  {
+    "name": "RUABench",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-12-15",
+    "org": "Tsinghua University; RLinf",
+    "maker": "academia",
+    "description": "Foundation-model agents control simulated robot arms and hands while scenes keep moving during inference; scored by physical success rate and subtask progress.",
+    "size": "73 task configurations",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.25287",
+    "site": "https://ruabench.github.io/",
+    "code": "https://github.com/RLinf/RUABench",
+    "data": "https://huggingface.co/datasets/RLinf/RUABench"
   }
 ]
