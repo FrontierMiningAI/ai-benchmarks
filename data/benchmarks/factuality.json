@@ -321,5 +321,22 @@
     "paper": "https://arxiv.org/abs/2501.03200",
     "site": "https://www.kaggle.com/benchmarks/google/facts-grounding",
     "data": "https://huggingface.co/datasets/google/FACTS-grounding-public"
+  },
+  {
+    "name": "WikiPDF-VQA",
+    "domain": "factuality",
+    "category": "Grounded and retrieval answers",
+    "date": "2026-12-15",
+    "org": "Amazon",
+    "maker": "ai-lab",
+    "description": "Vision-language models answer questions on Wikipedia PDFs whose answer cells were altered; scored against the displayed document, exposing recall and silent repair.",
+    "size": "376 questions, 4,136 document versions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.24622",
+    "site": "https://kenanemirak.github.io/wikipdf-vqa/",
+    "code": "https://github.com/kenanemirak/wikipdf-vqa"
   }
 ]

@@ -1470,5 +1470,22 @@
     "paper": "https://arxiv.org/abs/2502.05352",
     "code": "https://github.com/itbench-hub/ITBench",
     "data": "https://huggingface.co/datasets/ibm-research/ITBench-Lite"
+  },
+  {
+    "name": "WatchYourSTEP",
+    "domain": "professional",
+    "category": "Industry and public sector",
+    "date": "2026-12-16",
+    "org": "Technical University of Munich",
+    "maker": "academia",
+    "description": "Agents design multi-part mechanical assemblies as STEP files; a deterministic validator runs 44 function and design-rule checks, with no reference solution or judge.",
+    "size": "20 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.26367",
+    "site": "https://maxileutschafft.github.io/WatchYourStep/",
+    "code": "https://github.com/maxileutschafft/WatchYourStep-code"
   }
 ]
