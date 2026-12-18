@@ -935,5 +935,21 @@
     "site": "https://gridlinegpu.com/benchmarks/fda-maude",
     "code": "https://github.com/GridlineGPU/fda-maude-classification-benchmark",
     "data": "https://huggingface.co/datasets/gridlinegpu/fda-maude-classification-benchmark"
+  },
+  {
+    "name": "ClinTRACE",
+    "domain": "medicine",
+    "category": "Diagnosis and clinical reasoning",
+    "date": "2026-12-17",
+    "org": "University of Illinois Urbana-Champaign",
+    "maker": "academia",
+    "description": "Models reason through real cases as evidence is revealed step by step, scored against time-aligned physician discussions on diagnosis, planning and hypothesis tracking.",
+    "size": "1,464 public and 184 protected cases",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.29148",
+    "site": "https://fairhealth.github.io/clintrace/"
   }
 ]

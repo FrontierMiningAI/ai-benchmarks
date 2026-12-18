@@ -277,7 +277,9 @@
     "status": "released",
     "featured": true,
     "agentic": true,
-    "site": "https://arena.ai/leaderboard/agent"
+    "paper": "https://arxiv.org/abs/2612.27331",
+    "site": "https://arena.ai/leaderboard/agent",
+    "data": "https://huggingface.co/datasets/lmarena-ai/agent-arena-10k"
   },
   {
     "name": "Agents' Last Exam",
@@ -733,5 +735,20 @@
     "paper": "https://arxiv.org/abs/2311.12983",
     "site": "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
     "data": "https://huggingface.co/datasets/gaia-benchmark/GAIA"
+  },
+  {
+    "name": "PSI Bench",
+    "domain": "general-agents",
+    "category": "Personal and work assistants",
+    "date": "2026-12-17",
+    "org": "Scale AI",
+    "maker": "company",
+    "description": "Always-on assistants run personal errands over simulated days or weeks across email, texts, calendars and stores; two judges grade process and end state.",
+    "size": "85 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": true,
+    "agentic": true,
+    "site": "https://labs.scale.com/leaderboard/psi-bench"
   }
 ]

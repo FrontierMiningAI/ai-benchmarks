@@ -491,5 +491,22 @@
     "site": "https://vision-x-nyu.github.io/thinking-in-space.github.io/",
     "code": "https://github.com/vision-x-nyu/thinking-in-space",
     "data": "https://huggingface.co/datasets/nyu-visionx/VSI-Bench"
+  },
+  {
+    "name": "Flint",
+    "domain": "embodied",
+    "category": "Embodied agents and planning",
+    "date": "2026-12-17",
+    "org": "Apple",
+    "maker": "ai-lab",
+    "description": "From first-person frames alone, an agent infers each 3D puzzle room's unstated goal and manipulates its mechanisms to achieve it; scored by success rate.",
+    "size": "283 puzzles",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.29393",
+    "site": "https://apple-aiml-research.github.io/ml-flint/",
+    "code": "https://github.com/apple-aiml-research/ml-flint"
   }
 ]

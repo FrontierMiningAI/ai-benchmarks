@@ -168,5 +168,22 @@
     "paper": "https://arxiv.org/abs/2406.03877",
     "site": "https://thinklab-sjtu.github.io/Bench2Drive/",
     "code": "https://github.com/Thinklab-SJTU/Bench2Drive"
+  },
+  {
+    "name": "Tail2Drive",
+    "domain": "driving",
+    "category": "End-to-end planning",
+    "date": "2026-12-17",
+    "org": "valeo.ai",
+    "maker": "company",
+    "description": "Closed-loop CARLA scenarios of rare, safety-critical situations absent from Bench2Drive; an oracle per scenario judges whether the driving policy handled it.",
+    "size": "75 scenarios",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.29206",
+    "site": "https://valeoai.github.io/tail2drive",
+    "code": "https://github.com/valeoai/tail2drive"
   }
 ]

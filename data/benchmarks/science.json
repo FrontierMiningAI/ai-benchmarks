@@ -1296,5 +1296,39 @@
     "paper": "https://arxiv.org/abs/2311.12022",
     "code": "https://github.com/idavidrein/gpqa",
     "data": "https://huggingface.co/datasets/Idavidrein/gpqa"
+  },
+  {
+    "name": "FEAL (First Exam for Agentic Laboratories)",
+    "domain": "science",
+    "category": "Scientific discovery",
+    "date": "2026-12-15",
+    "org": "Scale AI",
+    "maker": "company",
+    "description": "Agents run virtual instrument sessions built from lab recordings, choosing measurements, spotting compromised data and stopping safely; a task passes only if every instance does.",
+    "size": "90 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.25628",
+    "site": "https://labs.scale.com/lab-first-exam",
+    "data": "https://huggingface.co/datasets/ScaleAI/First-Exam-For-Agentic-Laboratories"
+  },
+  {
+    "name": "WellLogBench",
+    "domain": "science",
+    "category": "Earth and space science",
+    "date": "2026-12-17",
+    "org": "MBZUAI; Inception42",
+    "maker": "academia",
+    "description": "Expert-reviewed questions on interpreting subsurface well logs, from single formations to multi-well synthesis, scored by a judge validated against expert ratings.",
+    "size": "1,075 questions",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.29327",
+    "site": "https://welllogbench.com/",
+    "data": "https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench"
   }
 ]

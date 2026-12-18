@@ -1136,5 +1136,23 @@
     "paper": "https://arxiv.org/abs/2405.21075",
     "site": "https://video-mme.github.io/",
     "code": "https://github.com/MME-Benchmarks/Video-MME"
+  },
+  {
+    "name": "DECIDE",
+    "domain": "multimodal",
+    "category": "Spoken dialogue and voice agents",
+    "date": "2026-12-17",
+    "org": "Tazo Labs; Bolna",
+    "maker": "company",
+    "description": "Audio models answer decision questions on short clips from real AI-human calls: business intent, routing, tool selection, turn-taking and voice properties.",
+    "size": "4,867 questions",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.28106",
+    "site": "https://benchmark.tazolabs.com",
+    "code": "https://github.com/tazolabs/DECIDE",
+    "data": "https://huggingface.co/datasets/tazolabs/DECIDE-samples"
   }
 ]
