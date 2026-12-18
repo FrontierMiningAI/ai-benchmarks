@@ -2,11 +2,11 @@
 
 Writing, fixing and reviewing code, from functions to whole repositories, kernels and data work.
 
-178 benchmarks (133 open, 19 partial, 26 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
+179 benchmarks (134 open, 19 partial, 26 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=coding)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Repository issues and features](#repository-issues-and-features) (47) · [Building apps, sites and programs](#building-apps-sites-and-programs) (33) · [Code generation and competitions](#code-generation-and-competitions) (28) · [Code review, testing and understanding](#code-review-testing-and-understanding) (21) · [Performance and GPU kernels](#performance-and-gpu-kernels) (20) · [DevOps and terminal work](#devops-and-terminal-work) (12) · [Data science and SQL](#data-science-and-sql) (11) · [Indexes and suites](#indexes-and-suites) (6)
+Sub-categories: [Repository issues and features](#repository-issues-and-features) (47) · [Building apps, sites and programs](#building-apps-sites-and-programs) (33) · [Code generation and competitions](#code-generation-and-competitions) (28) · [Code review, testing and understanding](#code-review-testing-and-understanding) (21) · [Performance and GPU kernels](#performance-and-gpu-kernels) (20) · [DevOps and terminal work](#devops-and-terminal-work) (13) · [Data science and SQL](#data-science-and-sql) (11) · [Indexes and suites](#indexes-and-suites) (6)
 
 ## Repository issues and features
 
@@ -186,6 +186,7 @@ Sub-categories: [Repository issues and features](#repository-issues-and-features
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **TwinEnv-Bench**<br><sub>🟢 open · 🤖 agent<br>TraceLite AI; Chinese Academy of Sciences (company) · 93 tasks</sub> | Dec&nbsp;17,&nbsp;2026 | Agents solve scripting, systems and data-engineering tasks in paired baseline and single-variable shifted Linux sandboxes; host-isolated verifiers score whether success survives the shift. | [paper](https://arxiv.org/abs/2612.28863) · [code](https://github.com/TraceLite-AI/TwinEnv-Bench) · [data](https://huggingface.co/datasets/TraceLite-AI/TwinEnv-Bench) · [site](https://tracelite.ai/twinenv-bench.html) |
 | **Snorkel Agentic Coding 2.0**<br><sub>🔒 closed · 🤖 agent<br>Snorkel AI (company) · 200</sub> | Oct&nbsp;1,&nbsp;2026 | Agent does terminal-based engineering tasks in nine languages in an offline sandbox; credit needs deterministic tests and required rubric items to pass. | [site](https://snorkel.ai/leaderboard/agentic-coding-2/) |
 | **Incident Arena**<br><sub>🟢 open · 🤖 agent<br>Abundant (company) · 20 tasks</sub> | Sep&nbsp;30,&nbsp;2026 | Agents diagnose and repair broken production-style service stacks (Frappe, Saleor, Slack-like); the benchmark checks service health afterwards. | [code](https://github.com/abundant-ai/incident-arena) |
 | **o11y-bench**<br><sub>🟢 open · 🤖 agent<br>Grafana Labs (company)</sub> | Apr&nbsp;2026 | LLM agents perform observability and SRE tasks on a real Grafana stack (Prometheus, Loki, Tempo); Harbor-verified results, leaderboard. | [code](https://github.com/grafana/o11y-bench) · [data](https://huggingface.co/datasets/grafanalabs/o11y-bench-leaderboard) |

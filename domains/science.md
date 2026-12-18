@@ -2,11 +2,11 @@
 
 Physics, chemistry, biology and engineering problems, lab work and scientific discovery.
 
-84 benchmarks (64 open, 11 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
+86 benchmarks (64 open, 13 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (20) · [Scientific discovery](#scientific-discovery) (17) · [Chemistry and materials](#chemistry-and-materials) (14) · [Physics](#physics) (13) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Literature and research coding](#literature-and-research-coding) (4) · [Earth and space science](#earth-and-space-science) (3)
+Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (20) · [Scientific discovery](#scientific-discovery) (18) · [Chemistry and materials](#chemistry-and-materials) (14) · [Physics](#physics) (13) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Earth and space science](#earth-and-space-science) (4) · [Literature and research coding](#literature-and-research-coding) (4)
 
 ## Biology and life sciences
 
@@ -37,6 +37,7 @@ Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (20) · 
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **FEAL (First Exam for Agentic Laboratories)**<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 90 tasks</sub> | Dec&nbsp;15,&nbsp;2026 | Agents run virtual instrument sessions built from lab recordings, choosing measurements, spotting compromised data and stopping safely; a task passes only if every instance does. | [paper](https://arxiv.org/abs/2612.25628) · [data](https://huggingface.co/datasets/ScaleAI/First-Exam-For-Agentic-Laboratories) · [site](https://labs.scale.com/lab-first-exam) |
 | **ChemVerse**<br><sub>🟢 open · 🤖 agent<br>Henlius; Qingyan Technology (company) · 40 worlds</sub> | Dec&nbsp;12,&nbsp;2026 | Agents experiment in generated chemical worlds with hidden reaction networks to find and make compounds meeting value, toxicity and yield targets; the simulator scores runs. | [paper](https://arxiv.org/abs/2612.19752) · [code](https://github.com/WorldEditors/chemical_discovery_agents) |
 | **AI4Sci-Bench** ★<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 100</sub> | Dec&nbsp;7,&nbsp;2026 | Agents run full scientific analyses from raw data or simulators for hours with no method given, verified by rerunning code against sealed references. | [code](https://github.com/scaleapi/ai4sci-benchmark-public) · [data](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) · [site](https://labs.scale.com/leaderboard) |
 | **FrontierExperiment**<br><sub>🔒 closed · 🤖 agent<br>Deep Principle (company) · 100 lab records from ten labs</sub> | Dec&nbsp;7,&nbsp;2026 | Agents design experiments, write protocols and read raw data from unpublished lab records, failed runs included; a pass needs 8/10 and every critical check. | [site](https://blog.deepprinciple.com/introducing-frontierexperiment/) |
@@ -115,6 +116,15 @@ Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (20) · 
 | **SciHorizon**<br><sub>🔒 closed<br>multi-institution (academia)</sub> | Jan&nbsp;22,&nbsp;2025 | Assesses AI-for-science readiness by scoring scientific datasets and testing LLMs on knowledge, understanding, reasoning and values across many disciplines. | [paper](https://arxiv.org/abs/2503.13503) · [code](https://github.com/CNIC-DSL/scihorizon) · [site](https://www.scihorizon.cn/en) |
 | **GPQA Diamond** ★<br><sub>🟢 open<br>New York University; Cohere; Anthropic (academia) · 198 questions</sub> | Nov&nbsp;20,&nbsp;2023 | Highest-quality GPQA subset where experts agree and most non-experts fail; the split usually reported in model cards. | [paper](https://arxiv.org/abs/2311.12022) · [code](https://github.com/idavidrein/gpqa) · [data](https://huggingface.co/datasets/Idavidrein/gpqa) |
 
+## Earth and space science
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **WellLogBench**<br><sub>🟡 partial<br>MBZUAI; Inception42 (academia) · 1,075 questions</sub> | Dec&nbsp;17,&nbsp;2026 | Expert-reviewed questions on interpreting subsurface well logs, from single formations to multi-well synthesis, scored by a judge validated against expert ratings. | [paper](https://arxiv.org/abs/2612.29327) · [data](https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench) · [site](https://welllogbench.com/) |
+| **AstroVisBench**<br><sub>🟢 open<br>multi-institution (academia)</sub> | May&nbsp;26,&nbsp;2025 | Astronomy coding tasks where models write scientific computing and plotting code, graded on execution results and visualization quality. | [paper](https://arxiv.org/abs/2505.20538) · [code](https://github.com/NSF-Simons-CosmicAI-Institute/AstroVisBench) · [data](https://huggingface.co/datasets/sebajoe/AstroVisBench) · [site](https://astrovisbench.github.io/) |
+| **EarthSE**<br><sub>🟢 open<br>multi-institution (academia)</sub> | May&nbsp;22,&nbsp;2025 | Earth science questions from papers across spheres and disciplines, plus open-ended dialogue tasks testing scientific exploration ability. | [paper](https://arxiv.org/abs/2505.17139) · [code](https://github.com/black-yt/EarthSE) |
+| **AtmosSci-Bench**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Feb&nbsp;3,&nbsp;2025 | Atmospheric science multiple-choice problems spanning hydrology, dynamics, physics, geophysics and physical oceanography, generated from templates to vary numbers. | [paper](https://arxiv.org/abs/2502.01159) · [code](https://github.com/Relaxed-System-Lab/AtmosSci-Bench) |
+
 ## Literature and research coding
 
 | Benchmark | Released | What it tests | Links |
@@ -123,11 +133,3 @@ Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (20) · 
 | **SciArena**<br><sub>🟢 open<br>Yale University; Allen Institute for AI (academia)</sub> | Jul&nbsp;1,&nbsp;2025 | Open arena where researchers vote between model answers to literature-grounded science questions, producing Elo-style rankings. | [paper](https://arxiv.org/abs/2507.01001) · [code](https://github.com/yale-nlp/SciArena) · [data](https://huggingface.co/datasets/yale-nlp/SciArena) · [site](https://sciarena.allen.ai) |
 | **CURIE**<br><sub>🟢 open<br>Google (AI lab)</sub> | Mar&nbsp;14,&nbsp;2025 | Long scientific papers paired with expert tasks in materials, quantum computing, biology, geospatial and other fields, graded by programmatic and model judges. | [paper](https://arxiv.org/abs/2503.13517) · [code](https://github.com/google/curie) · [data](https://huggingface.co/datasets/nhop/curie) |
 | **SciCode** ★<br><sub>🟢 open<br>University of Illinois Urbana-Champaign; multi-institution (academia) · 80 problems (338 subproblems)</sub> | Jul&nbsp;18,&nbsp;2024 | Research coding problems from natural sciences split into subproblems; generated code must pass scientist-written test cases. | [paper](https://arxiv.org/abs/2407.13168) · [code](https://github.com/scicode-bench/SciCode) · [site](https://scicode-bench.github.io) |
-
-## Earth and space science
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **AstroVisBench**<br><sub>🟢 open<br>multi-institution (academia)</sub> | May&nbsp;26,&nbsp;2025 | Astronomy coding tasks where models write scientific computing and plotting code, graded on execution results and visualization quality. | [paper](https://arxiv.org/abs/2505.20538) · [code](https://github.com/NSF-Simons-CosmicAI-Institute/AstroVisBench) · [data](https://huggingface.co/datasets/sebajoe/AstroVisBench) · [site](https://astrovisbench.github.io/) |
-| **EarthSE**<br><sub>🟢 open<br>multi-institution (academia)</sub> | May&nbsp;22,&nbsp;2025 | Earth science questions from papers across spheres and disciplines, plus open-ended dialogue tasks testing scientific exploration ability. | [paper](https://arxiv.org/abs/2505.17139) · [code](https://github.com/black-yt/EarthSE) |
-| **AtmosSci-Bench**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Feb&nbsp;3,&nbsp;2025 | Atmospheric science multiple-choice problems spanning hydrology, dynamics, physics, geophysics and physical oceanography, generated from templates to vary numbers. | [paper](https://arxiv.org/abs/2502.01159) · [code](https://github.com/Relaxed-System-Lab/AtmosSci-Bench) |

@@ -138,12 +138,13 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Artificial Analysis Intelligence Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Jan&nbsp;2024 | [site](https://artificialanalysis.ai/) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (75)
+## A code or data link (76)
 
 These are open or partly open, but we have no link to their code or tasks.
 
 | Benchmark | Domain | Released | Links we have | Needed |
 |---|---|---|---|---|
+| **ClinTRACE**<br><sub>University of Illinois Urbana-Champaign</sub> | [Medicine & Health](domains/medicine.md) | Dec&nbsp;17,&nbsp;2026 | [paper](https://arxiv.org/abs/2612.29148) · [site](https://fairhealth.github.io/clintrace/) | `code` or `data` |
 | **Dragstrip**<br><sub>National University of Singapore; Nanyang Technological University</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;13,&nbsp;2026 | [paper](https://arxiv.org/abs/2612.21036) | `code` or `data` |
 | **Harness Benchmark (Vals)**<br><sub>Vals AI</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;10,&nbsp;2026 | [site](https://www.vals.ai/benchmarks/harness-benchmark) | `code` or `data` |
 | **Factory Enterprise Intelligence Index (FEII)**<br><sub>Factory</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;8,&nbsp;2026 | [site](https://factory.com/enterprise-intelligence-index) | `code` or `data` |

@@ -2,16 +2,17 @@
 
 General assistants, suites spanning many environments, and agents working together.
 
-47 benchmarks (36 open, 5 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=general-agents)
+48 benchmarks (36 open, 5 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=general-agents)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (11) · [General assistants](#general-assistants) (9) · [Multi-agent collaboration](#multi-agent-collaboration) (9) · [Indexes and suites](#indexes-and-suites) (6) · [Clarifying user intent](#clarifying-user-intent) (5) · [Negotiation and social reasoning](#negotiation-and-social-reasoning) (4) · [Trace and failure analysis](#trace-and-failure-analysis) (3)
+Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (12) · [General assistants](#general-assistants) (9) · [Multi-agent collaboration](#multi-agent-collaboration) (9) · [Indexes and suites](#indexes-and-suites) (6) · [Clarifying user intent](#clarifying-user-intent) (5) · [Negotiation and social reasoning](#negotiation-and-social-reasoning) (4) · [Trace and failure analysis](#trace-and-failure-analysis) (3)
 
 ## Personal and work assistants
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **PSI Bench** ★<br><sub>🔒 closed · 🤖 agent<br>Scale AI (company) · 85 tasks</sub> | Dec&nbsp;17,&nbsp;2026 | Always-on assistants run personal errands over simulated days or weeks across email, texts, calendars and stores; two judges grade process and end state. | [site](https://labs.scale.com/leaderboard/psi-bench) |
 | **PSIVal**<br><sub>🔒 closed · 🤖 agent<br>Meta Superintelligence Labs (AI lab) · 37 scenarios</sub> | Dec&nbsp;11,&nbsp;2026 | Personal agents pursue a person's goals across simulated weeks or months of life events; scored by pass rate over five rollouts per scenario. | [site](https://research.meta.ai/blog/psival) |
 | **JARVIS-Bench**<br><sub>🟢 open<br>University of Illinois Chicago (academia) · 42 users (4,200 survey questions, 18,471 events)</sub> | Nov&nbsp;25,&nbsp;2026 | LLMs read weeks of real users' daily logs to predict their survey answers, help needs and moods; scored by accuracy and F1. | [paper](https://arxiv.org/abs/2611.40844) · [code](https://github.com/AgentMemoryWorld/JARVIS-Bench) · [data](https://huggingface.co/datasets/WZDavid/JARVIS-Bench) · [site](https://agentmemoryworld.github.io/jarvis-bench/) |
 | **InfoOrgBench**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 150</sub> | Nov&nbsp;7,&nbsp;2026 | Agents organise scattered records into the folder hierarchy their sources imply; record retention and per-level hierarchy match, no LLM judge. | [paper](https://arxiv.org/abs/2611.10600) · [code](https://github.com/microsoft/InfoOrgBench) |
@@ -28,7 +29,7 @@ Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (1
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
-| **Agent Arena** ★<br><sub>🔒 closed · 🤖 agent<br>Arena (arena.ai) (company)</sub> | Jun&nbsp;4,&nbsp;2026 | Models run real users' agent-mode sessions with tools; outcome signals from sessions are normalized into net-improvement scores per model. | [site](https://arena.ai/leaderboard/agent) |
+| **Agent Arena** ★<br><sub>🔒 closed · 🤖 agent<br>Arena (arena.ai) (company)</sub> | Jun&nbsp;4,&nbsp;2026 | Models run real users' agent-mode sessions with tools; outcome signals from sessions are normalized into net-improvement scores per model. | [paper](https://arxiv.org/abs/2612.27331) · [data](https://huggingface.co/datasets/lmarena-ai/agent-arena-10k) · [site](https://arena.ai/leaderboard/agent) |
 | **Agents' Last Exam** ★<br><sub>🟡 partial · 🤖 agent<br>UC Berkeley RDI; Snorkel AI (academia) · 1,000+ tasks</sub> | Jun&nbsp;3,&nbsp;2026 | Long-horizon, economically valuable tasks across 55 occupational sub-fields with verifiable outcomes, organized into three difficulty tiers. | [paper](https://arxiv.org/abs/2606.05405) · [code](https://github.com/rdi-berkeley/agents-last-exam) · [site](https://agents-last-exam.org) |
 | **SkillsBench** ★<br><sub>🟢 open · 🤖 agent<br>BenchFlow (company) · 87 tasks</sub> | Feb&nbsp;13,&nbsp;2026 | Tasks run with no skills, curated skills or self-generated skills to measure how much agent skills help, scored by deterministic verifiers. | [paper](https://arxiv.org/abs/2602.12670) · [code](https://github.com/benchflow-ai/skillsbench) · [data](https://huggingface.co/datasets/benchflow/skillsbench) · [site](https://www.skillsbench.ai/) |
 | **DeepPlanning**<br><sub>🟢 open · 🤖 agent<br>Alibaba Qwen Team (AI lab)</sub> | Jan&nbsp;26,&nbsp;2026 | Long-horizon travel and shopping planning where agents gather information with tools under time and budget limits, verified by code. | [paper](https://arxiv.org/abs/2601.18137) · [code](https://github.com/QwenLM/Qwen-Agent) · [data](https://huggingface.co/datasets/Qwen/DeepPlanning) · [site](https://qwenlm.github.io/Qwen-Agent/en/benchmarks/deepplanning/) |

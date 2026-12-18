@@ -2,11 +2,11 @@
 
 Spatial, physical and embodied reasoning by vision-language models, and planning for robots.
 
-30 benchmarks (27 open, 0 partial, 3 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
+31 benchmarks (28 open, 0 partial, 3 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11) · [Physical and robot reasoning](#physical-and-robot-reasoning) (6) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Embodied agents and planning](#embodied-agents-and-planning) (4) · [Indexes and suites](#indexes-and-suites) (4)
+Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11) · [Physical and robot reasoning](#physical-and-robot-reasoning) (6) · [Embodied agents and planning](#embodied-agents-and-planning) (5) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Indexes and suites](#indexes-and-suites) (4)
 
 ## Spatial reasoning on images
 
@@ -35,6 +35,16 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11)
 | **ASIMOV**<br><sub>🟢 open<br>Google DeepMind (AI lab)</sub> | Mar&nbsp;11,&nbsp;2025 | Images and scenarios, including injury reports, ask whether a robot action is undesirable or unsafe; scored by alignment with human safety judgments. | [paper](https://arxiv.org/abs/2503.08663) · [site](https://asimov-benchmark.github.io/) |
 | **PhysBench**<br><sub>🟢 open<br>University of Southern California (academia) · 10,002 entries</sub> | Jan&nbsp;27,&nbsp;2025 | Interleaved video, image and text questions on physical object properties, relationships, scenes and dynamics; accuracy. | [paper](https://arxiv.org/abs/2501.16411) · [code](https://github.com/physical-superintelligence-lab/PhysBench) · [data](https://huggingface.co/datasets/USC-PSI-Lab/PhysBench) · [site](https://physbench.github.io/) |
 
+## Embodied agents and planning
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **Flint**<br><sub>🟢 open · 🤖 agent<br>Apple (AI lab) · 283 puzzles</sub> | Dec&nbsp;17,&nbsp;2026 | From first-person frames alone, an agent infers each 3D puzzle room's unstated goal and manipulates its mechanisms to achieve it; scored by success rate. | [paper](https://arxiv.org/abs/2612.29393) · [code](https://github.com/apple-aiml-research/ml-flint) · [site](https://apple-aiml-research.github.io/ml-flint/) |
+| **AsgardBench**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 108</sub> | Mar&nbsp;16,&nbsp;2026 | VLM agents complete household tasks in AI2-THOR from egocentric images with minimal feedback; automatic goal-check success. | [paper](https://arxiv.org/abs/2603.15888) · [code](https://github.com/microsoft/AsgardBench) |
+| **EmbodiedBench**<br><sub>🟢 open · 🤖 agent<br>UIUC; Northwestern University; University of Toronto (academia) · 1,128 tasks</sub> | Feb&nbsp;13,&nbsp;2025 | MLLM agents act in four simulators, from high-level household planning to low-level navigation and manipulation; success rate per capability subset. | [paper](https://arxiv.org/abs/2502.09560) · [code](https://github.com/EmbodiedBench/EmbodiedBench) · [data](https://huggingface.co/datasets/EmbodiedBench/EB-ALFRED) · [site](https://embodiedbench.github.io/) |
+| **Robotouille**<br><sub>🟢 open · 🤖 agent<br>Cornell University (academia)</sub> | Feb&nbsp;6,&nbsp;2025 | Cooking environment testing synchronous and asynchronous long-horizon planning, where actions take time and can overlap; success rate. | [paper](https://arxiv.org/abs/2502.05227) · [code](https://github.com/portal-cornell/robotouille) · [site](https://portal-cornell.github.io/robotouille/) |
+| **EmbodiedEval**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University (academia) · 328 tasks</sub> | Jan&nbsp;21,&nbsp;2025 | Interactive 3D tasks covering navigation, object interaction, social interaction and question answering for MLLM agents; success rate. | [paper](https://arxiv.org/abs/2501.11858) · [code](https://github.com/EmbodiedEval/EmbodiedEval) · [data](https://huggingface.co/datasets/EmbodiedEval/EmbodiedEval) |
+
 ## Video and 3D scenes
 
 | Benchmark | Released | What it tests | Links |
@@ -44,15 +54,6 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11)
 | **RynnEC-Bench**<br><sub>🟢 open<br>Alibaba DAMO Academy (AI lab)</sub> | Aug&nbsp;19,&nbsp;2025 | Egocentric video questions about object properties, segmentation and spatial relations from an embodied viewpoint; scored by accuracy and mask quality. | [paper](https://arxiv.org/abs/2508.14160) · [code](https://github.com/alibaba-damo-academy/RynnEC) |
 | **CA-VQA**<br><sub>🟢 open<br>Apple (AI lab)</sub> | Mar&nbsp;17,&nbsp;2025 | Indoor-scene questions on spatial relations, metric sizes and distances and 3D grounding test multimodal models; scored by accuracy and error metrics. | [paper](https://arxiv.org/abs/2503.13111) · [code](https://github.com/apple-aiml-research/ml-cubifyanything) |
 | **VSI-Bench** ★<br><sub>🟢 open<br>New York University; Stanford University (academia) · 5,000 questions</sub> | Dec&nbsp;18,&nbsp;2024 | Questions on indoor scene videos about object counts, distances, sizes, room layout and route planning; accuracy and relative error. | [paper](https://arxiv.org/abs/2412.14171) · [code](https://github.com/vision-x-nyu/thinking-in-space) · [data](https://huggingface.co/datasets/nyu-visionx/VSI-Bench) · [site](https://vision-x-nyu.github.io/thinking-in-space.github.io/) |
-
-## Embodied agents and planning
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **AsgardBench**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 108</sub> | Mar&nbsp;16,&nbsp;2026 | VLM agents complete household tasks in AI2-THOR from egocentric images with minimal feedback; automatic goal-check success. | [paper](https://arxiv.org/abs/2603.15888) · [code](https://github.com/microsoft/AsgardBench) |
-| **EmbodiedBench**<br><sub>🟢 open · 🤖 agent<br>UIUC; Northwestern University; University of Toronto (academia) · 1,128 tasks</sub> | Feb&nbsp;13,&nbsp;2025 | MLLM agents act in four simulators, from high-level household planning to low-level navigation and manipulation; success rate per capability subset. | [paper](https://arxiv.org/abs/2502.09560) · [code](https://github.com/EmbodiedBench/EmbodiedBench) · [data](https://huggingface.co/datasets/EmbodiedBench/EB-ALFRED) · [site](https://embodiedbench.github.io/) |
-| **Robotouille**<br><sub>🟢 open · 🤖 agent<br>Cornell University (academia)</sub> | Feb&nbsp;6,&nbsp;2025 | Cooking environment testing synchronous and asynchronous long-horizon planning, where actions take time and can overlap; success rate. | [paper](https://arxiv.org/abs/2502.05227) · [code](https://github.com/portal-cornell/robotouille) · [site](https://portal-cornell.github.io/robotouille/) |
-| **EmbodiedEval**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University (academia) · 328 tasks</sub> | Jan&nbsp;21,&nbsp;2025 | Interactive 3D tasks covering navigation, object interaction, social interaction and question answering for MLLM agents; success rate. | [paper](https://arxiv.org/abs/2501.11858) · [code](https://github.com/EmbodiedEval/EmbodiedEval) · [data](https://huggingface.co/datasets/EmbodiedEval/EmbodiedEval) |
 
 ## Indexes and suites
 

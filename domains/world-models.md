@@ -2,11 +2,11 @@
 
 Whether generated worlds and videos follow physics, and world models used to train or test agents.
 
-23 benchmarks (23 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=world-models)
+26 benchmarks (24 open, 2 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=world-models)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Robot and driving world models](#robot-and-driving-world-models) (7) · [Physics in video generation](#physics-in-video-generation) (6) · [Physical reasoning in video](#physical-reasoning-in-video) (4) · [Interactive and 3D generation](#interactive-and-3d-generation) (3) · [Simulating agent actions](#simulating-agent-actions) (3)
+Sub-categories: [Robot and driving world models](#robot-and-driving-world-models) (7) · [Physics in video generation](#physics-in-video-generation) (6) · [Interactive and 3D generation](#interactive-and-3d-generation) (5) · [Physical reasoning in video](#physical-reasoning-in-video) (4) · [Simulating agent actions](#simulating-agent-actions) (4)
 
 ## Robot and driving world models
 
@@ -31,6 +31,16 @@ Sub-categories: [Robot and driving world models](#robot-and-driving-world-models
 | **WorldModelBench**<br><sub>🟢 open<br>UC Berkeley; NVIDIA; MIT (academia)</sub> | Feb&nbsp;28,&nbsp;2025 | Video generators produce clips for robotics, driving and other domains; a fine-tuned judge scores instruction following, physics adherence and commonsense. | [paper](https://arxiv.org/abs/2502.20694) · [code](https://github.com/WorldModelBench-Team/WorldModelBench) · [data](https://huggingface.co/datasets/Efficient-Large-Model/worldmodelbench) · [site](https://worldmodelbench-team.github.io/) |
 | **Physics-IQ** ★<br><sub>🟢 open<br>Google DeepMind (AI lab)</sub> | Jan&nbsp;14,&nbsp;2025 | Video models continue real recorded physics experiments (fluids, optics, mechanics); predictions scored against ground-truth footage with motion-based physics metrics. | [paper](https://arxiv.org/abs/2501.09038) · [code](https://github.com/google-deepmind/physics-IQ-benchmark) · [site](https://physics-iq.github.io/) |
 
+## Interactive and 3D generation
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **DriveMirror**<br><sub>🟢 open · 🤖 agent<br>Huazhong University of Science and Technology; Alibaba (academia)</sub> | Dec&nbsp;17,&nbsp;2026 | Coding agents write Blender programs rebuilding real driving clips as executable scenes from video or image and text; scored on fidelity, plausibility and reference metrics. | [paper](https://arxiv.org/abs/2612.29442) · [code](https://github.com/H-EmbodVis/DriveMirror) · [site](https://h-embodvis.github.io/DriveMirror/) |
+| **WorldAtlas**<br><sub>🟡 partial<br>OpenEnvision (community) · 5,000 world specifications</sub> | Oct&nbsp;15,&nbsp;2026 | Video, 3D, 4D and interactive world models generate next states from shared image-conditioned specifications; outputs scored as videos on quality, consistency, physical plausibility and controllability. | [paper](https://arxiv.org/abs/2612.29238) · [code](https://github.com/OpenEnvision/WorldAtlas) · [data](https://huggingface.co/datasets/OpenEnvisionLab/WorldAtlas) · [site](https://openenvision.org/WorldAtlas) |
+| **WorldMark**<br><sub>🟢 open<br>Alaya Lab; The University of Tokyo; Shanghai Innovation Institute (company)</sub> | Apr&nbsp;23,&nbsp;2026 | Common action protocol for interactive image-to-video world models, scoring action following, memory and visual quality, plus an online pairwise arena. | [paper](https://arxiv.org/abs/2604.21686) · [code](https://github.com/AlayaLab/WorldMark) · [site](https://alayalab.github.io/WorldMark/) |
+| **Omni-WorldBench**<br><sub>🟢 open<br>Alibaba (AMAP); Chinese Academy of Sciences; Beihang University (AI lab)</sub> | Mar&nbsp;23,&nbsp;2026 | Tests whether video and 3D world models respond faithfully to interaction actions over time; scored on interactive response, consistency and quality. | [paper](https://arxiv.org/abs/2603.22212) · [code](https://github.com/AMAP-ML/Omni-WorldBench) |
+| **WorldScore**<br><sub>🟢 open<br>Stanford University (academia) · 3000</sub> | Apr&nbsp;1,&nbsp;2025 | 3,000 next-scene generation tasks with camera-trajectory layouts evaluate 3D, 4D and video world generators on controllability, quality and dynamics. | [paper](https://arxiv.org/abs/2504.00983) · [code](https://github.com/haoyi-duan/WorldScore) · [site](https://haoyi-duan.github.io/WorldScore/) |
+
 ## Physical reasoning in video
 
 | Benchmark | Released | What it tests | Links |
@@ -40,18 +50,11 @@ Sub-categories: [Robot and driving world models](#robot-and-driving-world-models
 | **Minimal Video Pairs (MVPBench)** ★<br><sub>🟢 open<br>Meta FAIR (AI lab)</sub> | Jun&nbsp;11,&nbsp;2025 | Pairs of near-identical videos with opposite answers test video-language models on physical understanding without shortcuts; scored by paired accuracy. | [paper](https://arxiv.org/abs/2506.09987) · [code](https://github.com/facebookresearch/minimal_video_pairs) · [data](https://huggingface.co/datasets/facebook/minimal_video_pairs) |
 | **WorldPrediction**<br><sub>🟢 open<br>Meta FAIR; HKUST (AI lab)</sub> | Jun&nbsp;4,&nbsp;2025 | Given start and end states in video, models pick the correct action or action sequence among distractors; scored by accuracy. | [paper](https://arxiv.org/abs/2506.04363) · [site](https://worldprediction.github.io/) |
 
-## Interactive and 3D generation
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **WorldMark**<br><sub>🟢 open<br>Alaya Lab; The University of Tokyo; Shanghai Innovation Institute (company)</sub> | Apr&nbsp;23,&nbsp;2026 | Common action protocol for interactive image-to-video world models, scoring action following, memory and visual quality, plus an online pairwise arena. | [paper](https://arxiv.org/abs/2604.21686) · [code](https://github.com/AlayaLab/WorldMark) · [site](https://alayalab.github.io/WorldMark/) |
-| **Omni-WorldBench**<br><sub>🟢 open<br>Alibaba (AMAP); Chinese Academy of Sciences; Beihang University (AI lab)</sub> | Mar&nbsp;23,&nbsp;2026 | Tests whether video and 3D world models respond faithfully to interaction actions over time; scored on interactive response, consistency and quality. | [paper](https://arxiv.org/abs/2603.22212) · [code](https://github.com/AMAP-ML/Omni-WorldBench) |
-| **WorldScore**<br><sub>🟢 open<br>Stanford University (academia) · 3000</sub> | Apr&nbsp;1,&nbsp;2025 | 3,000 next-scene generation tasks with camera-trajectory layouts evaluate 3D, 4D and video world generators on controllability, quality and dynamics. | [paper](https://arxiv.org/abs/2504.00983) · [code](https://github.com/haoyi-duan/WorldScore) · [site](https://haoyi-duan.github.io/WorldScore/) |
-
 ## Simulating agent actions
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **LotusTea-Bench**<br><sub>🟡 partial<br>EvoPhys AI; Peking University (company) · 1,947 instances</sub> | Dec&nbsp;17,&nbsp;2026 | Action-conditioned video world models must keep object states changed by earlier interactions and show them correctly when revealed again; a two-stage VLM judge scores memory. | [paper](https://arxiv.org/abs/2612.28941) · [code](https://github.com/EvoPhys-AI/LotusTea) · [data](https://huggingface.co/datasets/EvoPhys-AI/LotusTea) · [site](https://evophys.com/lotustea) |
 | **GlobeBench**<br><sub>🟢 open<br>Patronus AI (company) · 1632</sub> | Oct&nbsp;15,&nbsp;2026 | Given an agent trajectory and next action, the model predicts the resulting environment state; deterministic checks plus LLM judge score it. | [paper](https://arxiv.org/abs/2610.22708) · [data](https://huggingface.co/datasets/PatronusAI/globebench) · [site](https://www.patronus.ai/benchmarks) |
 | **AgentWorldBench**<br><sub>🟢 open<br>Alibaba Qwen (AI lab)</sub> | Jun&nbsp;23,&nbsp;2026 | Models predict environment observations for real agent trajectories from Toolathlon, Terminal-Bench and OSWorld; scored on five quality dimensions against ground truth. | [paper](https://arxiv.org/abs/2606.24597) · [code](https://github.com/QwenLM/Qwen-AgentWorld) · [data](https://huggingface.co/datasets/Qwen/AgentWorldBench) |
 | **World Reasoning Arena (WR-Arena)**<br><sub>🟢 open<br>MBZUAI (Institute of Foundation Models) (academia)</sub> | Mar&nbsp;26,&nbsp;2026 | Evaluates world models on multi-step action simulation fidelity, long-horizon forecasting and simulative reasoning for planning, beyond visual fidelity. | [paper](https://arxiv.org/abs/2603.25887) · [code](https://github.com/MBZUAI-IFM/WR-Arena) |
