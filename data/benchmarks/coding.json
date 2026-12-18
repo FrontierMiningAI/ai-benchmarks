@@ -2799,5 +2799,23 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.26972",
     "code": "https://github.com/liangyou03/StatValidBench"
+  },
+  {
+    "name": "TwinEnv-Bench",
+    "domain": "coding",
+    "category": "DevOps and terminal work",
+    "date": "2026-12-17",
+    "org": "TraceLite AI; Chinese Academy of Sciences",
+    "maker": "company",
+    "description": "Agents solve scripting, systems and data-engineering tasks in paired baseline and single-variable shifted Linux sandboxes; host-isolated verifiers score whether success survives the shift.",
+    "size": "93 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.28863",
+    "site": "https://tracelite.ai/twinenv-bench.html",
+    "code": "https://github.com/TraceLite-AI/TwinEnv-Bench",
+    "data": "https://huggingface.co/datasets/TraceLite-AI/TwinEnv-Bench"
   }
 ]
