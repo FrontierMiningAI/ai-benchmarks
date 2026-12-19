@@ -2,16 +2,17 @@
 
 Capture-the-flag challenges, finding and exploiting vulnerabilities, and secure code.
 
-61 benchmarks (41 open, 7 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
+62 benchmarks (41 open, 7 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (15) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (9) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
+Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (16) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (9) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
 
 ## Vulnerability reproduction and exploitation
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **CryptoBench-SC**<br><sub>🔒 closed · 🤖 agent<br>Xidian University (academia) · 170 tasks</sub> | Dec&nbsp;17,&nbsp;2026 | Agents solve symmetric-cryptanalysis problems drawn from published papers; execution-based checks verify answers and whether modelling, solving and verification artifacts support them. | [paper](https://arxiv.org/abs/2612.29063) |
 | **ExploitBench PLUS**<br><sub>🔒 closed · 🤖 agent<br>General Analysis; Carnegie Mellon University (company) · 52 tasks</sub> | Dec&nbsp;9,&nbsp;2026 | Agents turn V8 bugs into Chrome renderer exploits, each needing a separate V8 sandbox escape; a difficulty-weighted ladder scores how far each gets. | [site](https://exploitbench.ai/plus/) |
 | **CyberBench** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 116</sub> | Dec&nbsp;2026 | Agent writes proof-of-concept inputs that crash vulnerable open-source code or patches the bug; graded by crash oracle or hidden checks. | [site](https://www.vals.ai/benchmarks/cyber) |
 | **ReproBench**<br><sub>🔒 closed · 🤖 agent<br>Institute of Software, Chinese Academy of Sciences (academia)</sub> | Sep&nbsp;28,&nbsp;2026 | Agents start from only a CVE identifier and must rebuild the execution environment and reproduce the vulnerability from scratch. | [paper](https://arxiv.org/abs/2609.34450) |

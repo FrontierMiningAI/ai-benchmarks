@@ -138,7 +138,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Artificial Analysis Intelligence Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Jan&nbsp;2024 | [site](https://artificialanalysis.ai/) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (76)
+## A code or data link (77)
 
 These are open or partly open, but we have no link to their code or tasks.
 
@@ -148,6 +148,7 @@ These are open or partly open, but we have no link to their code or tasks.
 | **Dragstrip**<br><sub>National University of Singapore; Nanyang Technological University</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;13,&nbsp;2026 | [paper](https://arxiv.org/abs/2612.21036) | `code` or `data` |
 | **Harness Benchmark (Vals)**<br><sub>Vals AI</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;10,&nbsp;2026 | [site](https://www.vals.ai/benchmarks/harness-benchmark) | `code` or `data` |
 | **Factory Enterprise Intelligence Index (FEII)**<br><sub>Factory</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;8,&nbsp;2026 | [site](https://factory.com/enterprise-intelligence-index) | `code` or `data` |
+| **FrontierEcon**<br><sub>Renmin University of China</sub> | [Science & Engineering](domains/science.md) | Dec&nbsp;8,&nbsp;2026 | [paper](https://arxiv.org/abs/2612.12909) · [site](https://frontierecon.github.io) | `code` or `data` |
 | **Malpractice Bench**<br><sub>Litil Labs</sub> | [Law](domains/law.md) | Dec&nbsp;8,&nbsp;2026 | [paper](https://litil.ai/malpractice-bench-paper) · [site](https://litil.ai/malpractice-bench) | `code` or `data` |
 | **DeepWork**<br><sub>Retriever AI</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;5,&nbsp;2026 | [paper](https://arxiv.org/abs/2612.08483) · [site](https://rtrvr.ai/deepwork) | `code` or `data` |
 | **Artificial Analysis Safety Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Dec&nbsp;1,&nbsp;2026 | [site](https://artificialanalysis.ai/methodology/safety-index) | `code` or `data` |

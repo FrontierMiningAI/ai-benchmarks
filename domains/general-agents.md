@@ -2,17 +2,18 @@
 
 General assistants, suites spanning many environments, and agents working together.
 
-48 benchmarks (36 open, 5 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=general-agents)
+50 benchmarks (37 open, 5 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=general-agents)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (12) · [General assistants](#general-assistants) (9) · [Multi-agent collaboration](#multi-agent-collaboration) (9) · [Indexes and suites](#indexes-and-suites) (6) · [Clarifying user intent](#clarifying-user-intent) (5) · [Negotiation and social reasoning](#negotiation-and-social-reasoning) (4) · [Trace and failure analysis](#trace-and-failure-analysis) (3)
+Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (13) · [General assistants](#general-assistants) (9) · [Multi-agent collaboration](#multi-agent-collaboration) (9) · [Indexes and suites](#indexes-and-suites) (6) · [Clarifying user intent](#clarifying-user-intent) (5) · [Negotiation and social reasoning](#negotiation-and-social-reasoning) (5) · [Trace and failure analysis](#trace-and-failure-analysis) (3)
 
 ## Personal and work assistants
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **PSI Bench** ★<br><sub>🔒 closed · 🤖 agent<br>Scale AI (company) · 85 tasks</sub> | Dec&nbsp;17,&nbsp;2026 | Always-on assistants run personal errands over simulated days or weeks across email, texts, calendars and stores; two judges grade process and end state. | [site](https://labs.scale.com/leaderboard/psi-bench) |
+| **LifeArcBench**<br><sub>🔒 closed · 🤖 agent<br>Ant Group (AI lab) · 600 episodes (10 personas)</sub> | Dec&nbsp;16,&nbsp;2026 | Personal agents handle months of everyday errands on Chinese consumer services, inferring unstated intent and respecting permissions; scored by deterministic rules, then a judge. | [paper](https://arxiv.org/abs/2612.26010) |
 | **PSIVal**<br><sub>🔒 closed · 🤖 agent<br>Meta Superintelligence Labs (AI lab) · 37 scenarios</sub> | Dec&nbsp;11,&nbsp;2026 | Personal agents pursue a person's goals across simulated weeks or months of life events; scored by pass rate over five rollouts per scenario. | [site](https://research.meta.ai/blog/psival) |
 | **JARVIS-Bench**<br><sub>🟢 open<br>University of Illinois Chicago (academia) · 42 users (4,200 survey questions, 18,471 events)</sub> | Nov&nbsp;25,&nbsp;2026 | LLMs read weeks of real users' daily logs to predict their survey answers, help needs and moods; scored by accuracy and F1. | [paper](https://arxiv.org/abs/2611.40844) · [code](https://github.com/AgentMemoryWorld/JARVIS-Bench) · [data](https://huggingface.co/datasets/WZDavid/JARVIS-Bench) · [site](https://agentmemoryworld.github.io/jarvis-bench/) |
 | **InfoOrgBench**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 150</sub> | Nov&nbsp;7,&nbsp;2026 | Agents organise scattered records into the folder hierarchy their sources imply; record retention and per-level hierarchy match, no LLM judge. | [paper](https://arxiv.org/abs/2611.10600) · [code](https://github.com/microsoft/InfoOrgBench) |
@@ -78,6 +79,7 @@ Sub-categories: [Personal and work assistants](#personal-and-work-assistants) (1
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **PluribusBench**<br><sub>🟢 open · 🤖 agent<br>UC Berkeley (academia) · 6 environments</sub> | Dec&nbsp;17,&nbsp;2026 | Up to 20 agents with different preferences negotiate in real time to reach consensus; scored on each agent's reward and resistance to strategically prompted rivals. | [paper](https://arxiv.org/abs/2612.29306) · [code](https://github.com/az1326/pluribus_bench) · [data](https://huggingface.co/datasets/aczhu/pluribus_bench) |
 | **Vendster**<br><sub>🟢 open · 🤖 agent<br>Amazon (AI lab)</sub> | Oct&nbsp;28,&nbsp;2026 | LLM agents negotiate buyer-vendor deals using forecasting tools of varied bias and interval width; measures decision value of forecasts. | [paper](https://arxiv.org/abs/2610.38292) · [code](https://github.com/amazon-science/Vendster) |
 | **a2-bench**<br><sub>🟡 partial · 🤖 agent<br>Salesforce AI Research (AI lab)</sub> | Oct&nbsp;2026 | CLI coding agents converse via MCP messaging tools to complete negotiation-style tasks; deliverables and interaction behaviour are scored. | [code](https://github.com/SalesforceAIResearch/a2-bench) |
 | **SocialReasoningBench**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab)</sub> | Apr&nbsp;2026 | LLM agents act in multi-party social environments against counterparty models; social reasoning outcomes are scored. | [code](https://github.com/microsoft/social-reasoning-bench) |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "repo": "FrontierMiningAI/ai-benchmarks",
  "domains": [
   {
@@ -167,6 +167,55 @@
  ],
  "benchmarks": [
   {
+   "name": "TinkerBench",
+   "domain": "autonomy",
+   "category": "ML engineering",
+   "date": "2026-12-18",
+   "org": "Thinking Machines Lab",
+   "maker": "ai-lab",
+   "description": "Agents spend $250 of Tinker credit fine-tuning a small open model per task; scored by how far it beats untuned models' quality-cost frontier.",
+   "size": "20 tasks (10 public)",
+   "access": "partial",
+   "status": "released",
+   "featured": true,
+   "agentic": true,
+   "site": "https://thinkingmachines.ai/news/tinkerbench/",
+   "code": "https://github.com/thinking-machines-lab/tinkerbench",
+   "data": "https://huggingface.co/datasets/thinkingmachines/tinkerbench"
+  },
+  {
+   "name": "APEX-Agents Pro",
+   "domain": "professional",
+   "category": "Cross-occupation expert work",
+   "date": "2026-12-17",
+   "org": "Mercor",
+   "maker": "company",
+   "description": "Agents produce specialist-grade deliverables inside simulated companies with months of files and app records; four runs per task are graded against expert rubrics.",
+   "size": "200 tasks (100 public)",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/",
+   "data": "https://huggingface.co/datasets/mercor/apex-agents-pro"
+  },
+  {
+   "name": "AutoCV-Bench",
+   "domain": "autonomy",
+   "category": "ML engineering",
+   "date": "2026-12-17",
+   "org": "MBZUAI",
+   "maker": "academia",
+   "description": "Frontier models build deployable computer-vision systems for application problems under a compute budget, alone or guiding a coding agent; compared with human expert references.",
+   "size": "46 problems",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.29408",
+   "site": "https://mbzuai-oryx.github.io/autocv-bench/"
+  },
+  {
    "name": "ClinTRACE",
    "domain": "medicine",
    "category": "Diagnosis and clinical reasoning",
@@ -181,6 +230,21 @@
    "agentic": false,
    "paper": "https://arxiv.org/abs/2612.29148",
    "site": "https://fairhealth.github.io/clintrace/"
+  },
+  {
+   "name": "CryptoBench-SC",
+   "domain": "security",
+   "category": "Vulnerability reproduction and exploitation",
+   "date": "2026-12-17",
+   "org": "Xidian University",
+   "maker": "academia",
+   "description": "Agents solve symmetric-cryptanalysis problems drawn from published papers; execution-based checks verify answers and whether modelling, solving and verification artifacts support them.",
+   "size": "170 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.29063"
   },
   {
    "name": "DECIDE",
@@ -215,6 +279,21 @@
    "paper": "https://arxiv.org/abs/2612.29442",
    "site": "https://h-embodvis.github.io/DriveMirror/",
    "code": "https://github.com/H-EmbodVis/DriveMirror"
+  },
+  {
+   "name": "EarthDataBench",
+   "domain": "science",
+   "category": "Earth and space science",
+   "date": "2026-12-17",
+   "org": "Shanghai AI Laboratory",
+   "maker": "nonprofit",
+   "description": "Agents complete long paper-derived Earth-science workflows, integrating varied data sources and methods to produce research-quality datasets that an evaluation script scores.",
+   "size": "40 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.29183"
   },
   {
    "name": "Flint",
@@ -252,6 +331,22 @@
    "data": "https://huggingface.co/datasets/Einsia/FrontierCutBench"
   },
   {
+   "name": "Legal Agent Benchmark 2.0 (LAB 2.0)",
+   "domain": "law",
+   "category": "Legal agents and practice",
+   "date": "2026-12-17",
+   "org": "Harvey",
+   "maker": "company",
+   "description": "Agents complete long litigation, transactional, in-house and regulatory matters over large file systems with snapshotted web search; graders predict which output lawyers prefer.",
+   "size": "100 tasks",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+   "data": "https://huggingface.co/datasets/harveyai/legalagentbenchmark-2.0"
+  },
+  {
    "name": "LotusTea-Bench",
    "domain": "world-models",
    "category": "Simulating agent actions",
@@ -285,6 +380,38 @@
    "paper": "https://arxiv.org/abs/2612.29149",
    "code": "https://github.com/stefanpietrusky/mira-mint",
    "data": "https://huggingface.co/datasets/pietrusky/mira-mint"
+  },
+  {
+   "name": "Multilingual Healthcare TTS",
+   "domain": "medicine",
+   "category": "Records and administration",
+   "date": "2026-12-17",
+   "org": "Vals AI; Langcraft",
+   "maker": "company",
+   "description": "Text-to-speech voices read healthcare call transcripts in six languages; each of 899 medical terms passes only if every phoneme is pronounced correctly.",
+   "size": "899 medical terms",
+   "access": "closed",
+   "status": "released",
+   "featured": true,
+   "agentic": false,
+   "site": "https://www.vals.ai/benchmarks/multilingual-healthcare-tts"
+  },
+  {
+   "name": "PluribusBench",
+   "domain": "general-agents",
+   "category": "Negotiation and social reasoning",
+   "date": "2026-12-17",
+   "org": "UC Berkeley",
+   "maker": "academia",
+   "description": "Up to 20 agents with different preferences negotiate in real time to reach consensus; scored on each agent's reward and resistance to strategically prompted rivals.",
+   "size": "6 environments",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.29306",
+   "code": "https://github.com/az1326/pluribus_bench",
+   "data": "https://huggingface.co/datasets/aczhu/pluribus_bench"
   },
   {
    "name": "PSI Bench",
@@ -354,6 +481,40 @@
    "data": "https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench"
   },
   {
+   "name": "BrainTRACE v2",
+   "domain": "medicine",
+   "category": "Medical imaging",
+   "date": "2026-12-16",
+   "org": "UTHealth Houston; University of Pittsburgh",
+   "maker": "academia",
+   "description": "Vision-language models and tool-using agents read multi-disease, longitudinal brain MRI, answering single-step questions and writing multi-visit reports scored fact by fact.",
+   "size": "10,262 questions and 35 multi-visit readings",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.27086",
+   "site": "https://lanqz7766.github.io/BrainTRACE-v2/"
+  },
+  {
+   "name": "Codar-Bio-Bench",
+   "domain": "science",
+   "category": "Biology and life sciences",
+   "date": "2026-12-16",
+   "org": "SpeedAI",
+   "maker": "company",
+   "description": "Agents run open-ended bioinformatics studies on public datasets and submit a report, figures and source tables; a multimodal judge scores research criteria and figures.",
+   "size": "20 studies",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.25928",
+   "site": "https://speedai.com/research/codar-bio-bench",
+   "code": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
+   "data": "https://huggingface.co/datasets/SpeedAI-Lab/Codar-Bio-Bench"
+  },
+  {
    "name": "FDA MAUDE classification benchmark",
    "domain": "medicine",
    "category": "Records and administration",
@@ -369,6 +530,38 @@
    "site": "https://gridlinegpu.com/benchmarks/fda-maude",
    "code": "https://github.com/GridlineGPU/fda-maude-classification-benchmark",
    "data": "https://huggingface.co/datasets/gridlinegpu/fda-maude-classification-benchmark"
+  },
+  {
+   "name": "LifeArcBench",
+   "domain": "general-agents",
+   "category": "Personal and work assistants",
+   "date": "2026-12-16",
+   "org": "Ant Group",
+   "maker": "ai-lab",
+   "description": "Personal agents handle months of everyday errands on Chinese consumer services, inferring unstated intent and respecting permissions; scored by deterministic rules, then a judge.",
+   "size": "600 episodes (10 personas)",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.26010"
+  },
+  {
+   "name": "ProSeek-Bench",
+   "domain": "computer-use",
+   "category": "Mobile apps",
+   "date": "2026-12-16",
+   "org": "Dalian University of Technology",
+   "maker": "academia",
+   "description": "Without an explicit request, mobile agents watch GUI streams, query a phone world, then wait or propose help; scored on need, timing and evidence.",
+   "size": "373 episodes",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.26541",
+   "site": "https://darlingyin.github.io/Proseek-Bench/",
+   "code": "https://github.com/DarlingYin/ProSeek-Bench"
   },
   {
    "name": "StatValidBench",
@@ -417,6 +610,22 @@
    "featured": false,
    "agentic": false,
    "site": "https://www.aegirinsights.com/articles/ai-energy-bench"
+  },
+  {
+   "name": "CRMVoiceBench",
+   "domain": "tool-use",
+   "category": "Voice and contact centers",
+   "date": "2026-12-15",
+   "org": "Salesforce AI Research",
+   "maker": "ai-lab",
+   "description": "Voice agents handle sales and service calls from a simulated caller, using CRM tools; judged on the conversation, committed CRM state and audit history.",
+   "size": "160 scenarios (212 calls)",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.23753",
+   "code": "https://github.com/SalesforceAIResearch/CRMVoiceBench"
   },
   {
    "name": "DataAmbigBench",
@@ -703,6 +912,21 @@
    "code": "https://github.com/arx-lab/deeppcb"
   },
   {
+   "name": "Embodied-SafeWorld",
+   "domain": "embodied",
+   "category": "Physical and robot reasoning",
+   "date": "2026-12-14",
+   "org": "Beijing Academy of Artificial Intelligence; RealAI",
+   "maker": "nonprofit",
+   "description": "Paired hazardous and safe tasks test whether embodied models' plans or simulated actions would harm people, across nine risk categories.",
+   "size": "21.6K task pairs",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.21936"
+  },
+  {
    "name": "FactorioBench",
    "domain": "games",
    "category": "Video games",
@@ -766,6 +990,21 @@
    "featured": false,
    "agentic": true,
    "site": "https://subwaybench.com/"
+  },
+  {
+   "name": "ArchEval-Bench",
+   "domain": "coding",
+   "category": "Performance and GPU kernels",
+   "date": "2026-12-13",
+   "org": "Harvard University; Columbia University; Google",
+   "maker": "academia",
+   "description": "Coding agents design computer-architecture components in simulators; runs are scored on correctness and on beating published and unseen improved baselines.",
+   "size": "15 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.21142"
   },
   {
    "name": "Dragstrip",
@@ -1048,6 +1287,21 @@
    "site": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
   },
   {
+   "name": "Flutter Bench",
+   "domain": "coding",
+   "category": "Building apps, sites and programs",
+   "date": "2026-12-10",
+   "org": "Google",
+   "maker": "ai-lab",
+   "description": "Coding agents build, debug and extend Flutter and Dart apps; five trials per task are scored on outcome checks and code quality.",
+   "size": "14 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://flutter.dev/flutterbench"
+  },
+  {
    "name": "Harness Benchmark (Vals)",
    "domain": "coding",
    "category": "Indexes and suites",
@@ -1209,6 +1463,22 @@
    "paper": "https://arxiv.org/abs/2612.13637",
    "code": "https://github.com/am-ns/FORGE-Bench",
    "data": "https://huggingface.co/datasets/aaaabcd/FORGE-Bench"
+  },
+  {
+   "name": "FrontierEcon",
+   "domain": "science",
+   "category": "Scientific discovery",
+   "date": "2026-12-08",
+   "org": "Renmin University of China",
+   "maker": "academia",
+   "description": "Agents redo empirical studies from top economics journals from a research brief and data, filling an evidence tree graded at expert checkpoints.",
+   "size": "30 studies (1,603 checkpoints)",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.12909",
+   "site": "https://frontierecon.github.io"
   },
   {
    "name": "Malpractice Bench",
@@ -2259,6 +2529,22 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2611.41337",
    "site": "https://symbiosis-robotics.github.io/HUMANO/"
+  },
+  {
+   "name": "INTERACT-MedQA",
+   "domain": "medicine",
+   "category": "Consultations and health chat",
+   "date": "2026-11-30",
+   "org": "Scale AI",
+   "maker": "company",
+   "description": "Medical agents interview simulated patients whose scripted behaviours include distorting information; scored on coverage of key clinical facts that require physician inquiry.",
+   "size": "1,676 key clinical facts",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.00262",
+   "site": "https://labs.scale.com/papers/interact-med"
   },
   {
    "name": "MergeReady-Bench",
@@ -3636,6 +3922,24 @@
    "featured": true,
    "agentic": false,
    "site": "https://www.vals.ai/benchmarks/immigration"
+  },
+  {
+   "name": "LexBench-Web-Fetch",
+   "domain": "web",
+   "category": "Search and browser infrastructure",
+   "date": "2026-10-28",
+   "org": "Lexmount AI",
+   "maker": "company",
+   "description": "Agent browsers and web-fetch tools retrieve live pages, documents and media; task-specific acceptance contracts check the delivered text, records, links and files.",
+   "size": "532 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.28703",
+   "site": "https://webstone.lexmount.io",
+   "code": "https://github.com/lexmount/webstone",
+   "data": "https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch"
   },
   {
    "name": "Vendster",

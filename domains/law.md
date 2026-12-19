@@ -2,16 +2,17 @@
 
 Legal research, drafting, contracts, litigation and legal reasoning.
 
-39 benchmarks (19 open, 7 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=law)
+40 benchmarks (19 open, 8 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=law)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Legal agents and practice](#legal-agents-and-practice) (9) · [Legal research and citations](#legal-research-and-citations) (8) · [Contracts](#contracts) (6) · [Exams and legal reasoning](#exams-and-legal-reasoning) (5) · [Client advice and consultation](#client-advice-and-consultation) (4) · [Litigation and drafting](#litigation-and-drafting) (4) · [Indexes and product comparisons](#indexes-and-product-comparisons) (3)
+Sub-categories: [Legal agents and practice](#legal-agents-and-practice) (10) · [Legal research and citations](#legal-research-and-citations) (8) · [Contracts](#contracts) (6) · [Exams and legal reasoning](#exams-and-legal-reasoning) (5) · [Client advice and consultation](#client-advice-and-consultation) (4) · [Litigation and drafting](#litigation-and-drafting) (4) · [Indexes and product comparisons](#indexes-and-product-comparisons) (3)
 
 ## Legal agents and practice
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Legal Agent Benchmark 2.0 (LAB 2.0)**<br><sub>🟡 partial · 🤖 agent<br>Harvey (company) · 100 tasks</sub> | Dec&nbsp;17,&nbsp;2026 | Agents complete long litigation, transactional, in-house and regulatory matters over large file systems with snapshotted web search; graders predict which output lawyers prefer. | [data](https://huggingface.co/datasets/harveyai/legalagentbenchmark-2.0) · [site](https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0) |
 | **Malpractice Bench**<br><sub>🟡 partial · 🤖 agent<br>Litil Labs (company) · 641 representations across 6 public cases</sub> | Dec&nbsp;8,&nbsp;2026 | Agents act as lawyers over email and phone with simulated clients, clerks and opposing counsel; each representation is judged served, fell short or malpractice. | [paper](https://litil.ai/malpractice-bench-paper) · [site](https://litil.ai/malpractice-bench) |
 | **DAYJOB: Law**<br><sub>🟡 partial · 🤖 agent<br>Surge AI (company) · 71</sub> | Nov&nbsp;18,&nbsp;2026 | Agents complete long legal jobs; a task passes only when at least 95% of expert rubric items are met. | [code](https://github.com/surge-ai/dayjob) · [data](https://huggingface.co/datasets/surgeai/DAYJOB-law) · [site](https://surgehq.ai/benchmarks/dayjob-law) |
 | **SnorkelLegal**<br><sub>🔒 closed · 🤖 agent<br>Snorkel AI (company) · 200</sub> | Oct&nbsp;1,&nbsp;2026 | Agents complete legal tasks in a tool environment; graded against lawyer-written rubrics. | [site](https://snorkel.ai/leaderboard/snorkel-legal/) |

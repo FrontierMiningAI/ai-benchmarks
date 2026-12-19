@@ -2,11 +2,11 @@
 
 How long a task an agent finishes on its own, and machine-learning research and engineering.
 
-67 benchmarks (41 open, 16 partial, 10 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
+69 benchmarks (41 open, 17 partial, 11 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agents improving agents](#agents-improving-agents) (10) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Running a business](#running-a-business) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6) · [ML engineering](#ml-engineering) (6)
+Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agents improving agents](#agents-improving-agents) (10) · [ML engineering](#ml-engineering) (8) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Running a business](#running-a-business) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
 
 ## Open-ended AI research
 
@@ -51,6 +51,19 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agent
 | **DuetBench**<br><sub>🔒 closed · 🤖 agent<br>Decagon (company)</sub> | Jun&nbsp;9,&nbsp;2026 | An agent diagnoses issues, builds procedures and passes certification for customer-service agents; pass rates per task family. | [site](https://decagon.ai/blog/duetbench) |
 | **Meta-Agent Challenge**<br><sub>🟢 open · 🤖 agent<br>Institute of Software, Chinese Academy of Sciences; University of Chinese Academy of Sciences (academia)</sub> | Jun&nbsp;3,&nbsp;2026 | A coding agent iteratively builds an agent system under a time limit across five domains; the built agent is scored on held-out tests. | [paper](https://arxiv.org/abs/2606.04455) · [code](https://github.com/ant-research/meta-agent-challenge) |
 | **VeRO**<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 5 target benchmarks</sub> | Feb&nbsp;25,&nbsp;2026 | Coding agent edits a target agent's code within eight evaluations to raise its benchmark score; judged on a hidden test split. | [paper](https://arxiv.org/abs/2602.22480) · [code](https://github.com/scaleapi/vero) · [site](https://labs.scale.com/papers/vero) |
+
+## ML engineering
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **TinkerBench** ★<br><sub>🟡 partial · 🤖 agent<br>Thinking Machines Lab (AI lab) · 20 tasks (10 public)</sub> | Dec&nbsp;18,&nbsp;2026 | Agents spend $250 of Tinker credit fine-tuning a small open model per task; scored by how far it beats untuned models' quality-cost frontier. | [code](https://github.com/thinking-machines-lab/tinkerbench) · [data](https://huggingface.co/datasets/thinkingmachines/tinkerbench) · [site](https://thinkingmachines.ai/news/tinkerbench/) |
+| **AutoCV-Bench**<br><sub>🔒 closed · 🤖 agent<br>MBZUAI (academia) · 46 problems</sub> | Dec&nbsp;17,&nbsp;2026 | Frontier models build deployable computer-vision systems for application problems under a compute budget, alone or guiding a coding agent; compared with human expert references. | [paper](https://arxiv.org/abs/2612.29408) · [site](https://mbzuai-oryx.github.io/autocv-bench/) |
+| **AWE-bench**<br><sub>🟢 open · 🤖 agent<br>PayPal.AI (company) · 4 tasks</sub> | Dec&nbsp;4,&nbsp;2026 | Agents edit Qwen3.5-0.8B's weights without gradients to fix a behaviour; success needs 75% of a reference edit's gain, passing preservation gates and an audit. | [paper](https://arxiv.org/abs/2612.06726) · [code](https://github.com/chi2liu/awe-bench) |
+| **FrontierML**<br><sub>🟡 partial · 🤖 agent<br>Induction Labs (company) · 21 tasks</sub> | Oct&nbsp;13,&nbsp;2026 | Agents get a 12-hour sandbox and a budget for GPUs and model APIs to build models for 21 tasks; submissions are scored on held-out data. | [code](https://github.com/induction-labs/frontier-ml) · [data](https://huggingface.co/datasets/inductionlabs/frontier-ml-tasks) · [site](https://www.frontierml.org) |
+| **WeirdML v3** ★<br><sub>🟢 open · 🤖 agent<br>Norwegian Defence Research Establishment (nonprofit) · 11</sub> | Sep&nbsp;2026 | Agents solve hand-made machine-learning tasks with unfamiliar data and limited feedback, scored on best-so-far performance across token budgets. | [site](https://htihle.github.io/weirdml.html) |
+| **AutoLab**<br><sub>🟢 open · 🤖 agent<br>Multi-institution (academia) · 36 tasks</sub> | Jun&nbsp;3,&nbsp;2026 | Long-horizon closed-loop tasks in system optimization, puzzles, model development and CUDA kernels; scored by measured improvement after repeated experimentation. | [paper](https://arxiv.org/abs/2606.05080) · [code](https://github.com/autolabhq/autolab) |
+| **MLE-Dojo**<br><sub>🟢 open · 🤖 agent<br>Georgia Institute of Technology; Stanford University (academia) · 200+ tasks</sub> | May&nbsp;12,&nbsp;2025 | Gym-style interactive environments built on Kaggle challenges for iterative ML engineering; agents scored relative to human leaderboards. | [paper](https://arxiv.org/abs/2505.07782) · [code](https://github.com/MLE-Dojo/MLE-Dojo) |
+| **ML-Dev-Bench**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community) · 30 tasks</sub> | Feb&nbsp;3,&nbsp;2025 | Applied ML development tasks covering dataset handling, debugging, training, API integration and model implementation, each checked by task-specific tests. | [paper](https://arxiv.org/abs/2502.00964) · [code](https://github.com/ml-dev-bench/ml-dev-bench) |
 
 ## Long autonomous tasks
 
@@ -98,14 +111,3 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agent
 | **EdgeBench**<br><sub>🟡 partial · 🤖 agent<br>ByteDance Seed (AI lab) · 134</sub> | Jul&nbsp;6,&nbsp;2026 | Agents iterate 12+ hours per task in executable environments with multi-level feedback; tracks improvement over interaction time, not one-shot scores. | [paper](https://arxiv.org/abs/2607.05155) · [code](https://github.com/ByteDance-Seed/EdgeBench) · [data](https://huggingface.co/datasets/ByteDance-Seed/EdgeBench) · [site](https://bytedance-seed.github.io/EdgeBench/) |
 | **Continual Learning Bench**<br><sub>🟢 open · 🤖 agent<br>UC Berkeley; University of Wisconsin-Madison; Snorkel AI (academia) · 301</sub> | May&nbsp;4,&nbsp;2026 | Agent works through sequences of related stateful tasks; scored by normalised reward and its gain over the same setup without memory. | [code](https://github.com/pgasawa/continual-learning-bench) · [site](https://snorkel.ai/leaderboard/continual-learning-bench/) |
 | **UltraHorizon**<br><sub>🟢 open · 🤖 agent<br>Sun Yat-sen University; Tsinghua University; Nanyang Technological University (academia)</sub> | Sep&nbsp;26,&nbsp;2025 | Partially observable exploration environments where agents must uncover hidden rules over very long trajectories with many tool calls. | [paper](https://arxiv.org/abs/2509.21766) · [code](https://github.com/StarDewXXX/UltraHorizon) |
-
-## ML engineering
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **AWE-bench**<br><sub>🟢 open · 🤖 agent<br>PayPal.AI (company) · 4 tasks</sub> | Dec&nbsp;4,&nbsp;2026 | Agents edit Qwen3.5-0.8B's weights without gradients to fix a behaviour; success needs 75% of a reference edit's gain, passing preservation gates and an audit. | [paper](https://arxiv.org/abs/2612.06726) · [code](https://github.com/chi2liu/awe-bench) |
-| **FrontierML**<br><sub>🟡 partial · 🤖 agent<br>Induction Labs (company) · 21 tasks</sub> | Oct&nbsp;13,&nbsp;2026 | Agents get a 12-hour sandbox and a budget for GPUs and model APIs to build models for 21 tasks; submissions are scored on held-out data. | [code](https://github.com/induction-labs/frontier-ml) · [data](https://huggingface.co/datasets/inductionlabs/frontier-ml-tasks) · [site](https://www.frontierml.org) |
-| **WeirdML v3** ★<br><sub>🟢 open · 🤖 agent<br>Norwegian Defence Research Establishment (nonprofit) · 11</sub> | Sep&nbsp;2026 | Agents solve hand-made machine-learning tasks with unfamiliar data and limited feedback, scored on best-so-far performance across token budgets. | [site](https://htihle.github.io/weirdml.html) |
-| **AutoLab**<br><sub>🟢 open · 🤖 agent<br>Multi-institution (academia) · 36 tasks</sub> | Jun&nbsp;3,&nbsp;2026 | Long-horizon closed-loop tasks in system optimization, puzzles, model development and CUDA kernels; scored by measured improvement after repeated experimentation. | [paper](https://arxiv.org/abs/2606.05080) · [code](https://github.com/autolabhq/autolab) |
-| **MLE-Dojo**<br><sub>🟢 open · 🤖 agent<br>Georgia Institute of Technology; Stanford University (academia) · 200+ tasks</sub> | May&nbsp;12,&nbsp;2025 | Gym-style interactive environments built on Kaggle challenges for iterative ML engineering; agents scored relative to human leaderboards. | [paper](https://arxiv.org/abs/2505.07782) · [code](https://github.com/MLE-Dojo/MLE-Dojo) |
-| **ML-Dev-Bench**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community) · 30 tasks</sub> | Feb&nbsp;3,&nbsp;2025 | Applied ML development tasks covering dataset handling, debugging, training, API integration and model implementation, each checked by task-specific tests. | [paper](https://arxiv.org/abs/2502.00964) · [code](https://github.com/ml-dev-bench/ml-dev-bench) |

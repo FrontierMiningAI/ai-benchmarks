@@ -2,11 +2,11 @@
 
 Spatial, physical and embodied reasoning by vision-language models, and planning for robots.
 
-31 benchmarks (28 open, 0 partial, 3 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
+32 benchmarks (28 open, 0 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11) · [Physical and robot reasoning](#physical-and-robot-reasoning) (6) · [Embodied agents and planning](#embodied-agents-and-planning) (5) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Indexes and suites](#indexes-and-suites) (4)
+Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11) · [Physical and robot reasoning](#physical-and-robot-reasoning) (7) · [Embodied agents and planning](#embodied-agents-and-planning) (5) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Indexes and suites](#indexes-and-suites) (4)
 
 ## Spatial reasoning on images
 
@@ -28,6 +28,7 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11)
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Embodied-SafeWorld**<br><sub>🔒 closed<br>Beijing Academy of Artificial Intelligence; RealAI (nonprofit) · 21.6K task pairs</sub> | Dec&nbsp;14,&nbsp;2026 | Paired hazardous and safe tasks test whether embodied models' plans or simulated actions would harm people, across nine risk categories. | [paper](https://arxiv.org/abs/2612.21936) |
 | **ASIMOV-Agentic**<br><sub>🟢 open · 🤖 agent<br>Google DeepMind (AI lab)</sub> | Jul&nbsp;30,&nbsp;2026 | An embodied reasoning agent must refuse unsafe tool calls from a VLA, predict task feasibility and ask humans when uncertain; scored by correct decisions. | [data](https://huggingface.co/datasets/google/asimov_agentic) · [site](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/) |
 | **RoboBench (PKU)**<br><sub>🟢 open<br>Peking University (academia)</sub> | Oct&nbsp;20,&nbsp;2025 | Multimodal models answer instruction, perception, planning, affordance and failure-analysis questions drawn from real robot data; scored by accuracy and planning metrics. | [paper](https://arxiv.org/abs/2510.17801) · [code](https://github.com/yulin-luo/RoboBench) · [data](https://huggingface.co/datasets/LeoFan01/RoboBench) · [site](https://robo-bench.github.io/) |
 | **Cosmos-Reason1 Benchmark** ★<br><sub>🟢 open<br>NVIDIA (AI lab)</sub> | Mar&nbsp;18,&nbsp;2025 | Video multiple-choice questions on physical common sense and embodied reasoning (robots, vehicles, egocentric agents); scored by accuracy. | [paper](https://arxiv.org/abs/2503.15558) · [code](https://github.com/nvidia-cosmos/cosmos-reason1) · [data](https://huggingface.co/datasets/nvidia/Cosmos-Reason1-Benchmark) |

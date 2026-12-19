@@ -2,11 +2,11 @@
 
 Navigating websites, finding hard-to-locate facts and writing researched reports.
 
-71 benchmarks (54 open, 11 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=web)
+72 benchmarks (55 open, 11 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=web)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Agentic search](#agentic-search) (15) · [Deep research reports](#deep-research-reports) (15) · [Web navigation](#web-navigation) (13) · [Search and browser infrastructure](#search-and-browser-infrastructure) (12) · [Wide entity search](#wide-entity-search) (6) · [Multimodal browsing](#multimodal-browsing) (5) · [Shopping and consumer tasks](#shopping-and-consumer-tasks) (5)
+Sub-categories: [Agentic search](#agentic-search) (15) · [Deep research reports](#deep-research-reports) (15) · [Search and browser infrastructure](#search-and-browser-infrastructure) (13) · [Web navigation](#web-navigation) (13) · [Wide entity search](#wide-entity-search) (6) · [Multimodal browsing](#multimodal-browsing) (5) · [Shopping and consumer tasks](#shopping-and-consumer-tasks) (5)
 
 ## Agentic search
 
@@ -48,6 +48,24 @@ Sub-categories: [Agentic search](#agentic-search) (15) · [Deep research reports
 | **DeepResearchGym**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University (academia)</sub> | May&nbsp;25,&nbsp;2025 | Open sandbox pairing a reproducible search API over ClueWeb22 and FineWeb with LLM-judged evaluation of deep research reports. | [paper](https://arxiv.org/abs/2505.19253) · [code](https://github.com/cxcscmu/deepresearch_benchmarking) · [data](https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs) · [site](https://www.deepresearchgym.ai/) |
 | **Deep Research Bench (FutureSearch)**<br><sub>🟡 partial · 🤖 agent<br>FutureSearch (company) · 89 tasks</sub> | May&nbsp;6,&nbsp;2025 | Multi-step web research tasks with human-worked answers, run on a frozen web snapshot for reproducible comparison of research agents. | [paper](https://arxiv.org/abs/2506.06287) · [site](https://drb.futuresearch.ai/) |
 
+## Search and browser infrastructure
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **Legal Retrieval Benchmark (Firecrawl)**<br><sub>🟡 partial<br>Firecrawl (company) · 581</sub> | Nov&nbsp;4,&nbsp;2026 | Search APIs must return the official statute, regulation or opinion for a legal request first; exact-URL gold@1 scoring. | [code](https://github.com/firecrawl/benchmark-legal-retrieval) · [site](https://www.firecrawl.dev/blog/legal-retrieval-benchmark) |
+| **FreshSearch**<br><sub>🟢 open<br>Microsoft (AI lab)</sub> | Nov&nbsp;2026 | Measures how fresh search APIs' evidence is and whether newly published feed articles are retrieved (Evidence Freshness, fresh-content discovery). | [code](https://github.com/microsoft/web-grounding-evals) |
+| **PWS-Decisions**<br><sub>🟡 partial<br>Parallel Web Systems (company) · 300</sub> | Nov&nbsp;2026 | Decision APIs answer multiple-choice questions depending on dated public-web facts; deterministic accuracy, 100 public and 200 private. | [code](https://github.com/parallel-web/pws-decisions-benchmark) · [data](https://huggingface.co/datasets/parallel-web/pws-decisions-benchmark) |
+| **LexBench-Web-Fetch**<br><sub>🟢 open<br>Lexmount AI (company) · 532 tasks</sub> | Oct&nbsp;28,&nbsp;2026 | Agent browsers and web-fetch tools retrieve live pages, documents and media; task-specific acceptance contracts check the delivered text, records, links and files. | [paper](https://arxiv.org/abs/2612.28703) · [code](https://github.com/lexmount/webstone) · [data](https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch) · [site](https://webstone.lexmount.io) |
+| **Q2D-Web**<br><sub>🟢 open<br>Perplexity (company)</sub> | Sep&nbsp;8,&nbsp;2026 | First-stage retrievers are scored on agent-reformulated queries from real user threads against a large web corpus with many relevant documents. | [paper](https://arxiv.org/abs/2609.08887) |
+| **DevDex Eval**<br><sub>🟡 partial · 🤖 agent<br>Firecrawl (company) · 1179</sub> | Aug&nbsp;2026 | An agent with one search tool finds repos, docs pages and bug-fix issues/PRs; deterministic recall@10 and MRR@10. | [code](https://github.com/firecrawl/benchmark-devdex) |
+| **Vals Web Search Index** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 658</sub> | Jul&nbsp;23,&nbsp;2026 | Compares native provider search with independent web-search tools on legal-research and finance-analysis tasks. | [site](https://www.vals.ai/benchmarks/web_search) |
+| **Exa Publication Retrieval Benchmark**<br><sub>🟢 open<br>Exa (company) · 1866</sub> | Jul&nbsp;2026 | Search APIs find papers from questions or tip-of-the-tongue recollections; retrieval accuracy. | [code](https://github.com/exa-labs/benchmarks) |
+| **WebCode**<br><sub>🟢 open · 🤖 agent<br>Exa (company)</sub> | Mar&nbsp;23,&nbsp;2026 | Search providers are tested on code-documentation extraction, highlights, RAG and end-to-end sandboxed coding tasks with search. | [code](https://github.com/exa-labs/benchmarks) · [site](https://exa.ai/blog/webcode) |
+| **Exa Company Search Benchmark**<br><sub>🟢 open<br>Exa (company) · 839</sub> | Jan&nbsp;2026 | Search APIs find companies matching criteria and extract company facts; retrieval and RAG accuracy. | [code](https://github.com/exa-labs/benchmarks) |
+| **Exa People Search Benchmark**<br><sub>🟡 partial<br>Exa (company) · 1400</sub> | Dec&nbsp;17,&nbsp;2025 | Search APIs find people profiles by role, location and seniority; recall@k, NDCG and LLM-judged match rates. | [code](https://github.com/exa-labs/benchmarks) · [site](https://exa.ai/blog/people-search-benchmark) |
+| **BrowserBench**<br><sub>🟢 open · 🤖 agent<br>Halluminate (company)</sub> | Nov&nbsp;22,&nbsp;2025 | Hosted browser providers run the same autonomous browsing tasks; compared on stealth against bot detection, reliability and latency. | [code](https://github.com/Halluminate/browserbench) · [data](https://huggingface.co/datasets/Halluminate/BrowserBench) |
+| **WISER-Search**<br><sub>🔒 closed · 🤖 agent<br>Parallel Web Systems (company) · 196</sub> | Jul&nbsp;31,&nbsp;2025 | Search tools answer fresh same-day questions (WISER-Fresh) and hard customer business queries (WISER-Atomic); LLM-graded accuracy and cost. | [site](https://parallel.ai/blog/search-api-benchmark) |
+
 ## Web navigation
 
 | Benchmark | Released | What it tests | Links |
@@ -65,23 +83,6 @@ Sub-categories: [Agentic search](#agentic-search) (15) · [Deep research reports
 | **AgentRewardBench**<br><sub>🟢 open<br>McGill University; Mila (academia) · 1,302 trajectories</sub> | Apr&nbsp;11,&nbsp;2025 | Expert-annotated web-agent trajectories for testing how well LLM judges assess task success, side effects and repetitive actions. | [paper](https://arxiv.org/abs/2504.08942) · [code](https://github.com/McGill-NLP/agent-reward-bench) · [data](https://huggingface.co/datasets/McGill-NLP/agent-reward-bench) · [site](https://agent-reward-bench.github.io/) |
 | **Online-Mind2Web** ★<br><sub>🟢 open · 🤖 agent<br>Ohio State University; UC Berkeley (academia) · 300 tasks</sub> | Apr&nbsp;2,&nbsp;2025 | Tasks on 136 live websites whose outcomes are judged by an LLM-as-judge (WebJudge) to measure real web-agent success. | [paper](https://arxiv.org/abs/2504.01382) · [code](https://github.com/OSU-NLP-Group/Online-Mind2Web) · [data](https://huggingface.co/datasets/osunlp/Online-Mind2Web) · [site](https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard) |
 | **WebGames**<br><sub>🟢 open · 🤖 agent<br>Convergence AI (company) · 50+ challenges</sub> | Feb&nbsp;25,&nbsp;2025 | Interactive browser challenges that are easy for humans, covering basic interaction, input handling, cognition and workflow skills. | [paper](https://arxiv.org/abs/2502.18356) · [code](https://github.com/convergence-ai/webgames) |
-
-## Search and browser infrastructure
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **Legal Retrieval Benchmark (Firecrawl)**<br><sub>🟡 partial<br>Firecrawl (company) · 581</sub> | Nov&nbsp;4,&nbsp;2026 | Search APIs must return the official statute, regulation or opinion for a legal request first; exact-URL gold@1 scoring. | [code](https://github.com/firecrawl/benchmark-legal-retrieval) · [site](https://www.firecrawl.dev/blog/legal-retrieval-benchmark) |
-| **FreshSearch**<br><sub>🟢 open<br>Microsoft (AI lab)</sub> | Nov&nbsp;2026 | Measures how fresh search APIs' evidence is and whether newly published feed articles are retrieved (Evidence Freshness, fresh-content discovery). | [code](https://github.com/microsoft/web-grounding-evals) |
-| **PWS-Decisions**<br><sub>🟡 partial<br>Parallel Web Systems (company) · 300</sub> | Nov&nbsp;2026 | Decision APIs answer multiple-choice questions depending on dated public-web facts; deterministic accuracy, 100 public and 200 private. | [code](https://github.com/parallel-web/pws-decisions-benchmark) · [data](https://huggingface.co/datasets/parallel-web/pws-decisions-benchmark) |
-| **Q2D-Web**<br><sub>🟢 open<br>Perplexity (company)</sub> | Sep&nbsp;8,&nbsp;2026 | First-stage retrievers are scored on agent-reformulated queries from real user threads against a large web corpus with many relevant documents. | [paper](https://arxiv.org/abs/2609.08887) |
-| **DevDex Eval**<br><sub>🟡 partial · 🤖 agent<br>Firecrawl (company) · 1179</sub> | Aug&nbsp;2026 | An agent with one search tool finds repos, docs pages and bug-fix issues/PRs; deterministic recall@10 and MRR@10. | [code](https://github.com/firecrawl/benchmark-devdex) |
-| **Vals Web Search Index** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 658</sub> | Jul&nbsp;23,&nbsp;2026 | Compares native provider search with independent web-search tools on legal-research and finance-analysis tasks. | [site](https://www.vals.ai/benchmarks/web_search) |
-| **Exa Publication Retrieval Benchmark**<br><sub>🟢 open<br>Exa (company) · 1866</sub> | Jul&nbsp;2026 | Search APIs find papers from questions or tip-of-the-tongue recollections; retrieval accuracy. | [code](https://github.com/exa-labs/benchmarks) |
-| **WebCode**<br><sub>🟢 open · 🤖 agent<br>Exa (company)</sub> | Mar&nbsp;23,&nbsp;2026 | Search providers are tested on code-documentation extraction, highlights, RAG and end-to-end sandboxed coding tasks with search. | [code](https://github.com/exa-labs/benchmarks) · [site](https://exa.ai/blog/webcode) |
-| **Exa Company Search Benchmark**<br><sub>🟢 open<br>Exa (company) · 839</sub> | Jan&nbsp;2026 | Search APIs find companies matching criteria and extract company facts; retrieval and RAG accuracy. | [code](https://github.com/exa-labs/benchmarks) |
-| **Exa People Search Benchmark**<br><sub>🟡 partial<br>Exa (company) · 1400</sub> | Dec&nbsp;17,&nbsp;2025 | Search APIs find people profiles by role, location and seniority; recall@k, NDCG and LLM-judged match rates. | [code](https://github.com/exa-labs/benchmarks) · [site](https://exa.ai/blog/people-search-benchmark) |
-| **BrowserBench**<br><sub>🟢 open · 🤖 agent<br>Halluminate (company)</sub> | Nov&nbsp;22,&nbsp;2025 | Hosted browser providers run the same autonomous browsing tasks; compared on stealth against bot detection, reliability and latency. | [code](https://github.com/Halluminate/browserbench) · [data](https://huggingface.co/datasets/Halluminate/BrowserBench) |
-| **WISER-Search**<br><sub>🔒 closed · 🤖 agent<br>Parallel Web Systems (company) · 196</sub> | Jul&nbsp;31,&nbsp;2025 | Search tools answer fresh same-day questions (WISER-Fresh) and hard customer business queries (WISER-Atomic); LLM-graded accuracy and cost. | [site](https://parallel.ai/blog/search-api-benchmark) |
 
 ## Wide entity search
 

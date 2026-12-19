@@ -2,11 +2,11 @@
 
 Calling functions, APIs and MCP servers correctly, and service conversations that run on tools.
 
-54 benchmarks (45 open, 5 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=tool-use)
+55 benchmarks (46 open, 5 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=tool-use)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Customer service](#customer-service) (14) · [MCP servers](#mcp-servers) (13) · [Function calling](#function-calling) (11) · [Enterprise workflows and APIs](#enterprise-workflows-and-apis) (6) · [Voice and contact centers](#voice-and-contact-centers) (4) · [Memory and long context](#memory-and-long-context) (3) · [Tool selection and retrieval](#tool-selection-and-retrieval) (3)
+Sub-categories: [Customer service](#customer-service) (14) · [MCP servers](#mcp-servers) (13) · [Function calling](#function-calling) (11) · [Enterprise workflows and APIs](#enterprise-workflows-and-apis) (6) · [Voice and contact centers](#voice-and-contact-centers) (5) · [Memory and long context](#memory-and-long-context) (3) · [Tool selection and retrieval](#tool-selection-and-retrieval) (3)
 
 ## Customer service
 
@@ -76,6 +76,7 @@ Sub-categories: [Customer service](#customer-service) (14) · [MCP servers](#mcp
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **CRMVoiceBench**<br><sub>🟢 open · 🤖 agent<br>Salesforce AI Research (AI lab) · 160 scenarios (212 calls)</sub> | Dec&nbsp;15,&nbsp;2026 | Voice agents handle sales and service calls from a simulated caller, using CRM tools; judged on the conversation, committed CRM state and audit history. | [paper](https://arxiv.org/abs/2612.23753) · [code](https://github.com/SalesforceAIResearch/CRMVoiceBench) |
 | **CALLM Bench**<br><sub>🟡 partial · 🤖 agent<br>Bluejay (company) · 180</sub> | Nov&nbsp;2026 | LLMs run a multi-agent front desk over ASR-noised text with a simulated caller; verifier checks tool calls, handoff path and database state. | [code](https://github.com/bluejay-ai-dev/callm-bench) |
 | **Cresta-Bench**<br><sub>🔒 closed · 🤖 agent<br>Cresta (company) · 181</sub> | Oct&nbsp;28,&nbsp;2026 | LLMs run production-style customer-experience agents with tools against simulated callers; pass@1 and pass^3 via checks and judge. | [site](https://fireworks.ai/specialized-intelligence-index/benchmarks/customer-support/cresta-bench) |
 | **MTVA-Bench**<br><sub>🟡 partial · 🤖 agent<br>Smallest AI (company) · 600 calls (100 agents, 29 industries)</sub> | Sep&nbsp;17,&nbsp;2026 | LLMs run whole simulated customer-service phone calls in 10 languages with business rules and tools; a judge scores task completion, tool use, instructions and faithfulness. | [paper](https://arxiv.org/abs/2609.20152) · [code](https://github.com/smallest-inc/mtva-bench) |

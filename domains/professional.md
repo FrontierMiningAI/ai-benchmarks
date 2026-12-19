@@ -2,11 +2,11 @@
 
 Economically valuable work across occupations, office and enterprise agents, customer service and other industry verticals.
 
-97 benchmarks (47 open, 18 partial, 32 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=professional)
+98 benchmarks (47 open, 19 partial, 32 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=professional)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Industry and public sector](#industry-and-public-sector) (20) · [Workplace and office agents](#workplace-and-office-agents) (20) · [Documents, spreadsheets and data](#documents-spreadsheets-and-data) (18) · [Cross-occupation expert work](#cross-occupation-expert-work) (14) · [Sales and marketing](#sales-and-marketing) (8) · [Education and tutoring](#education-and-tutoring) (7) · [Customer service and shopping](#customer-service-and-shopping) (6) · [Consulting and management](#consulting-and-management) (4)
+Sub-categories: [Industry and public sector](#industry-and-public-sector) (20) · [Workplace and office agents](#workplace-and-office-agents) (20) · [Documents, spreadsheets and data](#documents-spreadsheets-and-data) (18) · [Cross-occupation expert work](#cross-occupation-expert-work) (15) · [Sales and marketing](#sales-and-marketing) (8) · [Education and tutoring](#education-and-tutoring) (7) · [Customer service and shopping](#customer-service-and-shopping) (6) · [Consulting and management](#consulting-and-management) (4)
 
 ## Industry and public sector
 
@@ -85,6 +85,7 @@ Sub-categories: [Industry and public sector](#industry-and-public-sector) (20) �
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **APEX-Agents Pro**<br><sub>🟡 partial · 🤖 agent<br>Mercor (company) · 200 tasks (100 public)</sub> | Dec&nbsp;17,&nbsp;2026 | Agents produce specialist-grade deliverables inside simulated companies with months of files and app records; four runs per task are graded against expert rubrics. | [data](https://huggingface.co/datasets/mercor/apex-agents-pro) · [site](https://www.mercor.com/apex/apex-agents-pro-leaderboard/) |
 | **GDPx** ★<br><sub>🔒 closed · 🤖 agent<br>SemiAnalysis (company) · 206</sub> | Nov&nbsp;2,&nbsp;2026 | Agents attempt 206 expert-built tasks in 11 domains such as chip design, quant trading, finance and law; scored as average success over three attempts. | [site](https://gdpx.semianalysis.com/) |
 | **EKW Frontier**<br><sub>🔒 closed · 🤖 agent<br>Turing (company) · 50</sub> | Nov&nbsp;2026 | Agents work expert case files in finance, accounting, healthcare, HR and law to produce professional deliverables; graded with expert rubrics. | [site](https://bench.turing.com/ekw-frontier/) |
 | **WorkplaceAgents**<br><sub>🔒 closed · 🤖 agent<br>Snorkel AI (company) · 200</sub> | Oct&nbsp;1,&nbsp;2026 | Agents complete workplace tasks spanning 96 occupations in 19 sectors inside tool environments; graded with expert rubrics. | [site](https://snorkel.ai/leaderboard/workplace-agents/) |

@@ -2,11 +2,11 @@
 
 Operating desktop and mobile interfaces, and getting work done in a shell.
 
-47 benchmarks (40 open, 2 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=computer-use)
+48 benchmarks (40 open, 3 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=computer-use)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Desktop tasks](#desktop-tasks) (13) · [Terminal and shell](#terminal-and-shell) (11) · [Office and enterprise work](#office-and-enterprise-work) (7) · [GUI grounding](#gui-grounding) (5) · [Scientific and creative software](#scientific-and-creative-software) (5) · [Mobile apps](#mobile-apps) (3) · [Suites and trajectory judges](#suites-and-trajectory-judges) (3)
+Sub-categories: [Desktop tasks](#desktop-tasks) (13) · [Terminal and shell](#terminal-and-shell) (11) · [Office and enterprise work](#office-and-enterprise-work) (7) · [GUI grounding](#gui-grounding) (5) · [Scientific and creative software](#scientific-and-creative-software) (5) · [Mobile apps](#mobile-apps) (4) · [Suites and trajectory judges](#suites-and-trajectory-judges) (3)
 
 ## Desktop tasks
 
@@ -78,6 +78,7 @@ Sub-categories: [Desktop tasks](#desktop-tasks) (13) · [Terminal and shell](#te
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **ProSeek-Bench**<br><sub>🟡 partial · 🤖 agent<br>Dalian University of Technology (academia) · 373 episodes</sub> | Dec&nbsp;16,&nbsp;2026 | Without an explicit request, mobile agents watch GUI streams, query a phone world, then wait or propose help; scored on need, timing and evidence. | [paper](https://arxiv.org/abs/2612.26541) · [code](https://github.com/DarlingYin/ProSeek-Bench) · [site](https://darlingyin.github.io/Proseek-Bench/) |
 | **APPSim-Bench**<br><sub>🟢 open · 🤖 agent<br>Central China Normal University; Acrab AI (academia) · 557 tasks</sub> | Sep&nbsp;7,&nbsp;2026 | Mobile GUI tasks on controllable simulated replicas of popular Chinese and English apps, with outcome-based checks for reproducible comparison. | [paper](https://arxiv.org/abs/2609.07712) · [code](https://github.com/Acrab-Agentic-Labs/AppSim) |
 | **MobileWorld**<br><sub>🟢 open · 🤖 agent<br>Tongyi Lab, Alibaba Group; HKUST (Guangzhou) (AI lab) · 201 tasks</sub> | Dec&nbsp;22,&nbsp;2025 | Mobile tasks across 20 apps that also require asking the user for information and calling MCP tools; task success rate. | [paper](https://arxiv.org/abs/2512.19432) · [code](https://github.com/Tongyi-MAI/MobileWorld) · [data](https://huggingface.co/datasets/Tongyi-MAI/MobileWorld) |
 | **A3 (Android Agent Arena)**<br><sub>🟢 open · 🤖 agent<br>MMLab, CUHK; vivo AI Lab; Nankai University (academia) · 100 tasks</sub> | Jan&nbsp;2,&nbsp;2025 | Online evaluation of mobile GUI agents on tasks from 20 dynamic Google Play apps, judged by essential-state procedural checks. | [paper](https://arxiv.org/abs/2501.01149) · [code](https://github.com/YuxiangChai/A3) |
