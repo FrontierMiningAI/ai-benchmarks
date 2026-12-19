@@ -1049,5 +1049,38 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2502.00964",
     "code": "https://github.com/ml-dev-bench/ml-dev-bench"
+  },
+  {
+    "name": "TinkerBench",
+    "domain": "autonomy",
+    "category": "ML engineering",
+    "date": "2026-12-18",
+    "org": "Thinking Machines Lab",
+    "maker": "ai-lab",
+    "description": "Agents spend $250 of Tinker credit fine-tuning a small open model per task; scored by how far it beats untuned models' quality-cost frontier.",
+    "size": "20 tasks (10 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": true,
+    "agentic": true,
+    "site": "https://thinkingmachines.ai/news/tinkerbench/",
+    "code": "https://github.com/thinking-machines-lab/tinkerbench",
+    "data": "https://huggingface.co/datasets/thinkingmachines/tinkerbench"
+  },
+  {
+    "name": "AutoCV-Bench",
+    "domain": "autonomy",
+    "category": "ML engineering",
+    "date": "2026-12-17",
+    "org": "MBZUAI",
+    "maker": "academia",
+    "description": "Frontier models build deployable computer-vision systems for application problems under a compute budget, alone or guiding a coding agent; compared with human expert references.",
+    "size": "46 problems",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.29408",
+    "site": "https://mbzuai-oryx.github.io/autocv-bench/"
   }
 ]

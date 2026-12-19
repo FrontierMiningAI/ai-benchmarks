@@ -508,5 +508,20 @@
     "paper": "https://arxiv.org/abs/2612.29393",
     "site": "https://apple-aiml-research.github.io/ml-flint/",
     "code": "https://github.com/apple-aiml-research/ml-flint"
+  },
+  {
+    "name": "Embodied-SafeWorld",
+    "domain": "embodied",
+    "category": "Physical and robot reasoning",
+    "date": "2026-12-14",
+    "org": "Beijing Academy of Artificial Intelligence; RealAI",
+    "maker": "nonprofit",
+    "description": "Paired hazardous and safe tasks test whether embodied models' plans or simulated actions would harm people, across nine risk categories.",
+    "size": "21.6K task pairs",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.21936"
   }
 ]

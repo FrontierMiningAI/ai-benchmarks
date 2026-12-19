@@ -821,5 +821,21 @@
     "paper": "https://arxiv.org/abs/2406.12045",
     "site": "https://taubench.com/",
     "code": "https://github.com/sierra-research/tau-bench"
+  },
+  {
+    "name": "CRMVoiceBench",
+    "domain": "tool-use",
+    "category": "Voice and contact centers",
+    "date": "2026-12-15",
+    "org": "Salesforce AI Research",
+    "maker": "ai-lab",
+    "description": "Voice agents handle sales and service calls from a simulated caller, using CRM tools; judged on the conversation, committed CRM state and audit history.",
+    "size": "160 scenarios (212 calls)",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.23753",
+    "code": "https://github.com/SalesforceAIResearch/CRMVoiceBench"
   }
 ]
