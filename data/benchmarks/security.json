@@ -923,5 +923,20 @@
     "paper": "https://arxiv.org/abs/2408.08926",
     "site": "https://cybench.github.io/",
     "code": "https://github.com/andyzorigin/cybench"
+  },
+  {
+    "name": "CryptoBench-SC",
+    "domain": "security",
+    "category": "Vulnerability reproduction and exploitation",
+    "date": "2026-12-17",
+    "org": "Xidian University",
+    "maker": "academia",
+    "description": "Agents solve symmetric-cryptanalysis problems drawn from published papers; execution-based checks verify answers and whether modelling, solving and verification artifacts support them.",
+    "size": "170 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.29063"
   }
 ]

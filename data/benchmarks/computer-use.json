@@ -741,5 +741,22 @@
     "paper": "https://arxiv.org/abs/2404.07972",
     "site": "https://os-world.github.io/",
     "code": "https://github.com/xlang-ai/OSWorld"
+  },
+  {
+    "name": "ProSeek-Bench",
+    "domain": "computer-use",
+    "category": "Mobile apps",
+    "date": "2026-12-16",
+    "org": "Dalian University of Technology",
+    "maker": "academia",
+    "description": "Without an explicit request, mobile agents watch GUI streams, query a phone world, then wait or propose help; scored on need, timing and evidence.",
+    "size": "373 episodes",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.26541",
+    "site": "https://darlingyin.github.io/Proseek-Bench/",
+    "code": "https://github.com/DarlingYin/ProSeek-Bench"
   }
 ]

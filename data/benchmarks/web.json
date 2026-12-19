@@ -1116,5 +1116,23 @@
     "paper": "https://arxiv.org/abs/2501.07572",
     "code": "https://github.com/Alibaba-NLP/DeepResearch",
     "data": "https://huggingface.co/datasets/callanwu/WebWalkerQA"
+  },
+  {
+    "name": "LexBench-Web-Fetch",
+    "domain": "web",
+    "category": "Search and browser infrastructure",
+    "date": "2026-10-28",
+    "org": "Lexmount AI",
+    "maker": "company",
+    "description": "Agent browsers and web-fetch tools retrieve live pages, documents and media; task-specific acceptance contracts check the delivered text, records, links and files.",
+    "size": "532 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.28703",
+    "site": "https://webstone.lexmount.io",
+    "code": "https://github.com/lexmount/webstone",
+    "data": "https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch"
   }
 ]

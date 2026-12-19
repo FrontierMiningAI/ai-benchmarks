@@ -584,5 +584,21 @@
     "site": "https://hazyresearch.stanford.edu/legalbench",
     "code": "https://github.com/HazyResearch/legalbench",
     "data": "https://huggingface.co/datasets/nguha/legalbench"
+  },
+  {
+    "name": "Legal Agent Benchmark 2.0 (LAB 2.0)",
+    "domain": "law",
+    "category": "Legal agents and practice",
+    "date": "2026-12-17",
+    "org": "Harvey",
+    "maker": "company",
+    "description": "Agents complete long litigation, transactional, in-house and regulatory matters over large file systems with snapshotted web search; graders predict which output lawyers prefer.",
+    "size": "100 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+    "data": "https://huggingface.co/datasets/harveyai/legalagentbenchmark-2.0"
   }
 ]

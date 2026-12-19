@@ -951,5 +951,52 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.29148",
     "site": "https://fairhealth.github.io/clintrace/"
+  },
+  {
+    "name": "Multilingual Healthcare TTS",
+    "domain": "medicine",
+    "category": "Records and administration",
+    "date": "2026-12-17",
+    "org": "Vals AI; Langcraft",
+    "maker": "company",
+    "description": "Text-to-speech voices read healthcare call transcripts in six languages; each of 899 medical terms passes only if every phoneme is pronounced correctly.",
+    "size": "899 medical terms",
+    "access": "closed",
+    "status": "released",
+    "featured": true,
+    "agentic": false,
+    "site": "https://www.vals.ai/benchmarks/multilingual-healthcare-tts"
+  },
+  {
+    "name": "INTERACT-MedQA",
+    "domain": "medicine",
+    "category": "Consultations and health chat",
+    "date": "2026-11-30",
+    "org": "Scale AI",
+    "maker": "company",
+    "description": "Medical agents interview simulated patients whose scripted behaviours include distorting information; scored on coverage of key clinical facts that require physician inquiry.",
+    "size": "1,676 key clinical facts",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.00262",
+    "site": "https://labs.scale.com/papers/interact-med"
+  },
+  {
+    "name": "BrainTRACE v2",
+    "domain": "medicine",
+    "category": "Medical imaging",
+    "date": "2026-12-16",
+    "org": "UTHealth Houston; University of Pittsburgh",
+    "maker": "academia",
+    "description": "Vision-language models and tool-using agents read multi-disease, longitudinal brain MRI, answering single-step questions and writing multi-visit reports scored fact by fact.",
+    "size": "10,262 questions and 35 multi-visit readings",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.27086",
+    "site": "https://lanqz7766.github.io/BrainTRACE-v2/"
   }
 ]

@@ -750,5 +750,37 @@
     "featured": true,
     "agentic": true,
     "site": "https://labs.scale.com/leaderboard/psi-bench"
+  },
+  {
+    "name": "PluribusBench",
+    "domain": "general-agents",
+    "category": "Negotiation and social reasoning",
+    "date": "2026-12-17",
+    "org": "UC Berkeley",
+    "maker": "academia",
+    "description": "Up to 20 agents with different preferences negotiate in real time to reach consensus; scored on each agent's reward and resistance to strategically prompted rivals.",
+    "size": "6 environments",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.29306",
+    "code": "https://github.com/az1326/pluribus_bench",
+    "data": "https://huggingface.co/datasets/aczhu/pluribus_bench"
+  },
+  {
+    "name": "LifeArcBench",
+    "domain": "general-agents",
+    "category": "Personal and work assistants",
+    "date": "2026-12-16",
+    "org": "Ant Group",
+    "maker": "ai-lab",
+    "description": "Personal agents handle months of everyday errands on Chinese consumer services, inferring unstated intent and respecting permissions; scored by deterministic rules, then a judge.",
+    "size": "600 episodes (10 personas)",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.26010"
   }
 ]

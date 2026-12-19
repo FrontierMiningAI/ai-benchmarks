@@ -2817,5 +2817,35 @@
     "site": "https://tracelite.ai/twinenv-bench.html",
     "code": "https://github.com/TraceLite-AI/TwinEnv-Bench",
     "data": "https://huggingface.co/datasets/TraceLite-AI/TwinEnv-Bench"
+  },
+  {
+    "name": "Flutter Bench",
+    "domain": "coding",
+    "category": "Building apps, sites and programs",
+    "date": "2026-12-10",
+    "org": "Google",
+    "maker": "ai-lab",
+    "description": "Coding agents build, debug and extend Flutter and Dart apps; five trials per task are scored on outcome checks and code quality.",
+    "size": "14 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://flutter.dev/flutterbench"
+  },
+  {
+    "name": "ArchEval-Bench",
+    "domain": "coding",
+    "category": "Performance and GPU kernels",
+    "date": "2026-12-13",
+    "org": "Harvard University; Columbia University; Google",
+    "maker": "academia",
+    "description": "Coding agents design computer-architecture components in simulators; runs are scored on correctness and on beating published and unseen improved baselines.",
+    "size": "15 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.21142"
   }
 ]
