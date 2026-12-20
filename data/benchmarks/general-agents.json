@@ -782,5 +782,21 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.26010"
+  },
+  {
+    "name": "LifeVal",
+    "domain": "general-agents",
+    "category": "Personal and work assistants",
+    "date": "2026-11-02",
+    "org": "OpenAI",
+    "maker": "ai-lab",
+    "description": "Personalized everyday consumer tasks like budgeting, childcare search and shopping, done with browser, computer and connector tools; graders score rubric items against completed actions.",
+    "size": "169 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.06687",
+    "site": "https://openai.com/index/lifeval/"
   }
 ]

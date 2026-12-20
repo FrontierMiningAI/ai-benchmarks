@@ -1379,5 +1379,36 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.12909",
     "site": "https://frontierecon.github.io"
+  },
+  {
+    "name": "MedChemBench",
+    "domain": "science",
+    "category": "Chemistry and materials",
+    "date": "2026-06-03",
+    "org": "OpenAI",
+    "maker": "ai-lab",
+    "description": "Problems from published medicinal chemistry research: rebuild molecular structures, explain results, rank compounds and predict properties; scored as share of available credit.",
+    "size": "99 problems",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+    "site": "https://openai.com/index/introducing-medchembench/"
+  },
+  {
+    "name": "BioBasicsBench",
+    "domain": "science",
+    "category": "Biology and life sciences",
+    "date": "2026-11-06",
+    "org": "OpenAI; Ligo",
+    "maker": "ai-lab",
+    "description": "Agents interpret raw wet-lab evidence (gels, colony plates, microscopy, instrument files), catching errors and unsupported conclusions; graded against expert rubrics with partial credit.",
+    "size": "100 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/"
   }
 ]

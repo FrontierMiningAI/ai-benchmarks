@@ -557,7 +557,7 @@
     "name": "NanoGPT Speedrun Frontier",
     "domain": "autonomy",
     "category": "Open-ended AI research",
-    "date": "2026-08",
+    "date": "2026-08-15",
     "org": "Prime Intellect",
     "maker": "company",
     "description": "Frontier models run unattended for days on the modded-nanogpt optimizer speedrun; scored by share of the human record gap closed.",
@@ -1082,5 +1082,20 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.29408",
     "site": "https://mbzuai-oryx.github.io/autocv-bench/"
+  },
+  {
+    "name": "CEO-Bench (Princeton)",
+    "domain": "autonomy",
+    "category": "Running a business",
+    "date": "2026-06-16",
+    "org": "Princeton University",
+    "maker": "academia",
+    "description": "Agents run a simulated startup for 500 days through a Python interface, setting pricing, marketing and budgets; scored by the final cash balance.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2606.18543",
+    "code": "https://github.com/zlab-princeton/ceobench-src"
   }
 ]

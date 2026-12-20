@@ -185,5 +185,21 @@
     "paper": "https://arxiv.org/abs/2612.29206",
     "site": "https://valeoai.github.io/tail2drive",
     "code": "https://github.com/valeoai/tail2drive"
+  },
+  {
+    "name": "DrivingBench",
+    "domain": "driving",
+    "category": "End-to-end planning",
+    "date": "2026-09",
+    "org": "Independent researchers",
+    "maker": "community",
+    "description": "General vision-language models drive a real car around a cone course through tool calls for steering and speed; scored by furthest course progress.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2609.38948",
+    "site": "https://drivingbench.com/",
+    "code": "https://github.com/aditya-ramabadran/drivingbench_harness_code"
   }
 ]
