@@ -758,5 +758,22 @@
     "paper": "https://arxiv.org/abs/2612.26541",
     "site": "https://darlingyin.github.io/Proseek-Bench/",
     "code": "https://github.com/DarlingYin/ProSeek-Bench"
+  },
+  {
+    "name": "TUA-Bench",
+    "domain": "computer-use",
+    "category": "Terminal and shell",
+    "date": "2026-06-26",
+    "org": "Meta AI; Duke University; Stanford University",
+    "maker": "ai-lab",
+    "description": "Terminal-only agents complete everyday computer tasks (documents, email, live web) and expert scientific and engineering workflows; scored by execution-based checks.",
+    "size": "120 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2606.28480",
+    "site": "https://www.tuabench.ai",
+    "code": "https://github.com/facebookresearch/TUA-Bench"
   }
 ]

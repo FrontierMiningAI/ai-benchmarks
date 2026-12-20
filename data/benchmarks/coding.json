@@ -2847,5 +2847,38 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.21142"
+  },
+  {
+    "name": "FDE-Gym",
+    "domain": "coding",
+    "category": "Building apps, sites and programs",
+    "date": "2026-10-15",
+    "org": "DeepLethe; Tsinghua University",
+    "maker": "company",
+    "description": "Agents deliver working solutions in simulated customer environments, questioning scripted stakeholders to uncover unstated constraints; scored by improvement in the customer's own success metric.",
+    "size": "95 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2610.22350",
+    "site": "https://fde-gym.com/",
+    "code": "https://github.com/deeplethe/fde-gym",
+    "data": "https://huggingface.co/datasets/DeepLethe/FDE-Gym"
+  },
+  {
+    "name": "Real-SWE",
+    "domain": "coding",
+    "category": "Repository issues and features",
+    "date": "2026-09-12",
+    "org": "Specific Labs",
+    "maker": "company",
+    "description": "Coding agents resolve tasks taken from licensed private production codebases of real companies, run in their native harnesses; scored by resolution rate.",
+    "size": "25 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://withspecific.com/benchmarks/real-swe"
   }
 ]

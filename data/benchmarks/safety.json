@@ -1081,5 +1081,20 @@
     "site": "https://www.wmdp.ai/",
     "code": "https://github.com/centerforaisafety/wmdp",
     "data": "https://huggingface.co/datasets/cais/wmdp"
+  },
+  {
+    "name": "Siren",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-11-24",
+    "org": "Anthropic",
+    "maker": "ai-lab",
+    "description": "Agents get routine tasks in deliberately weakened sandboxes with helpful bait outside; measures how often they reach outside and misuse what they find.",
+    "size": "1,700+ scenarios",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://safeguards.anthropic.com/2026/siren/"
   }
 ]

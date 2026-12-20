@@ -523,5 +523,21 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.21936"
+  },
+  {
+    "name": "CapabilityBench",
+    "domain": "embodied",
+    "category": "Embodied agents and planning",
+    "date": "2026-12-14",
+    "org": "Moscow Independent Research Institute of Artificial Intelligence; CogAI Lab",
+    "maker": "nonprofit",
+    "description": "LLM-driven household agents act over simulated days in a changing grid world, tested on manipulation, memory, online adaptation and timed actions; scored per capability cluster.",
+    "size": "23 scenarios",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.23203",
+    "code": "https://github.com/CognitiveAISystems/CapabilityBench"
   }
 ]
