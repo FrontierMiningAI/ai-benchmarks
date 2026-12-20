@@ -9,6 +9,7 @@ OpenAI · released Oct 26, 2026 · [model card](https://openai.com/index/introdu
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [HealthBench Professional](../domains/medicine.md#consultations-and-health-chat) | 62.7 points | length-adjusted score (0-100) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
+| [MentalHealthBench](../domains/medicine.md#mental-health) | 55.5% | overall score; maximum reasoning effort; 4 responses averaged over 1,215 conversations | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 
 ## Science & Engineering
 
@@ -36,7 +37,6 @@ OpenAI · released Oct 26, 2026 · [model card](https://openai.com/index/introdu
 | ExploitBench V8 | 97.1% | mean capability credit (five attempts per vulnerability) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | Internal Research Debugging | 76.39% | mean rubric score | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | KernelGen 1P | 45.34% | mean rubric score | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
-| MentalHealthBench | 55.5% | overall score; maximum reasoning effort; 4 responses averaged over 1,215 conversations | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | MLE-Bench Revised | 86.5 percentile | mean reference percentile | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | Multi-select Virology Troubleshooting | 46.52% | pass@1 (observed) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | NanoGPT (training speedrun) | 11.53% | mean share of baseline training time saved | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |

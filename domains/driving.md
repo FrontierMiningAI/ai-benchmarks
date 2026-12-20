@@ -2,17 +2,18 @@
 
 End-to-end and language-model driving, in closed loop and on real data.
 
-12 benchmarks (9 open, 3 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=driving)
+13 benchmarks (10 open, 3 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=driving)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [End-to-end planning](#end-to-end-planning) (7) · [Vision-language reasoning](#vision-language-reasoning) (5)
+Sub-categories: [End-to-end planning](#end-to-end-planning) (8) · [Vision-language reasoning](#vision-language-reasoning) (5)
 
 ## End-to-end planning
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **Tail2Drive**<br><sub>🟢 open<br>valeo.ai (company) · 75 scenarios</sub> | Dec&nbsp;17,&nbsp;2026 | Closed-loop CARLA scenarios of rare, safety-critical situations absent from Bench2Drive; an oracle per scenario judges whether the driving policy handled it. | [paper](https://arxiv.org/abs/2612.29206) · [code](https://github.com/valeoai/tail2drive) · [site](https://valeoai.github.io/tail2drive) |
+| **DrivingBench**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community)</sub> | Sep&nbsp;2026 | General vision-language models drive a real car around a cone course through tool calls for steering and speed; scored by furthest course progress. | [paper](https://arxiv.org/abs/2609.38948) · [code](https://github.com/aditya-ramabadran/drivingbench_harness_code) · [site](https://drivingbench.com/) |
 | **AlpaSim End-to-End Closed-Loop Challenge**<br><sub>🟡 partial · 🤖 agent<br>NVIDIA (AI lab)</sub> | Jun&nbsp;1,&nbsp;2026 | Driving policies run closed loop in reconstructed real-world scenes in AlpaSim; ranked by how long they drive without at-fault incidents. | [site](https://huggingface.co/spaces/nvidia/AlpasimE2EClosedLoopChallenge2026) |
 | **Fail2Drive**<br><sub>🟢 open · 🤖 agent<br>University of Tübingen (academia) · 200</sub> | Apr&nbsp;9,&nbsp;2026 | 200 paired CARLA routes with 17 new shift classes test whether driving agents generalize beyond training scenarios; scored by drop versus matched routes. | [paper](https://arxiv.org/abs/2604.08535) · [code](https://github.com/autonomousvision/fail2drive) |
 | **NAVSIM v2 (pseudo-simulation)**<br><sub>🟢 open<br>University of Stuttgart; University of Tübingen; OpenDriveLab (academia)</sub> | Jun&nbsp;4,&nbsp;2025 | Adds synthetic follow-up observations to real logs so planners are scored on recovering from their own deviations; used in the 2025 Autonomous Grand Challenge. | [paper](https://arxiv.org/abs/2506.04218) · [code](https://github.com/autonomousvision/navsim) |

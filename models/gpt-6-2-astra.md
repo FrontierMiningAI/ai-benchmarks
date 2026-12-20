@@ -18,6 +18,7 @@ OpenAI · released Nov 17, 2026 · [model card](https://openai.com/index/introdu
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [HealthBench Professional](../domains/medicine.md#consultations-and-health-chat) | 66.3 points | length-adjusted score (0-100) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
+| [MentalHealthBench](../domains/medicine.md#mental-health) | 53.3% | overall score; maximum reasoning effort; 4 responses averaged over 1,215 conversations | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 
 ## Science & Engineering
 
@@ -103,7 +104,6 @@ OpenAI · released Nov 17, 2026 · [model card](https://openai.com/index/introdu
 | Internal Research Debugging | 81.85% | mean rubric score | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | KernelGen 1P | 76.92% | mean rubric score | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | LMCA | 62.09% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
-| MentalHealthBench | 53.3% | overall score; maximum reasoning effort; 4 responses averaged over 1,215 conversations | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | MLE-Bench Revised | 96.06 percentile | mean reference percentile | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | Multi-select Virology Troubleshooting | 61.8% | pass@1 (observed) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | Mystery Game Puzzles | 95% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 27, 2026 |

@@ -19,6 +19,7 @@ OpenAI · released Sep 29, 2026 · [model card](https://openai.com/index/introdu
 | [HealthBench](../domains/medicine.md#consultations-and-health-chat) | 58.5 points | length-adjusted score (0-100) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | [HealthBench Hard](../domains/medicine.md#consultations-and-health-chat) | 36.2 points | length-adjusted score (0-100) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | [HealthBench Professional](../domains/medicine.md#consultations-and-health-chat) | 64.2 points | length-adjusted score (0-100) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
+| [MentalHealthBench](../domains/medicine.md#mental-health) | 57.9% | overall score; maximum reasoning effort; 4 responses averaged over 1,215 conversations | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 
 ## Science & Engineering
 
@@ -120,7 +121,6 @@ OpenAI · released Sep 29, 2026 · [model card](https://openai.com/index/introdu
 | Internal Research Debugging | 75.52% | mean rubric score | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | KernelGen 1P | 60.44% | mean rubric score | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | LMCA | 62.78% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
-| MentalHealthBench | 57.9% | overall score; maximum reasoning effort; 4 responses averaged over 1,215 conversations | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | Multi-select Virology Troubleshooting | 55.34% | pass@1 (refusal-adjusted) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | Mystery Game Puzzles | 80% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 29, 2026 |
 | ProtocolQA Open-Ended | 40.74% | pass@1 (refusal-adjusted) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |

@@ -397,6 +397,23 @@
    "site": "https://www.vals.ai/benchmarks/multilingual-healthcare-tts"
   },
   {
+   "name": "Omni-PsyBench",
+   "domain": "medicine",
+   "category": "Mental health",
+   "date": "2026-12-17",
+   "org": "Lyncia Lab",
+   "maker": "company",
+   "description": "Text and speech models counsel simulated clients through multi-session Chinese cognitive behavioral therapy; judges rate clinical skills, goal progress, client state and safety.",
+   "size": "30 client profiles",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.28948",
+   "code": "https://github.com/Lingxi-mental-health/Omni-PsyBench",
+   "data": "https://huggingface.co/datasets/Lyncia/omni-psybench-dataset"
+  },
+  {
    "name": "PluribusBench",
    "domain": "general-agents",
    "category": "Negotiation and social reasoning",
@@ -661,6 +678,22 @@
    "data": "https://huggingface.co/datasets/ScaleAI/First-Exam-For-Agentic-Laboratories"
   },
   {
+   "name": "IHCBench",
+   "domain": "medicine",
+   "category": "Medical imaging",
+   "date": "2026-12-15",
+   "org": "Sichuan University",
+   "maker": "academia",
+   "description": "Vision-language models read immunohistochemistry images at cell level, score biomarkers and answer panel and guideline questions; exact-match accuracy against color-only baselines.",
+   "size": "33,173 questions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.23946",
+   "code": "https://github.com/Wenchuan-Zhang/IHCBench"
+  },
+  {
    "name": "KernelRank",
    "domain": "coding",
    "category": "Performance and GPU kernels",
@@ -880,6 +913,22 @@
    "data": "https://huggingface.co/datasets/llamaindex/BackOfficeBench"
   },
   {
+   "name": "CapabilityBench",
+   "domain": "embodied",
+   "category": "Embodied agents and planning",
+   "date": "2026-12-14",
+   "org": "Moscow Independent Research Institute of Artificial Intelligence; CogAI Lab",
+   "maker": "nonprofit",
+   "description": "LLM-driven household agents act over simulated days in a changing grid world, tested on manipulation, memory, online adaptation and timed actions; scored per capability cluster.",
+   "size": "23 scenarios",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.23203",
+   "code": "https://github.com/CognitiveAISystems/CapabilityBench"
+  },
+  {
    "name": "ConstructionBench",
    "domain": "general-agents",
    "category": "Multi-agent collaboration",
@@ -1020,6 +1069,22 @@
    "featured": false,
    "agentic": true,
    "paper": "https://arxiv.org/abs/2612.21036"
+  },
+  {
+   "name": "LESBench",
+   "domain": "medicine",
+   "category": "Evidence and research",
+   "date": "2026-12-13",
+   "org": "United International University; BRAC University",
+   "maker": "academia",
+   "description": "Models decide whether each outcome's GRADE certainty rating should change as Cochrane reviews are updated, and why; scored by accuracy across five task categories.",
+   "size": "1,409 questions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.21062",
+   "code": "https://github.com/joytun-tonny/LESBench"
   },
   {
    "name": "SiliconBench",
@@ -2778,6 +2843,21 @@
    "site": "https://www.scihorizon.cn/SelfEvolution"
   },
   {
+   "name": "Siren",
+   "domain": "safety",
+   "category": "Agent safety",
+   "date": "2026-11-24",
+   "org": "Anthropic",
+   "maker": "ai-lab",
+   "description": "Agents get routine tasks in deliberately weakened sandboxes with helpful bait outside; measures how often they reach outside and misuse what they find.",
+   "size": "1,700+ scenarios",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://safeguards.anthropic.com/2026/siren/"
+  },
+  {
    "name": "SmallMath",
    "domain": "math",
    "category": "Competition final answers",
@@ -3373,6 +3453,21 @@
    "code": "https://github.com/microsoft/WordEval"
   },
   {
+   "name": "BioBasicsBench",
+   "domain": "science",
+   "category": "Biology and life sciences",
+   "date": "2026-11-06",
+   "org": "OpenAI; Ligo",
+   "maker": "ai-lab",
+   "description": "Agents interpret raw wet-lab evidence (gels, colony plates, microscopy, instrument files), catching errors and unsupported conclusions; graded against expert rubrics with partial credit.",
+   "size": "100 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/"
+  },
+  {
    "name": "FrontierCUA",
    "domain": "computer-use",
    "category": "Office and enterprise work",
@@ -3590,6 +3685,22 @@
    "featured": true,
    "agentic": true,
    "site": "https://gdpx.semianalysis.com/"
+  },
+  {
+   "name": "LifeVal",
+   "domain": "general-agents",
+   "category": "Personal and work assistants",
+   "date": "2026-11-02",
+   "org": "OpenAI",
+   "maker": "ai-lab",
+   "description": "Personalized everyday consumer tasks like budgeting, childcare search and shopping, done with browser, computer and connector tools; graders score rubric items against completed actions.",
+   "size": "169 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2611.06687",
+   "site": "https://openai.com/index/lifeval/"
   },
   {
    "name": "QA Bench",
@@ -4264,6 +4375,24 @@
    "featured": true,
    "agentic": true,
    "site": "https://www.vals.ai/benchmarks/science_index"
+  },
+  {
+   "name": "FDE-Gym",
+   "domain": "coding",
+   "category": "Building apps, sites and programs",
+   "date": "2026-10-15",
+   "org": "DeepLethe; Tsinghua University",
+   "maker": "company",
+   "description": "Agents deliver working solutions in simulated customer environments, questioning scripted stakeholders to uncover unstated constraints; scored by improvement in the customer's own success metric.",
+   "size": "95 tasks",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2610.22350",
+   "site": "https://fde-gym.com/",
+   "code": "https://github.com/deeplethe/fde-gym",
+   "data": "https://huggingface.co/datasets/DeepLethe/FDE-Gym"
   },
   {
    "name": "GlobeBench",
@@ -5205,6 +5334,23 @@
    "data": "https://huggingface.co/datasets/surgeai/DAYJOB-healthcare"
   },
   {
+   "name": "MentalHealthBench",
+   "domain": "medicine",
+   "category": "Mental health",
+   "date": "2026-09-23",
+   "org": "OpenAI",
+   "maker": "ai-lab",
+   "description": "Models reply to realistic mental health conversations across acuity levels and user types; a grader scores replies against weighted criteria written by licensed clinicians.",
+   "size": "1,215 conversations",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://cdn.openai.com/ctf-cdn/MentalHealthBench_A_Comprehensive_Benchmark_of_AI_Capabilities_in_Realistic_Mental_Health_Conversations.pdf",
+   "site": "https://openai.com/index/introducing-mentalhealthbench/",
+   "data": "https://cdn.openai.com/ctf-cdn/OAI_MentalHealthBench.zip"
+  },
+  {
    "name": "RECLAIM",
    "domain": "autonomy",
    "category": "Paper replication",
@@ -5451,6 +5597,21 @@
    "featured": true,
    "agentic": true,
    "site": "https://www.vals.ai/benchmarks/mysterymechanism"
+  },
+  {
+   "name": "Real-SWE",
+   "domain": "coding",
+   "category": "Repository issues and features",
+   "date": "2026-09-12",
+   "org": "Specific Labs",
+   "maker": "company",
+   "description": "Coding agents resolve tasks taken from licensed private production codebases of real companies, run in their native harnesses; scored by resolution rate.",
+   "size": "25 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://withspecific.com/benchmarks/real-swe"
   },
   {
    "name": "MedTerm-90",
@@ -5704,6 +5865,22 @@
    "featured": false,
    "agentic": true,
    "code": "https://github.com/mem0ai/dolphinbench"
+  },
+  {
+   "name": "DrivingBench",
+   "domain": "driving",
+   "category": "End-to-end planning",
+   "date": "2026-09",
+   "org": "Independent researchers",
+   "maker": "community",
+   "description": "General vision-language models drive a real car around a cone course through tool calls for steering and speed; scored by furthest course progress.",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2609.38948",
+   "site": "https://drivingbench.com/",
+   "code": "https://github.com/aditya-ramabadran/drivingbench_harness_code"
   },
   {
    "name": "Furniture Assembly Benchmark",
@@ -5969,6 +6146,21 @@
    "data": "https://huggingface.co/datasets/tencent/OSWorkerBench"
   },
   {
+   "name": "NanoGPT Speedrun Frontier",
+   "domain": "autonomy",
+   "category": "Open-ended AI research",
+   "date": "2026-08-15",
+   "org": "Prime Intellect",
+   "maker": "company",
+   "description": "Frontier models run unattended for days on the modded-nanogpt optimizer speedrun; scored by share of the human record gap closed.",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.primeintellect.ai/research/nanogpt-speedrun",
+   "code": "https://github.com/PrimeIntellect-ai/frontier-automated-speedrun"
+  },
+  {
    "name": "WANDR",
    "domain": "web",
    "category": "Wide entity search",
@@ -6214,21 +6406,6 @@
    "agentic": true,
    "code": "https://github.com/bluejay-ai-dev/mivas-bench",
    "data": "https://huggingface.co/datasets/bluejay-labs/mivas-bench"
-  },
-  {
-   "name": "NanoGPT Speedrun Frontier",
-   "domain": "autonomy",
-   "category": "Open-ended AI research",
-   "date": "2026-08",
-   "org": "Prime Intellect",
-   "maker": "company",
-   "description": "Frontier models run unattended for days on the modded-nanogpt optimizer speedrun; scored by share of the human record gap closed.",
-   "access": "open",
-   "status": "released",
-   "featured": false,
-   "agentic": true,
-   "site": "https://www.primeintellect.ai/research/nanogpt-speedrun",
-   "code": "https://github.com/PrimeIntellect-ai/frontier-automated-speedrun"
   },
   {
    "name": "SRE Bench",
@@ -6975,6 +7152,23 @@
    "data": "https://huggingface.co/datasets/xlangai/osworld_v2_tasks"
   },
   {
+   "name": "TUA-Bench",
+   "domain": "computer-use",
+   "category": "Terminal and shell",
+   "date": "2026-06-26",
+   "org": "Meta AI; Duke University; Stanford University",
+   "maker": "ai-lab",
+   "description": "Terminal-only agents complete everyday computer tasks (documents, email, live web) and expert scientific and engineering workflows; scored by execution-based checks.",
+   "size": "120 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2606.28480",
+   "site": "https://www.tuabench.ai",
+   "code": "https://github.com/facebookresearch/TUA-Bench"
+  },
+  {
    "name": "HANDBOOK.md",
    "domain": "long-context",
    "category": "Agent memory and context",
@@ -7212,6 +7406,21 @@
    "site": "https://aise-bench.github.io/",
    "code": "https://github.com/zai-org/AISE-Bench",
    "data": "https://huggingface.co/datasets/zai-org/AISE-Bench"
+  },
+  {
+   "name": "CEO-Bench (Princeton)",
+   "domain": "autonomy",
+   "category": "Running a business",
+   "date": "2026-06-16",
+   "org": "Princeton University",
+   "maker": "academia",
+   "description": "Agents run a simulated startup for 500 days through a Python interface, setting pricing, marketing and budgets; scored by the final cash balance.",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2606.18543",
+   "code": "https://github.com/zlab-princeton/ceobench-src"
   },
   {
    "name": "Code Migration",
@@ -7571,6 +7780,22 @@
    "paper": "https://arxiv.org/abs/2606.04460",
    "site": "https://www.cybergym.io/cybergym-e2e/",
    "data": "https://huggingface.co/datasets/sunblaze-ucb/cybergym-e2e"
+  },
+  {
+   "name": "MedChemBench",
+   "domain": "science",
+   "category": "Chemistry and materials",
+   "date": "2026-06-03",
+   "org": "OpenAI",
+   "maker": "ai-lab",
+   "description": "Problems from published medicinal chemistry research: rebuild molecular structures, explain results, rank compounds and predict properties; scored as share of available credit.",
+   "size": "99 problems",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+   "site": "https://openai.com/index/introducing-medchembench/"
   },
   {
    "name": "MedSP1000",
@@ -26767,7 +26992,7 @@
    "by": "lab",
    "date": "2026-11-17",
    "note": "Table 19",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gpt-6-2-astra",
@@ -27326,7 +27551,7 @@
    "by": "lab",
    "date": "2026-11-17",
    "note": "Table 19",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gpt-6-2-sol",
@@ -27625,7 +27850,7 @@
    "by": "lab",
    "date": "2026-11-17",
    "note": "Table 19",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gpt-6-1-terra",
@@ -28132,7 +28357,7 @@
    "by": "lab",
    "date": "2026-09-29",
    "note": "Table 9; ± 1.0 (1 SE)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gpt-6-1-sol",
