@@ -2,16 +2,17 @@
 
 Spatial, physical and embodied reasoning by vision-language models, and planning for robots.
 
-33 benchmarks (29 open, 0 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
+34 benchmarks (29 open, 0 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (11) · [Physical and robot reasoning](#physical-and-robot-reasoning) (7) · [Embodied agents and planning](#embodied-agents-and-planning) (6) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Indexes and suites](#indexes-and-suites) (4)
+Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (12) · [Physical and robot reasoning](#physical-and-robot-reasoning) (7) · [Embodied agents and planning](#embodied-agents-and-planning) (6) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Indexes and suites](#indexes-and-suites) (4)
 
 ## Spatial reasoning on images
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **LR-Bench**<br><sub>🔒 closed<br>Peking University; Kuaishou (Kling Team) (academia) · 8,048 QA pairs</sub> | Dec&nbsp;18,&nbsp;2026 | Binary questions on a depicted person's own left and right in images and video clips; scored by accuracy and consistency under horizontal mirroring. | [paper](https://arxiv.org/abs/2612.30357) |
 | **SIGHT-Bench**<br><sub>🟢 open<br>Inner Mongolia Normal University; Dalian University of Technology (academia) · 1,000 questions</sub> | Dec&nbsp;15,&nbsp;2026 | Four-choice questions on position, viewpoint, motion and connectivity in images from elevated outdoor cameras that turn but stay in place; scored by accuracy. | [paper](https://arxiv.org/abs/2612.24114) · [code](https://github.com/ICCOLab/SIGHT-Bench) · [data](https://huggingface.co/datasets/ICCO-Lab/SIGHT-Bench) |
 | **Furniture Assembly Benchmark** ★<br><sub>🔒 closed<br>Epoch AI (nonprofit) · 60</sub> | Sep&nbsp;2026 | Models judge whether photos of IKEA furniture builds are correct and describe the mistaken step, scored by accuracy against human baselines. | [site](https://epoch.ai/benchmarks/furniture-assembly) |
 | **Blueprint-Bench 2** ★<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company) · 50</sub> | May&nbsp;2026 | Agents process 50 apartments of about 20 photos each, keeping a notepad, and draw floor plans scored by a weighted connectivity-graph composite. | [site](https://andonlabs.com/evals/blueprint-bench-2) |

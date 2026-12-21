@@ -2,16 +2,17 @@
 
 Physics, chemistry, biology and engineering problems, lab work and scientific discovery.
 
-91 benchmarks (65 open, 14 partial, 12 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
+92 benchmarks (66 open, 14 partial, 12 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (22) · [Scientific discovery](#scientific-discovery) (19) · [Chemistry and materials](#chemistry-and-materials) (15) · [Physics](#physics) (13) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Earth and space science](#earth-and-space-science) (5) · [Literature and research coding](#literature-and-research-coding) (4)
+Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (23) · [Scientific discovery](#scientific-discovery) (19) · [Chemistry and materials](#chemistry-and-materials) (15) · [Physics](#physics) (13) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Earth and space science](#earth-and-space-science) (5) · [Literature and research coding](#literature-and-research-coding) (4)
 
 ## Biology and life sciences
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **BioVirtualCellBench**<br><sub>🟢 open · 🤖 agent<br>Human Intelligence (company) · 100 tasks</sub> | Dec&nbsp;18,&nbsp;2026 | Agents in an offline container write code to predict single-cell expression after gene perturbations from control cells alone; scored against the measured responses. | [paper](https://arxiv.org/abs/2612.30162) · [data](https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench) |
 | **Codar-Bio-Bench**<br><sub>🟢 open · 🤖 agent<br>SpeedAI (company) · 20 studies</sub> | Dec&nbsp;16,&nbsp;2026 | Agents run open-ended bioinformatics studies on public datasets and submit a report, figures and source tables; a multimodal judge scores research criteria and figures. | [paper](https://arxiv.org/abs/2612.25928) · [code](https://github.com/SpeedAI-Lab/Codar-Bio-Bench) · [data](https://huggingface.co/datasets/SpeedAI-Lab/Codar-Bio-Bench) · [site](https://speedai.com/research/codar-bio-bench) |
 | **PDBench (Protein Design Benchmark)**<br><sub>🟢 open · 🤖 agent<br>The Chinese University of Hong Kong; multi-institution (academia) · 8 design tasks, 24 screening pools</sub> | Dec&nbsp;11,&nbsp;2026 | Agents adapt a ProteinMPNN checkpoint for eight design tasks and rank candidates in 24 experimentally tested pools; scored against specialist models and assay outcomes. | [paper](https://arxiv.org/abs/2612.18048) · [data](https://huggingface.co/datasets/PDBench/pdbench_tasks) |
 | **CryoAnalysisBench**<br><sub>🔒 closed · 🤖 agent<br>OpenAI; Ligo Biosciences (AI lab) · 100 tasks</sub> | Dec&nbsp;10,&nbsp;2026 | Agents reconstruct cryo-EM density maps and build atomic models from microscope data in offline containers; outputs graded against expert-produced structures. | [site](https://openai.com/index/reconstructing-molecular-structures-with-ai/) |

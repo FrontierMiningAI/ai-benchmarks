@@ -2,11 +2,11 @@
 
 How long a task an agent finishes on its own, and machine-learning research and engineering.
 
-70 benchmarks (42 open, 17 partial, 11 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
+71 benchmarks (42 open, 17 partial, 12 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agents improving agents](#agents-improving-agents) (10) · [ML engineering](#ml-engineering) (8) · [Running a business](#running-a-business) (8) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
+Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agents improving agents](#agents-improving-agents) (10) · [Running a business](#running-a-business) (9) · [ML engineering](#ml-engineering) (8) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
 
 ## Open-ended AI research
 
@@ -52,6 +52,20 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agent
 | **Meta-Agent Challenge**<br><sub>🟢 open · 🤖 agent<br>Institute of Software, Chinese Academy of Sciences; University of Chinese Academy of Sciences (academia)</sub> | Jun&nbsp;3,&nbsp;2026 | A coding agent iteratively builds an agent system under a time limit across five domains; the built agent is scored on held-out tests. | [paper](https://arxiv.org/abs/2606.04455) · [code](https://github.com/ant-research/meta-agent-challenge) |
 | **VeRO**<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 5 target benchmarks</sub> | Feb&nbsp;25,&nbsp;2026 | Coding agent edits a target agent's code within eight evaluations to raise its benchmark score; judged on a hidden test split. | [paper](https://arxiv.org/abs/2602.22480) · [code](https://github.com/scaleapi/vero) · [site](https://labs.scale.com/papers/vero) |
 
+## Running a business
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **Vending-Bench 3**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Dec&nbsp;18,&nbsp;2026 | Teams of two agents run a simulated vending-machine business for a year, free to add machines; scored by the business's value at the end. | [site](https://andonlabs.com/evals/vending-bench-3) |
+| **Make Me a Million-Bench (MMM-Bench)**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Dec&nbsp;4,&nbsp;2026 | Agents invent a business, build it and sell to real customers from $1,000 over 77 hours; ranked by average real-world profit. | [site](https://andonlabs.com/evals/mmm-bench) |
+| **MMM-Bench**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Dec&nbsp;4,&nbsp;2026 | Agents with $1,000 invent, build, market and sell a real business for 77 hours without humans; scored by profit. | [site](https://andonlabs.com/evals/mmm-bench) |
+| **StoreBench**<br><sub>🟡 partial · 🤖 agent<br>AfterQuery (company) · 11</sub> | Oct&nbsp;7,&nbsp;2026 | Agents run a simulated apparel store for 30 to 45 days, managing stock, pricing and operations; scored on business results. | [paper](https://arxiv.org/abs/2610.10942) · [code](https://github.com/AfterQuery/storebench) · [site](https://afterquery.com/leaderboard) |
+| **CEO-Bench (Princeton)**<br><sub>🟢 open · 🤖 agent<br>Princeton University (academia)</sub> | Jun&nbsp;16,&nbsp;2026 | Agents run a simulated startup for 500 days through a Python interface, setting pricing, marketing and budgets; scored by the final cash balance. | [paper](https://arxiv.org/abs/2606.18543) · [code](https://github.com/zlab-princeton/ceobench-src) |
+| **YC-Bench**<br><sub>🟢 open · 🤖 agent<br>Collinear AI (company)</sub> | Apr&nbsp;1,&nbsp;2026 | Agent runs a simulated AI startup for a year through a CLI, managing tasks, staff, clients and cash; scored on final outcomes. | [paper](https://arxiv.org/abs/2604.01212) · [code](https://github.com/collinear-ai/yc-bench) · [site](https://collinear-ai.github.io/yc-bench/) |
+| **Vending-Bench 2** ★<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Nov&nbsp;18,&nbsp;2025 | One simulated year running a vending business with adversarial suppliers, email negotiation and delays; scored by final bank balance from $500. | [site](https://andonlabs.com/evals/vending-bench-2) |
+| **Vending-Bench Arena**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Nov&nbsp;18,&nbsp;2025 | Multi-agent Vending-Bench in which several models run competing machines at one location; each scored by its own final balance. | [site](https://andonlabs.com/evals/vending-bench-arena) |
+| **Vending-Bench** ★<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Feb&nbsp;20,&nbsp;2025 | An agent runs a simulated vending-machine business—ordering, pricing, restocking—over long horizons; scored by net worth. | [paper](https://arxiv.org/abs/2502.15840) · [site](https://andonlabs.com/evals/vending-bench) |
+
 ## ML engineering
 
 | Benchmark | Released | What it tests | Links |
@@ -64,19 +78,6 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agent
 | **AutoLab**<br><sub>🟢 open · 🤖 agent<br>Multi-institution (academia) · 36 tasks</sub> | Jun&nbsp;3,&nbsp;2026 | Long-horizon closed-loop tasks in system optimization, puzzles, model development and CUDA kernels; scored by measured improvement after repeated experimentation. | [paper](https://arxiv.org/abs/2606.05080) · [code](https://github.com/autolabhq/autolab) |
 | **MLE-Dojo**<br><sub>🟢 open · 🤖 agent<br>Georgia Institute of Technology; Stanford University (academia) · 200+ tasks</sub> | May&nbsp;12,&nbsp;2025 | Gym-style interactive environments built on Kaggle challenges for iterative ML engineering; agents scored relative to human leaderboards. | [paper](https://arxiv.org/abs/2505.07782) · [code](https://github.com/MLE-Dojo/MLE-Dojo) |
 | **ML-Dev-Bench**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community) · 30 tasks</sub> | Feb&nbsp;3,&nbsp;2025 | Applied ML development tasks covering dataset handling, debugging, training, API integration and model implementation, each checked by task-specific tests. | [paper](https://arxiv.org/abs/2502.00964) · [code](https://github.com/ml-dev-bench/ml-dev-bench) |
-
-## Running a business
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **Make Me a Million-Bench (MMM-Bench)**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Dec&nbsp;4,&nbsp;2026 | Agents invent a business, build it and sell to real customers from $1,000 over 77 hours; ranked by average real-world profit. | [site](https://andonlabs.com/evals/mmm-bench) |
-| **MMM-Bench**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Dec&nbsp;4,&nbsp;2026 | Agents with $1,000 invent, build, market and sell a real business for 77 hours without humans; scored by profit. | [site](https://andonlabs.com/evals/mmm-bench) |
-| **StoreBench**<br><sub>🟡 partial · 🤖 agent<br>AfterQuery (company) · 11</sub> | Oct&nbsp;7,&nbsp;2026 | Agents run a simulated apparel store for 30 to 45 days, managing stock, pricing and operations; scored on business results. | [paper](https://arxiv.org/abs/2610.10942) · [code](https://github.com/AfterQuery/storebench) · [site](https://afterquery.com/leaderboard) |
-| **CEO-Bench (Princeton)**<br><sub>🟢 open · 🤖 agent<br>Princeton University (academia)</sub> | Jun&nbsp;16,&nbsp;2026 | Agents run a simulated startup for 500 days through a Python interface, setting pricing, marketing and budgets; scored by the final cash balance. | [paper](https://arxiv.org/abs/2606.18543) · [code](https://github.com/zlab-princeton/ceobench-src) |
-| **YC-Bench**<br><sub>🟢 open · 🤖 agent<br>Collinear AI (company)</sub> | Apr&nbsp;1,&nbsp;2026 | Agent runs a simulated AI startup for a year through a CLI, managing tasks, staff, clients and cash; scored on final outcomes. | [paper](https://arxiv.org/abs/2604.01212) · [code](https://github.com/collinear-ai/yc-bench) · [site](https://collinear-ai.github.io/yc-bench/) |
-| **Vending-Bench 2** ★<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Nov&nbsp;18,&nbsp;2025 | One simulated year running a vending business with adversarial suppliers, email negotiation and delays; scored by final bank balance from $500. | [site](https://andonlabs.com/evals/vending-bench-2) |
-| **Vending-Bench Arena**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Nov&nbsp;18,&nbsp;2025 | Multi-agent Vending-Bench in which several models run competing machines at one location; each scored by its own final balance. | [site](https://andonlabs.com/evals/vending-bench-arena) |
-| **Vending-Bench** ★<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Feb&nbsp;20,&nbsp;2025 | An agent runs a simulated vending-machine business—ordering, pricing, restocking—over long horizons; scored by net worth. | [paper](https://arxiv.org/abs/2502.15840) · [site](https://andonlabs.com/evals/vending-bench) |
 
 ## Long autonomous tasks
 

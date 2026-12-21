@@ -2,11 +2,11 @@
 
 Vision-language-action models and robot policies, in simulation and on real robots.
 
-39 benchmarks (25 open, 8 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
+40 benchmarks (25 open, 8 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (11) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (7) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3) · [Robustness and generalization](#robustness-and-generalization) (3)
+Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (11) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (7) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Robustness and generalization](#robustness-and-generalization) (4) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3)
 
 ## LLM agents controlling robots
 
@@ -57,6 +57,15 @@ Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) 
 | **RoboCasa** ★<br><sub>🟢 open · 🤖 agent<br>UT Austin; NVIDIA (academia) · 100</sub> | Jun&nbsp;4,&nbsp;2024 | Mobile manipulators perform atomic and composite kitchen tasks across procedurally generated kitchens; scored by task success rate. | [paper](https://arxiv.org/abs/2406.02523) · [code](https://github.com/robocasa/robocasa) · [site](https://robocasa.ai/) |
 | **BEHAVIOR-1K** ★<br><sub>🟢 open · 🤖 agent<br>Stanford University (academia) · 1000</sub> | Dec&nbsp;2022 | Embodied agents perform 1,000 everyday household activities in realistic OmniGibson scenes; scored by satisfied BDDL goal conditions. | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) |
 
+## Robustness and generalization
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **CHARM (Capability-to-Harm Assessment of Robotic Manipulation)**<br><sub>🔒 closed<br>Zhejiang University (academia) · 50 scenarios</sub> | Dec&nbsp;18,&nbsp;2026 | Generalist robot policies attempt matched benign and hazardous manipulation tasks in simulation; a state-based Hazard Progress Score measures progress toward harmful outcomes. | [paper](https://arxiv.org/abs/2612.30271) |
+| **VLA-Arena**<br><sub>🟢 open · 🤖 agent<br>Peking University; Beijing Academy of Artificial Intelligence (academia)</sub> | Dec&nbsp;27,&nbsp;2025 | Manipulation tasks graded on task-structure, language and visual difficulty axes map where VLA policies break; scored by success per difficulty level. | [paper](https://arxiv.org/abs/2512.22539) · [code](https://github.com/PKU-Alignment/VLA-Arena) · [site](https://vla-arena.github.io/) |
+| **LIBERO-Plus**<br><sub>🟢 open · 🤖 agent<br>Fudan University; National University of Singapore; Tongji University (academia) · ~10,000</sub> | Oct&nbsp;15,&nbsp;2025 | About 10,000 perturbed LIBERO variants along seven axes (camera, lighting, layout, language, noise) test whether VLA success survives; scored by success rate. | [paper](https://arxiv.org/abs/2510.13626) · [code](https://github.com/sylvestf/LIBERO-plus) |
+| **LIBERO-PRO**<br><sub>🟢 open · 🤖 agent<br>Huazhong University of Science and Technology (academia)</sub> | Oct&nbsp;4,&nbsp;2025 | Perturbs LIBERO objects, initial states, instructions and environments to separate memorization from generalization in VLA policies; scored by success rate. | [paper](https://arxiv.org/abs/2510.03827) · [code](https://github.com/Zxy-MLlab/LIBERO-PRO) |
+
 ## Simulation platforms and suites
 
 | Benchmark | Released | What it tests | Links |
@@ -73,11 +82,3 @@ Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) 
 | **Genie Sim Benchmark**<br><sub>🟢 open · 🤖 agent<br>AgiBot (company)</sub> | Nov&nbsp;11,&nbsp;2026 | Paired real and simulated tasks in AgiBot Genie Sim test whether simulated scores of fine-tuned policies match real-robot scores. | [paper](https://arxiv.org/abs/2611.15020) · [code](https://github.com/AgibotTech/genie_sim) |
 | **PolaRiS**<br><sub>🟢 open · 🤖 agent<br>University of Washington; UC Berkeley; Physical Intelligence (academia)</sub> | Dec&nbsp;18,&nbsp;2025 | Reconstructs real scenes as simulation environments to evaluate generalist DROID-style policies, validated by correlation with real-world success rates. | [paper](https://arxiv.org/abs/2512.16881) · [code](https://github.com/arhanjain/polaris) · [site](https://polaris-evals.github.io/) |
 | **SimplerEnv** ★<br><sub>🟢 open · 🤖 agent<br>UC San Diego; Stanford University; Google DeepMind (academia)</sub> | May&nbsp;9,&nbsp;2024 | Simulated replicas of Google Robot and WidowX setups evaluate real-world manipulation policies; success rates are checked to correlate with real-robot results. | [paper](https://arxiv.org/abs/2405.05941) · [code](https://github.com/simpler-env/SimplerEnv) · [site](https://simpler-env.github.io/) |
-
-## Robustness and generalization
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **VLA-Arena**<br><sub>🟢 open · 🤖 agent<br>Peking University; Beijing Academy of Artificial Intelligence (academia)</sub> | Dec&nbsp;27,&nbsp;2025 | Manipulation tasks graded on task-structure, language and visual difficulty axes map where VLA policies break; scored by success per difficulty level. | [paper](https://arxiv.org/abs/2512.22539) · [code](https://github.com/PKU-Alignment/VLA-Arena) · [site](https://vla-arena.github.io/) |
-| **LIBERO-Plus**<br><sub>🟢 open · 🤖 agent<br>Fudan University; National University of Singapore; Tongji University (academia) · ~10,000</sub> | Oct&nbsp;15,&nbsp;2025 | About 10,000 perturbed LIBERO variants along seven axes (camera, lighting, layout, language, noise) test whether VLA success survives; scored by success rate. | [paper](https://arxiv.org/abs/2510.13626) · [code](https://github.com/sylvestf/LIBERO-plus) |
-| **LIBERO-PRO**<br><sub>🟢 open · 🤖 agent<br>Huazhong University of Science and Technology (academia)</sub> | Oct&nbsp;4,&nbsp;2025 | Perturbs LIBERO objects, initial states, instructions and environments to separate memorization from generalization in VLA policies; scored by success rate. | [paper](https://arxiv.org/abs/2510.03827) · [code](https://github.com/Zxy-MLlab/LIBERO-PRO) |
