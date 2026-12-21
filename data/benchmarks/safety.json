@@ -1096,5 +1096,39 @@
     "featured": false,
     "agentic": true,
     "site": "https://safeguards.anthropic.com/2026/siren/"
+  },
+  {
+    "name": "Patch-Bench",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-12-18",
+    "org": "Hong Kong University of Science and Technology; National University of Singapore",
+    "maker": "academia",
+    "description": "Skill-using coding agents complete tasks in Docker; separate verifiers check task success and whether the agent used only the data and privileges the task needs.",
+    "size": "100 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.30302",
+    "site": "https://teapotliid.github.io/patchbench/",
+    "code": "https://github.com/teapotliid/patchbench"
+  },
+  {
+    "name": "NoRA",
+    "domain": "safety",
+    "category": "Values, ethics and bias",
+    "date": "2026-06-03",
+    "org": "Australian National University; Johns Hopkins University; University of Sydney; RMIT University",
+    "maker": "academia",
+    "description": "Vision-language models propose next actions for first-person video clips and justify each with a fact-reason-action graph; scored on action alignment, factual grounding and support binding.",
+    "size": "1,420 video clips",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2606.04806",
+    "code": "https://github.com/mint-philosophy/NoRA-benchmark",
+    "data": "https://huggingface.co/datasets/MINTLABJHUANU/NoRA"
   }
 ]

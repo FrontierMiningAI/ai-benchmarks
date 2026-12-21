@@ -1554,5 +1554,37 @@
     "agentic": true,
     "site": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/",
     "data": "https://huggingface.co/datasets/mercor/apex-agents-pro"
+  },
+  {
+    "name": "PrimePCB",
+    "domain": "professional",
+    "category": "Industry and public sector",
+    "date": "2026-12-05",
+    "org": "Evolvent AI; University of Cambridge; National University of Singapore; University of Hong Kong; Fudan University",
+    "maker": "company",
+    "description": "Agents place and route scrambled open-hardware circuit boards from scratch; a layout passes only if manufacturing, electrical simulation, enclosure fit and craft checks all hold.",
+    "size": "50 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.31262",
+    "site": "https://primepcb-website.booth.evolvent.work/",
+    "code": "https://github.com/evolvent-ai/PrimePCB",
+    "data": "https://huggingface.co/datasets/EvolventAI/PrimePCB"
+  },
+  {
+    "name": "NewsLabs Leaderboard",
+    "domain": "professional",
+    "category": "Industry and public sector",
+    "date": "2026-12-18",
+    "org": "NewsLabs",
+    "maker": "company",
+    "description": "Models write news stories from real newsroom requests; a story passes only with no confirmed error in facts, quotes, links, structure, length or style.",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.30496"
   }
 ]

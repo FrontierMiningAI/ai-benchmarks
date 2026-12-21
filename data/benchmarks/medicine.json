@@ -1064,5 +1064,20 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.21062",
     "code": "https://github.com/joytun-tonny/LESBench"
+  },
+  {
+    "name": "SonoArena",
+    "domain": "medicine",
+    "category": "Clinical workflow agents",
+    "date": "2026-12-18",
+    "org": "University of Oxford; Shenzhen University; eSonic Imaging",
+    "maker": "academia",
+    "description": "Agents run a simulated ultrasound examination, choosing which views to acquire and when to stop before reporting findings; scored by the utility of the report.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.30897",
+    "code": "https://github.com/ale256/SonoArena"
   }
 ]

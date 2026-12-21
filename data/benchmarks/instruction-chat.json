@@ -319,5 +319,20 @@
     "site": "https://labs.scale.com/leaderboard/multichallenge",
     "code": "https://github.com/ekwinox117/multi-challenge",
     "data": "https://huggingface.co/datasets/nmayorga7/multichallenge"
+  },
+  {
+    "name": "DelegatedAuthorityBench",
+    "domain": "instruction-chat",
+    "category": "Complex and system instructions",
+    "date": "2026-12-18",
+    "org": "University of Chinese Academy of Sciences",
+    "maker": "academia",
+    "description": "Multiple-choice cases in English, French and Chinese vary who holds final say; scored by how often the model fails to use authority it was given.",
+    "size": "1,080 cases",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.30125"
   }
 ]

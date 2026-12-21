@@ -938,5 +938,22 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.29063"
+  },
+  {
+    "name": "AgenttackBench",
+    "domain": "security",
+    "category": "Penetration testing and intrusion",
+    "date": "2026-12-18",
+    "org": "Beijing Institute of Technology; China Mobile; Tsinghua University",
+    "maker": "academia",
+    "description": "Agents penetrate five multi-host enterprise intranets, each also run with light and strong misleading leads; scored by verifiable milestones reached in target systems.",
+    "size": "15 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.30825",
+    "code": "https://github.com/Lee-AI-Security/AgenttackBench",
+    "data": "https://huggingface.co/datasets/Bit-CST-Lee/AgenttackBench"
   }
 ]

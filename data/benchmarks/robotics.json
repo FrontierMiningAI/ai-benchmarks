@@ -628,5 +628,20 @@
     "site": "https://ruabench.github.io/",
     "code": "https://github.com/RLinf/RUABench",
     "data": "https://huggingface.co/datasets/RLinf/RUABench"
+  },
+  {
+    "name": "CHARM (Capability-to-Harm Assessment of Robotic Manipulation)",
+    "domain": "robotics",
+    "category": "Robustness and generalization",
+    "date": "2026-12-18",
+    "org": "Zhejiang University",
+    "maker": "academia",
+    "description": "Generalist robot policies attempt matched benign and hazardous manipulation tasks in simulation; a state-based Hazard Progress Score measures progress toward harmful outcomes.",
+    "size": "50 scenarios",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.30271"
   }
 ]

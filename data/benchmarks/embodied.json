@@ -539,5 +539,20 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.23203",
     "code": "https://github.com/CognitiveAISystems/CapabilityBench"
+  },
+  {
+    "name": "LR-Bench",
+    "domain": "embodied",
+    "category": "Spatial reasoning on images",
+    "date": "2026-12-18",
+    "org": "Peking University; Kuaishou (Kling Team)",
+    "maker": "academia",
+    "description": "Binary questions on a depicted person's own left and right in images and video clips; scored by accuracy and consistency under horizontal mirroring.",
+    "size": "8,048 QA pairs",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.30357"
   }
 ]

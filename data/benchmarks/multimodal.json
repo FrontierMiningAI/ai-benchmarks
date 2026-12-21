@@ -1154,5 +1154,41 @@
     "site": "https://benchmark.tazolabs.com",
     "code": "https://github.com/tazolabs/DECIDE",
     "data": "https://huggingface.co/datasets/tazolabs/DECIDE-samples"
+  },
+  {
+    "name": "DiffBench",
+    "domain": "multimodal",
+    "category": "Documents, charts and OCR",
+    "date": "2026-12-18",
+    "org": "Microsoft Research; University of Edinburgh; Peking University",
+    "maker": "ai-lab",
+    "description": "Models list the visual differences between a real document page and its reconstruction; scored on layout, relation, content integrity and visual properties.",
+    "size": "578 pairs",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.30043",
+    "site": "https://chengjade.github.io/DiffBench/",
+    "code": "https://github.com/ChengJade/DiffBench",
+    "data": "https://huggingface.co/datasets/JadeCheng/DiffBench"
+  },
+  {
+    "name": "AICC Bench",
+    "domain": "multimodal",
+    "category": "Spoken dialogue and voice agents",
+    "date": "2026-12-18",
+    "org": "LG Uplus",
+    "maker": "company",
+    "description": "Full-duplex voice assistants take scripted calls with web and product questions; scored on searching when evidence is missing and answering correctly by each deadline.",
+    "size": "1,092 calls",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.30293",
+    "site": "https://sunggukcha.github.io/aicc-bench/",
+    "code": "https://github.com/sunggukcha/aicc-bench",
+    "data": "https://huggingface.co/datasets/sungguk/aicc-bench"
   }
 ]
