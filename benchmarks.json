@@ -1969,6 +1969,34 @@
    "code": "https://github.com/youdotcom-oss/liveqa-evals"
   },
   {
+   "name": "Make Me a Million-Bench (MMM-Bench)",
+   "domain": "autonomy",
+   "category": "Running a business",
+   "date": "2026-12-04",
+   "org": "Andon Labs",
+   "maker": "company",
+   "description": "Agents invent a business, build it and sell to real customers from $1,000 over 77 hours; ranked by average real-world profit.",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://andonlabs.com/evals/mmm-bench"
+  },
+  {
+   "name": "MMM-Bench",
+   "domain": "autonomy",
+   "category": "Running a business",
+   "date": "2026-12-04",
+   "org": "Andon Labs",
+   "maker": "company",
+   "description": "Agents with $1,000 invent, build, market and sell a real business for 77 hours without humans; scored by profit.",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://andonlabs.com/evals/mmm-bench"
+  },
+  {
    "name": "MobileWorld-Safety",
    "domain": "safety",
    "category": "Agent safety",
@@ -2504,34 +2532,6 @@
    "featured": true,
    "agentic": true,
    "site": "https://www.vals.ai/benchmarks/cyber"
-  },
-  {
-   "name": "Make Me a Million-Bench (MMM-Bench)",
-   "domain": "autonomy",
-   "category": "Running a business",
-   "date": "2026-12",
-   "org": "Andon Labs",
-   "maker": "company",
-   "description": "Agents invent a business, build it and sell to real customers from $1,000 over 77 hours; ranked by average real-world profit.",
-   "access": "closed",
-   "status": "released",
-   "featured": false,
-   "agentic": true,
-   "site": "https://andonlabs.com/evals/mmm-bench"
-  },
-  {
-   "name": "MMM-Bench",
-   "domain": "autonomy",
-   "category": "Running a business",
-   "date": "2026-12",
-   "org": "Andon Labs",
-   "maker": "company",
-   "description": "Agents with $1,000 invent, build, market and sell a real business for 77 hours without humans; scored by profit.",
-   "access": "closed",
-   "status": "released",
-   "featured": false,
-   "agentic": true,
-   "site": "https://andonlabs.com/evals/mmm-bench"
   },
   {
    "name": "RealWorkDecision",

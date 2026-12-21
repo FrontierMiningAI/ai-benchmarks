@@ -6,7 +6,7 @@ The same entries are split into a few [good first issues](https://github.com/Fro
 
 Spotted something else, such as a wrong date, a benchmark that is really closed, or a dead link? Fix it the same way. [CONTRIBUTING.md](CONTRIBUTING.md) has the fields.
 
-## The release day (125)
+## The release day (123)
 
 We know the month these were released, not the day. The day is usually on the first arXiv version, the announcement post or the first commit of the dataset.
 
@@ -14,8 +14,6 @@ We know the month these were released, not the day. The day is usually on the fi
 |---|---|---|---|---|
 | **CUA-bench Work**<br><sub>Vals AI</sub> | [Computer Use & Terminal](domains/computer-use.md) | Dec&nbsp;2026 | [site](https://www.vals.ai/benchmarks/cua_work) | the day: `YYYY-MM-DD` |
 | **CyberBench**<br><sub>Vals AI</sub> | [Cybersecurity](domains/security.md) | Dec&nbsp;2026 | [site](https://www.vals.ai/benchmarks/cyber) | the day: `YYYY-MM-DD` |
-| **Make Me a Million-Bench (MMM-Bench)**<br><sub>Andon Labs</sub> | [Long-horizon & AI R&D](domains/autonomy.md) | Dec&nbsp;2026 | [site](https://andonlabs.com/evals/mmm-bench) | the day: `YYYY-MM-DD` |
-| **MMM-Bench**<br><sub>Andon Labs</sub> | [Long-horizon & AI R&D](domains/autonomy.md) | Dec&nbsp;2026 | [site](https://andonlabs.com/evals/mmm-bench) | the day: `YYYY-MM-DD` |
 | **RealWorkDecision**<br><sub>micro1</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;2026 | [site](https://www.micro1.ai/benchmarks/real-work-decision) | the day: `YYYY-MM-DD` |
 | **SnorkelManufacturing**<br><sub>Snorkel AI</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;2026 | [site](https://snorkel.ai/leaderboard/snorkel-manufacturing/) | the day: `YYYY-MM-DD` |
 | **Asset Manager Bench**<br><sub>Turing</sub> | [Finance & Accounting](domains/finance.md) | Nov&nbsp;2026 | [site](https://bench.turing.com/asset-manager/) | the day: `YYYY-MM-DD` |
