@@ -1410,5 +1410,21 @@
     "featured": false,
     "agentic": true,
     "site": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/"
+  },
+  {
+    "name": "BioVirtualCellBench",
+    "domain": "science",
+    "category": "Biology and life sciences",
+    "date": "2026-12-18",
+    "org": "Human Intelligence",
+    "maker": "company",
+    "description": "Agents in an offline container write code to predict single-cell expression after gene perturbations from control cells alone; scored against the measured responses.",
+    "size": "100 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.30162",
+    "data": "https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench"
   }
 ]

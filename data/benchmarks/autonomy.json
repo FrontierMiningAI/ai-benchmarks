@@ -1097,5 +1097,19 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2606.18543",
     "code": "https://github.com/zlab-princeton/ceobench-src"
+  },
+  {
+    "name": "Vending-Bench 3",
+    "domain": "autonomy",
+    "category": "Running a business",
+    "date": "2026-12-18",
+    "org": "Andon Labs",
+    "maker": "company",
+    "description": "Teams of two agents run a simulated vending-machine business for a year, free to add machines; scored by the business's value at the end.",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://andonlabs.com/evals/vending-bench-3"
   }
 ]

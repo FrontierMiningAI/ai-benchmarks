@@ -763,5 +763,20 @@
     "paper": "https://arxiv.org/abs/1905.07830",
     "site": "https://rowanzellers.com/hellaswag/",
     "data": "https://huggingface.co/datasets/Rowan/hellaswag"
+  },
+  {
+    "name": "S2Bench",
+    "domain": "reasoning",
+    "category": "Forecasting",
+    "date": "2026-12-18",
+    "org": "Renmin University of China",
+    "maker": "academia",
+    "description": "Models predict individual respondents' answers to questions from 15 survey programmes, including unseen people and unseen questions; scored by accuracy and KL divergence.",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.30427",
+    "site": "https://www.yulan-onesim.cn/evaluation"
   }
 ]
