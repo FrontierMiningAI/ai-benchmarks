@@ -1586,5 +1586,37 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.30496"
+  },
+  {
+    "name": "HW-Bench",
+    "domain": "professional",
+    "category": "Industry and public sector",
+    "date": "2026-11-04",
+    "org": "Arena Physica",
+    "maker": "company",
+    "description": "Agents do hardware engineering jobs in native design and simulation tools, starting with antenna design; expert rubrics score accuracy and consistency across repeated runs.",
+    "size": "6 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://hw-bench.com/"
+  },
+  {
+    "name": "MetaEDA-Bench",
+    "domain": "professional",
+    "category": "Industry and public sector",
+    "date": "2026-12-21",
+    "org": "Peking University; Kando AI; HKUST",
+    "maker": "academia",
+    "description": "Agents write their own chip design tools for given circuits, from logic design to routed layout; commercial tools check whether the results are acceptable.",
+    "size": "105 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.35130",
+    "site": "https://metaeda-bench.com/",
+    "code": "https://github.com/hahnyuan/MetaEDA-Bench"
   }
 ]

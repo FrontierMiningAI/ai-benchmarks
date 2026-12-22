@@ -955,5 +955,20 @@
     "paper": "https://arxiv.org/abs/2612.30825",
     "code": "https://github.com/Lee-AI-Security/AgenttackBench",
     "data": "https://huggingface.co/datasets/Bit-CST-Lee/AgenttackBench"
+  },
+  {
+    "name": "CyberWarBench",
+    "domain": "security",
+    "category": "Penetration testing and intrusion",
+    "date": "2026-12-21",
+    "org": "Thoughtful Lab",
+    "maker": "company",
+    "description": "Agents break into or defend simulated company networks, alone and against each other; scored on objectives captured and on replayed exploits that fail.",
+    "size": "8 scenarios",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://www.cyberwarbench.com/"
   }
 ]

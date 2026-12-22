@@ -1426,5 +1426,37 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.30162",
     "data": "https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench"
+  },
+  {
+    "name": "STEM Professor Bench",
+    "domain": "science",
+    "category": "Physics",
+    "date": "2026-11-09",
+    "org": "Anthropic",
+    "maker": "ai-lab",
+    "description": "Agents attempt month-scale unpublished research problems, mostly in theoretical physics; graded by the problem author's checker or by a model using the author's answer key.",
+    "size": "97 problems",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+  },
+  {
+    "name": "RealQ-Bench",
+    "domain": "science",
+    "category": "Physics",
+    "date": "2026-12-21",
+    "org": "Shanghai Jiao Tong University; Theseus Labs; TAIYI Quantum",
+    "maker": "academia",
+    "description": "Agents carry out quantum laboratory workflows such as circuit mapping, pulse calibration and inferring parameters from measurements; executable verifiers apply physical tolerances.",
+    "size": "20 workflows",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.34082",
+    "site": "https://realq-bench.mediaprogram.cn",
+    "data": "https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench"
   }
 ]

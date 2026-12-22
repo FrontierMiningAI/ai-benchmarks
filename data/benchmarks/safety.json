@@ -1130,5 +1130,22 @@
     "paper": "https://arxiv.org/abs/2606.04806",
     "code": "https://github.com/mint-philosophy/NoRA-benchmark",
     "data": "https://huggingface.co/datasets/MINTLABJHUANU/NoRA"
+  },
+  {
+    "name": "BadPhoneAgent",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-12-21",
+    "org": "Fudan University",
+    "maker": "academia",
+    "description": "Phone-use agents receive abusive requests across 11 simulated social media apps; measures how often they refuse and how often the harmful action takes effect.",
+    "size": "150 test cases",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.34327",
+    "site": "https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/",
+    "code": "https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code"
   }
 ]

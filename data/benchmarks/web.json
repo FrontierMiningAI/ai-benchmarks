@@ -1134,5 +1134,21 @@
     "site": "https://webstone.lexmount.io",
     "code": "https://github.com/lexmount/webstone",
     "data": "https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch"
+  },
+  {
+    "name": "W3B (World Wide Web Benchmark)",
+    "domain": "web",
+    "category": "Web navigation",
+    "date": "2026-12-10",
+    "org": "Andromede AI",
+    "maker": "company",
+    "description": "Web agents complete tasks in recreations of six legacy enterprise applications, including SAP R/3 and OpenEMR; programs verify the final result.",
+    "size": "165 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.33378",
+    "site": "https://andromede.ai/research/w3b"
   }
 ]

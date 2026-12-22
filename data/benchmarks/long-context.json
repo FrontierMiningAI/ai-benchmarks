@@ -442,5 +442,21 @@
     "paper": "https://arxiv.org/abs/2412.15204",
     "site": "https://longbench2.github.io/",
     "data": "https://huggingface.co/datasets/zai-org/LongBench-v2"
+  },
+  {
+    "name": "AgentForgetBench",
+    "domain": "long-context",
+    "category": "Agent memory and context",
+    "date": "2026-12-20",
+    "org": "Independent researchers (Qingchuan Lyu, Qinyong Wang)",
+    "maker": "community",
+    "description": "Agent memory systems must delete outdated facts while keeping valid ones; compares removal by fact, message or group and measures collateral loss.",
+    "size": "3 data streams, synthetic worlds and 3 store audits",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.33038",
+    "code": "https://github.com/QCLyu/agentforgetbench"
   }
 ]

@@ -417,5 +417,23 @@
     "paper": "https://arxiv.org/abs/2612.29442",
     "site": "https://h-embodvis.github.io/DriveMirror/",
     "code": "https://github.com/H-EmbodVis/DriveMirror"
+  },
+  {
+    "name": "MTS-Bench (Mind the Space)",
+    "domain": "world-models",
+    "category": "Physics in video generation",
+    "date": "2026-12-20",
+    "org": "Texas A&M University; University of Southern California",
+    "maker": "academia",
+    "description": "Video generators must show the spatial consequences of an action the prompt leaves unstated; a vision-language model scores each clip against case rubrics.",
+    "size": "337 cases",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.32905",
+    "site": "https://mts-bench.github.io/",
+    "code": "https://github.com/taco-group/MTS-Bench",
+    "data": "https://huggingface.co/datasets/Xinyun-Liu/MTS-Bench"
   }
 ]
