@@ -1111,5 +1111,21 @@
     "featured": false,
     "agentic": true,
     "site": "https://andonlabs.com/evals/vending-bench-3"
+  },
+  {
+    "name": "Surge-RSI",
+    "domain": "autonomy",
+    "category": "ML engineering",
+    "date": "2026-12-19",
+    "org": "Surge AI",
+    "maker": "company",
+    "description": "Agents get 12 hours and $10,000 to post-train an open model for a professional-work benchmark; scored by its gain over the untrained model.",
+    "size": "4 benchmarks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.32598",
+    "site": "https://surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training"
   }
 ]

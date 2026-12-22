@@ -778,5 +778,21 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.30427",
     "site": "https://www.yulan-onesim.cn/evaluation"
+  },
+  {
+    "name": "JevBench",
+    "domain": "reasoning",
+    "category": "Judging and argument evaluation",
+    "date": "2026-09-19",
+    "org": "Benchmark Heaven",
+    "maker": "community",
+    "description": "Decision models read an application state and a rubric and return a typed answer with probabilities; scored on accuracy, calibration, speed and cost.",
+    "size": "1,500 decisions",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "site": "https://benchmarkheaven.com/jev-models",
+    "code": "https://github.com/fstandhartinger/jevbench"
   }
 ]

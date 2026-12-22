@@ -1190,5 +1190,22 @@
     "site": "https://sunggukcha.github.io/aicc-bench/",
     "code": "https://github.com/sunggukcha/aicc-bench",
     "data": "https://huggingface.co/datasets/sungguk/aicc-bench"
+  },
+  {
+    "name": "VS-Code Bench (ViSual-Code Bench)",
+    "domain": "multimodal",
+    "category": "Image and video generation",
+    "date": "2026-12-21",
+    "org": "Shanghai Jiao Tong University; Zhongguancun Academy; Ant Group",
+    "maker": "academia",
+    "description": "Models write code to generate or edit images and videos and make pixel-level predictions; scored with source-benchmark criteria against visual generators and specialist models.",
+    "size": "1,373 instances",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.34255",
+    "code": "https://github.com/Zed-deZ/VS-Code-Bench",
+    "data": "https://huggingface.co/datasets/galaxyKr/VS-Code-Bench"
   }
 ]
