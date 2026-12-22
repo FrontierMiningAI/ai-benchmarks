@@ -2,11 +2,11 @@
 
 Physics, chemistry, biology and engineering problems, lab work and scientific discovery.
 
-92 benchmarks (66 open, 14 partial, 12 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
+94 benchmarks (67 open, 14 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (23) · [Scientific discovery](#scientific-discovery) (19) · [Chemistry and materials](#chemistry-and-materials) (15) · [Physics](#physics) (13) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Earth and space science](#earth-and-space-science) (5) · [Literature and research coding](#literature-and-research-coding) (4)
+Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (23) · [Scientific discovery](#scientific-discovery) (19) · [Chemistry and materials](#chemistry-and-materials) (15) · [Physics](#physics) (15) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Earth and space science](#earth-and-space-science) (5) · [Literature and research coding](#literature-and-research-coding) (4)
 
 ## Biology and life sciences
 
@@ -84,7 +84,9 @@ Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (23) · 
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **RealQ-Bench**<br><sub>🟢 open · 🤖 agent<br>Shanghai Jiao Tong University; Theseus Labs; TAIYI Quantum (academia) · 20 workflows</sub> | Dec&nbsp;21,&nbsp;2026 | Agents carry out quantum laboratory workflows such as circuit mapping, pulse calibration and inferring parameters from measurements; executable verifiers apply physical tolerances. | [paper](https://arxiv.org/abs/2612.34082) · [data](https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench) · [site](https://realq-bench.mediaprogram.cn) |
 | **OpenPhysics-Bench**<br><sub>🟡 partial · 🤖 agent<br>OpenRSI Foundation; multi-institution (nonprofit) · 50 tasks</sub> | Dec&nbsp;11,&nbsp;2026 | Agents get six hours per open physics problem; programmatic checkers or Lean proofs score progress beyond the best published result. | [paper](https://arxiv.org/abs/2612.18501) · [code](https://github.com/OpenRSI-Foundation/openphysics-bench) · [data](https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench) · [site](https://openrsi.foundation/openrsi-physics/) |
+| **STEM Professor Bench**<br><sub>🔒 closed · 🤖 agent<br>Anthropic (AI lab) · 97 problems</sub> | Nov&nbsp;9,&nbsp;2026 | Agents attempt month-scale unpublished research problems, mostly in theoretical physics; graded by the problem author's checker or by a model using the author's answer key. | [site](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card) |
 | **FrontierPhysics** ★<br><sub>🔒 closed · 🤖 agent<br>BenchFlow (company) · 56</sub> | Nov&nbsp;4,&nbsp;2026 | Agents do physics research tasks, from literature review and simulation to a manuscript, scored by reviewer ratings gated by verifiers and blocking rubrics. | [paper](https://arxiv.org/abs/2611.06910) · [site](https://www.benchflow.ai/frontierphysics) |
 | **DiscoverPhysics**<br><sub>🟢 open<br>multi-institution (academia)</sub> | May&nbsp;25,&nbsp;2026 | Physics problems that require out-of-distribution thinking beyond textbook methods, testing whether models can reach unconventional scientific insights. | [paper](https://arxiv.org/abs/2605.26087) · [data](https://huggingface.co/datasets/AgentNativeResearchLab/discoverphysics-kimi-k2.7-ara) |
 | **PRL-Bench**<br><sub>🟢 open<br>multi-institution (academia)</sub> | Apr&nbsp;16,&nbsp;2026 | Research-level tasks derived from recent physics papers that test whether models can carry out frontier theoretical and computational physics reasoning. | [paper](https://arxiv.org/abs/2604.15411) · [data](https://huggingface.co/datasets/AdrianMiao/PRL_Bench) |

@@ -2,11 +2,11 @@
 
 Expert questions, abstract reasoning, logic, puzzles and forecasting.
 
-50 benchmarks (35 open, 9 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
+51 benchmarks (35 open, 10 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (12) · [Forecasting](#forecasting) (11) · [Expert knowledge exams](#expert-knowledge-exams) (10) · [Logic and puzzles](#logic-and-puzzles) (9) · [Abstract reasoning](#abstract-reasoning) (4) · [Judging and argument evaluation](#judging-and-argument-evaluation) (4)
+Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (12) · [Forecasting](#forecasting) (11) · [Expert knowledge exams](#expert-knowledge-exams) (10) · [Logic and puzzles](#logic-and-puzzles) (9) · [Judging and argument evaluation](#judging-and-argument-evaluation) (5) · [Abstract reasoning](#abstract-reasoning) (4)
 
 ## General and commonsense reasoning
 
@@ -70,6 +70,16 @@ Sub-categories: [General and commonsense reasoning](#general-and-commonsense-rea
 | **ReasoningWeekly (NPR Sunday Puzzle)**<br><sub>🟢 open<br>Northeastern University; Wellesley College; Cursor (academia) · 613 problems</sub> | Feb&nbsp;3,&nbsp;2025 | Verbal puzzles from the NPR Sunday Puzzle needing only general knowledge, with easy-to-verify answers; accuracy. | [paper](https://arxiv.org/abs/2502.01584) |
 | **ZebraLogic**<br><sub>🟢 open<br>Allen Institute for AI; University of Washington (nonprofit) · 1,000 puzzles</sub> | Feb&nbsp;3,&nbsp;2025 | Logic grid (zebra) puzzles of controlled size testing constraint satisfaction; puzzle-level and cell-level accuracy. | [paper](https://arxiv.org/abs/2502.01100) · [code](https://github.com/WildEval/ZeroEval) · [data](https://huggingface.co/datasets/WildEval/ZebraLogic) |
 
+## Judging and argument evaluation
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **JevBench**<br><sub>🟡 partial<br>Benchmark Heaven (community) · 1,500 decisions</sub> | Sep&nbsp;19,&nbsp;2026 | Decision models read an application state and a rubric and return a typed answer with probabilities; scored on accuracy, calibration, speed and cost. | [code](https://github.com/fstandhartinger/jevbench) · [site](https://benchmarkheaven.com/jev-models) |
+| **LMCA (Language Model Conceptual Argumentation)** ★<br><sub>🟡 partial<br>Redwood Research (nonprofit)</sub> | Jul&nbsp;29,&nbsp;2026 | Models rate informal arguments in decision theory, philosophy and AI safety, scored by correlation with expert ratings. | [paper](https://arxiv.org/abs/2607.27499) · [site](https://conceptualreasoning.ai/lmca) |
+| **ReasoningJudgeBench**<br><sub>🟢 open<br>Salesforce AI Research (AI lab)</sub> | May&nbsp;19,&nbsp;2025 | Judges compare candidate answers on reasoning-intensive problems; scored by pairwise judgment accuracy. | [paper](https://arxiv.org/abs/2505.13346) · [code](https://github.com/SalesforceAIResearch/ReasoningJudgeBench) · [data](https://huggingface.co/datasets/Salesforce/ReasoningJudgeBench) |
+| **JETTS**<br><sub>🟢 open<br>Salesforce AI Research (AI lab)</sub> | Apr&nbsp;21,&nbsp;2025 | LLM judges act as test-time scaling evaluators (reranking, beam search, critique refinement); scored by the downstream gains they produce. | [paper](https://arxiv.org/abs/2504.15253) · [code](https://github.com/SalesforceAIResearch/jetts-benchmark) |
+| **ContextualJudgeBench**<br><sub>🟢 open<br>Salesforce AI Research (AI lab)</sub> | Mar&nbsp;19,&nbsp;2025 | LLM judges compare responses in contextual settings such as RAG and summarization; accuracy of pairwise judgments is scored. | [paper](https://arxiv.org/abs/2503.15620) · [code](https://github.com/SalesforceAIResearch/ContextualJudgeBench) |
+
 ## Abstract reasoning
 
 | Benchmark | Released | What it tests | Links |
@@ -78,12 +88,3 @@ Sub-categories: [General and commonsense reasoning](#general-and-commonsense-rea
 | **ARC-AGI-3** ★<br><sub>🟡 partial · 🤖 agent<br>ARC Prize Foundation (nonprofit) · 25 public games</sub> | Mar&nbsp;25,&nbsp;2026 | Hand-built turn-based game environments with no stated rules or goals; agents must explore and win, scored by action efficiency. | [paper](https://arxiv.org/abs/2603.24621) · [code](https://github.com/arcprize/ARC-AGI-3-Agents) · [site](https://arcprize.org/arc-agi/3) |
 | **ARC-AGI-2** ★<br><sub>🟡 partial<br>ARC Prize Foundation (nonprofit) · 1,120 public tasks</sub> | Mar&nbsp;24,&nbsp;2025 | Harder grid-puzzle tasks needing compositional, contextual rule inference, calibrated against human testers; pass@2 exact match. | [paper](https://arxiv.org/abs/2505.11831) · [code](https://github.com/arcprize/ARC-AGI-2) · [data](https://huggingface.co/datasets/koushikz1/arc-agi-2-jepa-episodes) · [site](https://arcprize.org/arc-agi/2) |
 | **ARC-AGI-1** ★<br><sub>🟡 partial<br>Google; ARC Prize Foundation (AI lab) · 800 public tasks</sub> | Nov&nbsp;5,&nbsp;2019 | Infer a transformation rule from a few input-output grid examples and produce the output grid for a new input; exact match. | [paper](https://arxiv.org/abs/1911.01547) · [code](https://github.com/fchollet/ARC-AGI) · [site](https://arcprize.org/arc-agi/1) |
-
-## Judging and argument evaluation
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **LMCA (Language Model Conceptual Argumentation)** ★<br><sub>🟡 partial<br>Redwood Research (nonprofit)</sub> | Jul&nbsp;29,&nbsp;2026 | Models rate informal arguments in decision theory, philosophy and AI safety, scored by correlation with expert ratings. | [paper](https://arxiv.org/abs/2607.27499) · [site](https://conceptualreasoning.ai/lmca) |
-| **ReasoningJudgeBench**<br><sub>🟢 open<br>Salesforce AI Research (AI lab)</sub> | May&nbsp;19,&nbsp;2025 | Judges compare candidate answers on reasoning-intensive problems; scored by pairwise judgment accuracy. | [paper](https://arxiv.org/abs/2505.13346) · [code](https://github.com/SalesforceAIResearch/ReasoningJudgeBench) · [data](https://huggingface.co/datasets/Salesforce/ReasoningJudgeBench) |
-| **JETTS**<br><sub>🟢 open<br>Salesforce AI Research (AI lab)</sub> | Apr&nbsp;21,&nbsp;2025 | LLM judges act as test-time scaling evaluators (reranking, beam search, critique refinement); scored by the downstream gains they produce. | [paper](https://arxiv.org/abs/2504.15253) · [code](https://github.com/SalesforceAIResearch/jetts-benchmark) |
-| **ContextualJudgeBench**<br><sub>🟢 open<br>Salesforce AI Research (AI lab)</sub> | Mar&nbsp;19,&nbsp;2025 | LLM judges compare responses in contextual settings such as RAG and summarization; accuracy of pairwise judgments is scored. | [paper](https://arxiv.org/abs/2503.15620) · [code](https://github.com/SalesforceAIResearch/ContextualJudgeBench) |

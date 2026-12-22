@@ -136,7 +136,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Artificial Analysis Intelligence Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Jan&nbsp;2024 | [site](https://artificialanalysis.ai/) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (78)
+## A code or data link (79)
 
 These are open or partly open, but we have no link to their code or tasks.
 
@@ -153,6 +153,7 @@ These are open or partly open, but we have no link to their code or tasks.
 | **Artificial Analysis Safety Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Dec&nbsp;1,&nbsp;2026 | [site](https://artificialanalysis.ai/methodology/safety-index) | `code` or `data` |
 | **HUMANO**<br><sub>Symbiosis Robotics</sub> | [Robot Manipulation & Control](domains/robotics.md) | Nov&nbsp;30,&nbsp;2026 | [paper](https://arxiv.org/abs/2611.41337) · [site](https://symbiosis-robotics.github.io/HUMANO/) | `code` or `data` |
 | **RecurSciBench**<br><sub>Computer Network Information Center, Chinese Academy of Sciences; Baidu</sub> | [Long-horizon & AI R&D](domains/autonomy.md) | Nov&nbsp;24,&nbsp;2026 | [paper](https://arxiv.org/abs/2611.32508) · [site](https://www.scihorizon.cn/SelfEvolution) | `code` or `data` |
+| **HW-Bench**<br><sub>Arena Physica</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Nov&nbsp;4,&nbsp;2026 | [site](https://hw-bench.com/) | `code` or `data` |
 | **Asset Manager Bench**<br><sub>Turing</sub> | [Finance & Accounting](domains/finance.md) | Nov&nbsp;2026 | [site](https://bench.turing.com/asset-manager/) | `code` or `data` |
 | **Tax Bench (Turing)**<br><sub>Turing</sub> | [Finance & Accounting](domains/finance.md) | Nov&nbsp;2026 | [site](https://bench.turing.com/tax-bench/) | `code` or `data` |
 | **Artificial Analysis Progress Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Oct&nbsp;27,&nbsp;2026 | [site](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5) | `code` or `data` |

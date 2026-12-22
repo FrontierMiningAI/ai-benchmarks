@@ -2,11 +2,11 @@
 
 Understanding images, documents and charts, video, audio and speech.
 
-74 benchmarks (62 open, 5 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
+75 benchmarks (63 open, 5 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (16) · [Video and audio-visual](#video-and-audio-visual) (15) · [Documents, charts and OCR](#documents-charts-and-ocr) (11) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [Audio understanding](#audio-understanding) (7) · [General image understanding](#general-image-understanding) (7) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (3)
+Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (16) · [Video and audio-visual](#video-and-audio-visual) (15) · [Documents, charts and OCR](#documents-charts-and-ocr) (11) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [Audio understanding](#audio-understanding) (7) · [General image understanding](#general-image-understanding) (7) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (4)
 
 ## Spoken dialogue and voice agents
 
@@ -118,6 +118,7 @@ Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-ag
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **VS-Code Bench (ViSual-Code Bench)**<br><sub>🟢 open · 🤖 agent<br>Shanghai Jiao Tong University; Zhongguancun Academy; Ant Group (academia) · 1,373 instances</sub> | Dec&nbsp;21,&nbsp;2026 | Models write code to generate or edit images and videos and make pixel-level predictions; scored with source-benchmark criteria against visual generators and specialist models. | [paper](https://arxiv.org/abs/2612.34255) · [code](https://github.com/Zed-deZ/VS-Code-Bench) · [data](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench) |
 | **Arena-T2I-Hard**<br><sub>🟢 open<br>Arena (arena.ai) (company) · 310</sub> | Jun&nbsp;30,&nbsp;2026 | Text-to-image models render 310 hard real arena prompts; images are scored with a dependency DAG of yes/no questions per prompt. | [paper](https://arxiv.org/abs/2606.31711) · [code](https://github.com/banyuanhao/Arena-T2I-Hard) · [data](https://huggingface.co/datasets/lmarena-ai/Arena-T2I-Hard) |
 | **VIST (Visual Style Transfer Benchmark)**<br><sub>🟢 open<br>Toloka AI (company)</sub> | Dec&nbsp;2025 | Image generators produce images in a reference image's style from prompts; human pairwise A/B annotations compare systems. | [data](https://huggingface.co/datasets/toloka/vist) |
 | **Arena Text-to-Video and Image-to-Video leaderboards** ★<br><sub>🔒 closed<br>LMArena (company)</sub> | Aug&nbsp;6,&nbsp;2025 | Video models answer the same text or image prompt; users vote between anonymous pairs and votes are turned into leaderboard ratings. | [site](https://arena.ai/company/leaderboard-changelog) |

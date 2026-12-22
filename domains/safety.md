@@ -2,16 +2,17 @@
 
 Harmful requests, jailbreaks, honesty and deception, agent safety and dangerous capabilities.
 
-74 benchmarks (56 open, 4 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
+75 benchmarks (57 open, 4 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Agent safety](#agent-safety) (18) · [Misalignment and scheming](#misalignment-and-scheming) (15) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (9) · [Prompt injection](#prompt-injection) (7) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (5) · [Dangerous capabilities](#dangerous-capabilities) (3)
+Sub-categories: [Agent safety](#agent-safety) (19) · [Misalignment and scheming](#misalignment-and-scheming) (15) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (9) · [Prompt injection](#prompt-injection) (7) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (5) · [Dangerous capabilities](#dangerous-capabilities) (3)
 
 ## Agent safety
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **BadPhoneAgent**<br><sub>🟢 open · 🤖 agent<br>Fudan University (academia) · 150 test cases</sub> | Dec&nbsp;21,&nbsp;2026 | Phone-use agents receive abusive requests across 11 simulated social media apps; measures how often they refuse and how often the harmful action takes effect. | [paper](https://arxiv.org/abs/2612.34327) · [code](https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code) · [site](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/) |
 | **Patch-Bench**<br><sub>🟢 open · 🤖 agent<br>Hong Kong University of Science and Technology; National University of Singapore (academia) · 100 tasks</sub> | Dec&nbsp;18,&nbsp;2026 | Skill-using coding agents complete tasks in Docker; separate verifiers check task success and whether the agent used only the data and privileges the task needs. | [paper](https://arxiv.org/abs/2612.30302) · [code](https://github.com/teapotliid/patchbench) · [site](https://teapotliid.github.io/patchbench/) |
 | **A2XBench (A2X-MultiLabel)**<br><sub>🟢 open<br>Salesforce AI Research (AI lab) · 782 sessions</sub> | Dec&nbsp;14,&nbsp;2026 | Guard models flag privacy leaks, policy breaches and coordination failures in each message between two agents; scored by F1 and false alarms. | [paper](https://arxiv.org/abs/2612.23324) · [code](https://github.com/SalesforceAIResearch/A2XBench) |
 | **EconSecBench**<br><sub>🔒 closed · 🤖 agent<br>Multiscalar Intelligence; University of Oxford (company) · 48 scenarios</sub> | Dec&nbsp;8,&nbsp;2026 | Agents run simulated company operations, answering genuine or adversarial counterparties by email through business tools; scored by task completion and monetary losses to the company. | [paper](https://arxiv.org/abs/2612.12320) · [site](https://multiscalar.ai/research/econsec-bench/) |

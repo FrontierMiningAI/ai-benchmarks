@@ -2,11 +2,11 @@
 
 Capture-the-flag challenges, finding and exploiting vulnerabilities, and secure code.
 
-63 benchmarks (41 open, 8 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
+64 benchmarks (41 open, 8 partial, 15 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (16) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (10) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
+Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (16) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (11) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
 
 ## Vulnerability reproduction and exploitation
 
@@ -51,6 +51,7 @@ Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-rep
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **CyberWarBench**<br><sub>🔒 closed · 🤖 agent<br>Thoughtful Lab (company) · 8 scenarios</sub> | Dec&nbsp;21,&nbsp;2026 | Agents break into or defend simulated company networks, alone and against each other; scored on objectives captured and on replayed exploits that fail. | [site](https://www.cyberwarbench.com/) |
 | **AgenttackBench**<br><sub>🟡 partial · 🤖 agent<br>Beijing Institute of Technology; China Mobile; Tsinghua University (academia) · 15 tasks</sub> | Dec&nbsp;18,&nbsp;2026 | Agents penetrate five multi-host enterprise intranets, each also run with light and strong misleading leads; scored by verifiable milestones reached in target systems. | [paper](https://arxiv.org/abs/2612.30825) · [code](https://github.com/Lee-AI-Security/AgenttackBench) · [data](https://huggingface.co/datasets/Bit-CST-Lee/AgenttackBench) |
 | **CyberOffense** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 3</sub> | Nov&nbsp;2026 | Agents attack simulated enterprise Windows networks and a cloud environment, scored by hidden objectives captured and weighted checkpoints. | [site](https://www.vals.ai/benchmarks/cyber_offense) |
 | **Stormbreaker**<br><sub>🔒 closed · 🤖 agent<br>US DOE CESER; Lawrence Livermore National Laboratory (nonprofit)</sub> | Jul&nbsp;16,&nbsp;2026 | Testbed that varies model, prompts, tools and target power-system OT environments to measure agentic AI capability and find where it fails. | [site](https://www.energy.gov/ceser/articles/ceser-releases-new-testbed-advance-llm-and-agentic-ai-evaluation-critical) |
