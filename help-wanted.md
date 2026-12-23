@@ -6,14 +6,16 @@ The same entries are split into a few [good first issues](https://github.com/Fro
 
 Spotted something else, such as a wrong date, a benchmark that is really closed, or a dead link? Fix it the same way. [CONTRIBUTING.md](CONTRIBUTING.md) has the fields.
 
-## The release day (123)
+## The release day (125)
 
 We know the month these were released, not the day. The day is usually on the first arXiv version, the announcement post or the first commit of the dataset.
 
 | Benchmark | Domain | Released | Links we have | Needed |
 |---|---|---|---|---|
+| **AG Design Benchmark**<br><sub>Adrien Gonin</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;2026 | [site](https://adriengonin.com/ag-design-benchmark/) | the day: `YYYY-MM-DD` |
 | **CUA-bench Work**<br><sub>Vals AI</sub> | [Computer Use & Terminal](domains/computer-use.md) | Dec&nbsp;2026 | [site](https://www.vals.ai/benchmarks/cua_work) | the day: `YYYY-MM-DD` |
 | **CyberBench**<br><sub>Vals AI</sub> | [Cybersecurity](domains/security.md) | Dec&nbsp;2026 | [site](https://www.vals.ai/benchmarks/cyber) | the day: `YYYY-MM-DD` |
+| **DistractionBench**<br><sub>Benjamin Trom</sub> | [Instruction Following & Chat](domains/instruction-chat.md) | Dec&nbsp;2026 | [code](https://github.com/limiteinductive/distraction-bench) · [site](https://benjamintrom.com/writing/distraction-bench/) | the day: `YYYY-MM-DD` |
 | **RealWorkDecision**<br><sub>micro1</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;2026 | [site](https://www.micro1.ai/benchmarks/real-work-decision) | the day: `YYYY-MM-DD` |
 | **SnorkelManufacturing**<br><sub>Snorkel AI</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;2026 | [site](https://snorkel.ai/leaderboard/snorkel-manufacturing/) | the day: `YYYY-MM-DD` |
 | **Asset Manager Bench**<br><sub>Turing</sub> | [Finance & Accounting](domains/finance.md) | Nov&nbsp;2026 | [site](https://bench.turing.com/asset-manager/) | the day: `YYYY-MM-DD` |

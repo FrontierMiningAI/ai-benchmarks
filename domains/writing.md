@@ -2,16 +2,17 @@
 
 Long-form and creative writing, emotional intelligence and role-play.
 
-20 benchmarks (18 open, 0 partial, 2 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=writing)
+21 benchmarks (19 open, 0 partial, 2 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=writing)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Emotional intelligence](#emotional-intelligence) (6) · [Creative writing and humor](#creative-writing-and-humor) (5) · [Role-play and persona](#role-play-and-persona) (5) · [General writing and judging](#general-writing-and-judging) (4)
+Sub-categories: [Emotional intelligence](#emotional-intelligence) (7) · [Creative writing and humor](#creative-writing-and-humor) (5) · [Role-play and persona](#role-play-and-persona) (5) · [General writing and judging](#general-writing-and-judging) (4)
 
 ## Emotional intelligence
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **EmoLongBench**<br><sub>🟢 open<br>Shanghai DZP Intelligence Technology (company) · 50 user profiles</sub> | Dec&nbsp;22,&nbsp;2026 | Models support simulated users over sessions of up to 120 turns; empathy, person-centeredness, boundaries and changes in user state are scored. | [paper](https://arxiv.org/abs/2612.36213) · [code](https://github.com/DZP-Intelligence/EmoLongBench) · [site](https://dzp-intelligence.github.io/EmoLongBench/) |
 | **EQ-Bench 4**<br><sub>🟢 open<br>Independent (Sam Paech) (community)</sub> | Jul&nbsp;23,&nbsp;2026 | Multi-turn role-play chats with a simulated persona test active emotional and social intelligence; a three-judge panel compares models pairwise into Elo. | [code](https://github.com/EQ-bench/eqbench4) · [site](https://eqbench.com/) |
 | **AttuneBench**<br><sub>🟢 open<br>Pareto; Thoughtful (company) · 200 conversations</sub> | May&nbsp;20,&nbsp;2026 | Real multi-turn human-model conversations with turn-by-turn emotion annotations; models must infer participants' emotional states and preferred responses. | [paper](https://arxiv.org/abs/2605.21739) · [code](https://github.com/Thoughtful-Lab/attunebench) |
 | **CAREBench**<br><sub>🟢 open<br>Stanford University; The Alan Turing Institute (academia)</sub> | May&nbsp;16,&nbsp;2026 | Real narratives annotated with full appraisal reasoning chains test whether models explain emotions through cognitive appraisals, not just labels. | [paper](https://arxiv.org/abs/2605.17176) · [code](https://github.com/ZhaoyueSun/CAREBench) · [data](https://huggingface.co/datasets/zhaoyuesun/CAREBench) |

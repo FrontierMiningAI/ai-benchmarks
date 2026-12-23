@@ -2,11 +2,11 @@
 
 Analyst and banking work, financial documents and numbers, accounting, tax and insurance.
 
-80 benchmarks (43 open, 17 partial, 20 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=finance)
+81 benchmarks (44 open, 17 partial, 20 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=finance)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) · [Research and advisory agents](#research-and-advisory-agents) (15) · [Filings and document reading](#filings-and-document-reading) (13) · [Financial reasoning and QA](#financial-reasoning-and-qa) (11) · [Accounting and tax](#accounting-and-tax) (9) · [Trading and economic decisions](#trading-and-economic-decisions) (9) · [Insurance and fraud](#insurance-and-fraud) (4) · [Indexes and verifier tests](#indexes-and-verifier-tests) (3)
+Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) · [Research and advisory agents](#research-and-advisory-agents) (15) · [Filings and document reading](#filings-and-document-reading) (13) · [Financial reasoning and QA](#financial-reasoning-and-qa) (11) · [Trading and economic decisions](#trading-and-economic-decisions) (10) · [Accounting and tax](#accounting-and-tax) (9) · [Insurance and fraud](#insurance-and-fraud) (4) · [Indexes and verifier tests](#indexes-and-verifier-tests) (3)
 
 ## Banking, deals and modeling
 
@@ -83,6 +83,21 @@ Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) 
 | **BFF-Bench**<br><sub>🟢 open<br>Kensho (S&P Global) (company) · 160</sub> | Mar&nbsp;7,&nbsp;2025 | Models answer business and finance questions with long-form responses; graded against expert-written answers. | [paper](https://arxiv.org/abs/2503.05061) · [data](https://huggingface.co/datasets/kensho/BFFBench) |
 | **FinanceQA**<br><sub>🟢 open<br>AfterQuery (company)</sub> | Jan&nbsp;30,&nbsp;2025 | Numerical analysis tasks mirroring hedge fund and private equity work, such as adjusted metrics and valuation assumptions; scored by answer accuracy. | [paper](https://arxiv.org/abs/2501.18062) · [data](https://huggingface.co/datasets/AfterQuery/FinanceQA) |
 
+## Trading and economic decisions
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **SortinoStreet**<br><sub>🟢 open · 🤖 agent<br>The University of Hong Kong; Tencent (academia)</sub> | Dec&nbsp;22,&nbsp;2026 | Agents trade stocks, ETFs and options across many days in paper trading or backtests after their release date; scored on return and risk. | [paper](https://arxiv.org/abs/2612.36412) · [code](https://github.com/Lqf-HFNJU/SortinoStreet) |
+| **Hedge-Bench**<br><sub>🟢 open · 🤖 agent<br>Trata (company) · 92</sub> | Jun&nbsp;2,&nbsp;2026 | Agents research frozen information snapshots and forecast resolved market questions; success needs a correct forecast and over 60% research coverage. | [paper](https://arxiv.org/abs/2606.03918) · [code](https://github.com/Trata-Inc/trata-hedge-bench) |
+| **EnterpriseArena**<br><sub>🟢 open · 🤖 agent<br>Georgia Institute of Technology; The Fin AI; Stevens Institute of Technology (academia)</sub> | Mar&nbsp;24,&nbsp;2026 | 132-month CFO simulation of a fintech lender in which agents allocate scarce resources under uncertainty; scored by survival and firm outcomes. | [paper](https://arxiv.org/abs/2603.23638) |
+| **TraderBench**<br><sub>🟡 partial · 🤖 agent<br>Amazon; Stony Brook University; Stanford University (AI lab) · ~50 tasks</sub> | Feb&nbsp;27,&nbsp;2026 | Agent tasks on knowledge retrieval, analysis, options and crypto trading under adversarial market conditions, scored by verifiable outcomes rather than LLM judges. | [paper](https://arxiv.org/abs/2603.00285) · [code](https://github.com/yxc20089/TraderBench) |
+| **AI-Trader**<br><sub>🟢 open · 🤖 agent<br>University of Hong Kong (academia)</sub> | Dec&nbsp;1,&nbsp;2025 | Live trading benchmark across U.S. stocks, China A-shares and crypto in which agents gather information and trade on their own; scored by returns and risk. | [paper](https://arxiv.org/abs/2512.10971) · [code](https://github.com/HKUDS/AI-Trader) · [data](https://huggingface.co/datasets/T1anyu/AI-Trader) |
+| **LiveTradeBench**<br><sub>🟢 open · 🤖 agent<br>University of Illinois Urbana-Champaign (academia)</sub> | Nov&nbsp;5,&nbsp;2025 | LLMs manage portfolios on live U.S. stock and Polymarket data over 50 days; scored by returns and risk-adjusted metrics. | [paper](https://arxiv.org/abs/2511.03628) · [code](https://github.com/ulab-uiuc/live-trade-bench) |
+| **Alpha Arena**<br><sub>🔒 closed · 🤖 agent<br>Nof1 (company)</sub> | Oct&nbsp;17,&nbsp;2025 | Live competition giving frontier models real capital to trade crypto perpetual futures autonomously; models ranked by account value and returns. | [site](https://nof1.ai) |
+| **Agent Market Arena**<br><sub>🟢 open · 🤖 agent<br>The Fin AI (community)</sub> | Oct&nbsp;13,&nbsp;2025 | Lifelong live benchmark in which LLM trading agents trade cryptocurrencies and stocks on real-time data; compared by returns and risk metrics. | [paper](https://arxiv.org/abs/2510.11695) · [code](https://github.com/The-FinAI/Agent_Market_Arena) · [site](https://huggingface.co/spaces/TheFinAI/Agent-Market-Arena) |
+| **StockBench**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University (academia)</sub> | Oct&nbsp;2,&nbsp;2025 | Agents trade stocks for several months using daily prices, fundamentals and news from after model cutoffs; scored by return, drawdown and Sortino ratio. | [paper](https://arxiv.org/abs/2510.02209) · [code](https://github.com/ChenYXxxx/stockbench) · [site](https://stockbench.github.io/) |
+| **EconEvals**<br><sub>🟢 open · 🤖 agent<br>Harvard University (academia)</sub> | Mar&nbsp;24,&nbsp;2025 | Agents learn in context on procurement, scheduling and pricing problems; litmus tests also measure trade-off tendencies, reliability and competency. | [paper](https://arxiv.org/abs/2503.18825) · [code](https://github.com/sara-fish/econ-evals-paper) |
+
 ## Accounting and tax
 
 | Benchmark | Released | What it tests | Links |
@@ -96,20 +111,6 @@ Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) 
 | **TaxCalcBench**<br><sub>🟢 open<br>Column Tax (company)</sub> | Jul&nbsp;22,&nbsp;2025 | Compute U.S. federal personal income tax returns from complete taxpayer information; scored by whether returns are calculated exactly right. | [paper](https://arxiv.org/abs/2507.16126) · [code](https://github.com/column-tax/tax-calc-bench) |
 | **AccountingBench**<br><sub>🔒 closed · 🤖 agent<br>Penrose (company)</sub> | Jul&nbsp;18,&nbsp;2025 | Agents close the monthly books of a real SaaS company over consecutive months, reconciling accounts; judged on the accuracy of the resulting books. | [site](https://accounting.penrose.com) |
 | **FinMaster**<br><sub>🟢 open<br>The Hong Kong Polytechnic University (academia)</sub> | May&nbsp;18,&nbsp;2025 | Full-pipeline accounting, auditing and consulting workflows built on simulated company data; scored by accuracy from basic to multi-step tasks. | [paper](https://arxiv.org/abs/2505.13533) · [code](https://github.com/JiangInsight/Finmaster) · [site](https://jianginsight.github.io/Finmaster_leaderboard/) |
-
-## Trading and economic decisions
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **Hedge-Bench**<br><sub>🟢 open · 🤖 agent<br>Trata (company) · 92</sub> | Jun&nbsp;2,&nbsp;2026 | Agents research frozen information snapshots and forecast resolved market questions; success needs a correct forecast and over 60% research coverage. | [paper](https://arxiv.org/abs/2606.03918) · [code](https://github.com/Trata-Inc/trata-hedge-bench) |
-| **EnterpriseArena**<br><sub>🟢 open · 🤖 agent<br>Georgia Institute of Technology; The Fin AI; Stevens Institute of Technology (academia)</sub> | Mar&nbsp;24,&nbsp;2026 | 132-month CFO simulation of a fintech lender in which agents allocate scarce resources under uncertainty; scored by survival and firm outcomes. | [paper](https://arxiv.org/abs/2603.23638) |
-| **TraderBench**<br><sub>🟡 partial · 🤖 agent<br>Amazon; Stony Brook University; Stanford University (AI lab) · ~50 tasks</sub> | Feb&nbsp;27,&nbsp;2026 | Agent tasks on knowledge retrieval, analysis, options and crypto trading under adversarial market conditions, scored by verifiable outcomes rather than LLM judges. | [paper](https://arxiv.org/abs/2603.00285) · [code](https://github.com/yxc20089/TraderBench) |
-| **AI-Trader**<br><sub>🟢 open · 🤖 agent<br>University of Hong Kong (academia)</sub> | Dec&nbsp;1,&nbsp;2025 | Live trading benchmark across U.S. stocks, China A-shares and crypto in which agents gather information and trade on their own; scored by returns and risk. | [paper](https://arxiv.org/abs/2512.10971) · [code](https://github.com/HKUDS/AI-Trader) · [data](https://huggingface.co/datasets/T1anyu/AI-Trader) |
-| **LiveTradeBench**<br><sub>🟢 open · 🤖 agent<br>University of Illinois Urbana-Champaign (academia)</sub> | Nov&nbsp;5,&nbsp;2025 | LLMs manage portfolios on live U.S. stock and Polymarket data over 50 days; scored by returns and risk-adjusted metrics. | [paper](https://arxiv.org/abs/2511.03628) · [code](https://github.com/ulab-uiuc/live-trade-bench) |
-| **Alpha Arena**<br><sub>🔒 closed · 🤖 agent<br>Nof1 (company)</sub> | Oct&nbsp;17,&nbsp;2025 | Live competition giving frontier models real capital to trade crypto perpetual futures autonomously; models ranked by account value and returns. | [site](https://nof1.ai) |
-| **Agent Market Arena**<br><sub>🟢 open · 🤖 agent<br>The Fin AI (community)</sub> | Oct&nbsp;13,&nbsp;2025 | Lifelong live benchmark in which LLM trading agents trade cryptocurrencies and stocks on real-time data; compared by returns and risk metrics. | [paper](https://arxiv.org/abs/2510.11695) · [code](https://github.com/The-FinAI/Agent_Market_Arena) · [site](https://huggingface.co/spaces/TheFinAI/Agent-Market-Arena) |
-| **StockBench**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University (academia)</sub> | Oct&nbsp;2,&nbsp;2025 | Agents trade stocks for several months using daily prices, fundamentals and news from after model cutoffs; scored by return, drawdown and Sortino ratio. | [paper](https://arxiv.org/abs/2510.02209) · [code](https://github.com/ChenYXxxx/stockbench) · [site](https://stockbench.github.io/) |
-| **EconEvals**<br><sub>🟢 open · 🤖 agent<br>Harvard University (academia)</sub> | Mar&nbsp;24,&nbsp;2025 | Agents learn in context on procurement, scheduling and pricing problems; litmus tests also measure trade-off tendencies, reliability and competency. | [paper](https://arxiv.org/abs/2503.18825) · [code](https://github.com/sara-fish/econ-evals-paper) |
 
 ## Insurance and fraud
 

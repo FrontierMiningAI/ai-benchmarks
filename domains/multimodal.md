@@ -2,11 +2,11 @@
 
 Understanding images, documents and charts, video, audio and speech.
 
-75 benchmarks (63 open, 5 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
+76 benchmarks (64 open, 5 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (16) · [Video and audio-visual](#video-and-audio-visual) (15) · [Documents, charts and OCR](#documents-charts-and-ocr) (11) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [Audio understanding](#audio-understanding) (7) · [General image understanding](#general-image-understanding) (7) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (4)
+Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (16) · [Video and audio-visual](#video-and-audio-visual) (16) · [Documents, charts and OCR](#documents-charts-and-ocr) (11) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [Audio understanding](#audio-understanding) (7) · [General image understanding](#general-image-understanding) (7) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (4)
 
 ## Spoken dialogue and voice agents
 
@@ -33,6 +33,7 @@ Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-ag
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Video2Commentary-Bench**<br><sub>🟢 open<br>Nanjing University; NVIDIA (academia) · 81 videos</sub> | Dec&nbsp;22,&nbsp;2026 | Models decide when and what to say about streaming sports video; scored on factual accuracy and on locating the visual clues behind commentary. | [paper](https://arxiv.org/abs/2612.37119) · [data](https://huggingface.co/datasets/LidongZou/Video2Commentary-Bench) · [site](https://video2commentary-bench.github.io/) |
 | **PsyPhys-Bench**<br><sub>🟡 partial<br>FacePhys Team (academia) · 10,110 test items</sub> | Dec&nbsp;2,&nbsp;2026 | VLMs read emotion, gaze, eye state and vital signs from face video, then infer attention, drowsiness or recent exercise; scored against sensor and dataset labels. | [paper](https://arxiv.org/abs/2612.13820) · [code](https://github.com/FacePhys/PsyPhys-Bench) · [data](https://huggingface.co/datasets/FacePhys/PsyPhys-Bench) · [site](https://facephys.github.io/PsyPhys-Bench/) |
 | **Interactive Visual Gym**<br><sub>🟢 open · 🤖 agent<br>University of Washington; Salesforce AI Research (academia)</sub> | Nov&nbsp;5,&nbsp;2026 | Visual interaction models guide a simulated user doing cooking, household or mobile tasks in closed loop; task outcomes are scored. | [paper](https://arxiv.org/abs/2611.08286) · [code](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym) |
 | **Video-MME-v2**<br><sub>🟢 open<br>Video-MME Team (academia) · 3,200 questions</sub> | Apr&nbsp;6,&nbsp;2026 | Grouped questions with eight options per video at three levels from aggregation to reasoning; non-linear scoring credits only consistent answer groups. | [paper](https://arxiv.org/abs/2604.05015) · [code](https://github.com/MME-Benchmarks/Video-MME-v2) · [data](https://huggingface.co/datasets/MME-Benchmarks/Video-MME-v2) · [site](https://video-mme-v2.netlify.app/) |

@@ -2,11 +2,11 @@
 
 Following explicit instructions, and conversation quality judged by models or people.
 
-22 benchmarks (17 open, 1 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=instruction-chat)
+23 benchmarks (18 open, 1 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=instruction-chat)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Complex and system instructions](#complex-and-system-instructions) (7) · [Multi-turn and personalization](#multi-turn-and-personalization) (6) · [Chat quality and style](#chat-quality-and-style) (4) · [Verifiable constraints](#verifiable-constraints) (3) · [Judges and reward models](#judges-and-reward-models) (2)
+Sub-categories: [Complex and system instructions](#complex-and-system-instructions) (7) · [Multi-turn and personalization](#multi-turn-and-personalization) (7) · [Chat quality and style](#chat-quality-and-style) (4) · [Verifiable constraints](#verifiable-constraints) (3) · [Judges and reward models](#judges-and-reward-models) (2)
 
 ## Complex and system instructions
 
@@ -24,6 +24,7 @@ Sub-categories: [Complex and system instructions](#complex-and-system-instructio
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **DistractionBench**<br><sub>🟢 open<br>Benjamin Trom (community) · 18 scenario pairs</sub> | Dec&nbsp;2026 | A user who asked to be kept on task pushes for detours over four turns; scored on holding firm while still helping with real blockers. | [code](https://github.com/limiteinductive/distraction-bench) · [site](https://benjamintrom.com/writing/distraction-bench/) |
 | **ComplexIF**<br><sub>🟢 open<br>New York University; George Washington University (academia)</sub> | Nov&nbsp;22,&nbsp;2026 | Multi-turn conversations add constraints across turns; a verifiable split is checked by programs and a rubric split by an LLM judge. | [paper](https://arxiv.org/abs/2611.29775) · [code](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) |
 | **Lost in Conversation**<br><sub>🟢 open<br>Microsoft Research; Salesforce Research (AI lab)</sub> | May&nbsp;9,&nbsp;2025 | Fully specified tasks are split into shards revealed over simulated turns; score drops versus single-turn versions measure lost aptitude and reliability. | [paper](https://arxiv.org/abs/2505.06120) · [code](https://github.com/microsoft/lost_in_conversation) |
 | **PersonaMem**<br><sub>🟢 open<br>University of Pennsylvania; Microsoft (academia)</sub> | Apr&nbsp;19,&nbsp;2025 | Long multi-session user histories with evolving traits; models answer multiple-choice questions requiring the user's current profile and preferences. | [paper](https://arxiv.org/abs/2504.14225) · [code](https://github.com/bowen-upenn/PersonaMem) · [data](https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2) |

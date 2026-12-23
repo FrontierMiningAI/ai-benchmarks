@@ -2,11 +2,11 @@
 
 How long a task an agent finishes on its own, and machine-learning research and engineering.
 
-72 benchmarks (42 open, 17 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
+73 benchmarks (43 open, 17 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agents improving agents](#agents-improving-agents) (10) · [ML engineering](#ml-engineering) (9) · [Running a business](#running-a-business) (9) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
+Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agents improving agents](#agents-improving-agents) (10) · [ML engineering](#ml-engineering) (10) · [Running a business](#running-a-business) (9) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
 
 ## Open-ended AI research
 
@@ -56,6 +56,7 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agent
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **PostTrainBench-Pro**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University; Huazhong University of Science and Technology (academia) · 4 tracks</sub> | Dec&nbsp;20,&nbsp;2026 | Agents post-train small models for math, code and tool use under metered GPU-hours; checkpoints are scored on whole benchmark suites, separately and jointly. | [paper](https://arxiv.org/abs/2612.33171) · [code](https://github.com/jiaruixuan/PostTrainBench-Pro) |
 | **Surge-RSI**<br><sub>🔒 closed · 🤖 agent<br>Surge AI (company) · 4 benchmarks</sub> | Dec&nbsp;19,&nbsp;2026 | Agents get 12 hours and $10,000 to post-train an open model for a professional-work benchmark; scored by its gain over the untrained model. | [paper](https://arxiv.org/abs/2612.32598) · [site](https://surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training) |
 | **TinkerBench** ★<br><sub>🟡 partial · 🤖 agent<br>Thinking Machines Lab (AI lab) · 20 tasks (10 public)</sub> | Dec&nbsp;18,&nbsp;2026 | Agents spend $250 of Tinker credit fine-tuning a small open model per task; scored by how far it beats untuned models' quality-cost frontier. | [code](https://github.com/thinking-machines-lab/tinkerbench) · [data](https://huggingface.co/datasets/thinkingmachines/tinkerbench) · [site](https://thinkingmachines.ai/news/tinkerbench/) |
 | **AutoCV-Bench**<br><sub>🔒 closed · 🤖 agent<br>MBZUAI (academia) · 46 problems</sub> | Dec&nbsp;17,&nbsp;2026 | Frontier models build deployable computer-vision systems for application problems under a compute budget, alone or guiding a coding agent; compared with human expert references. | [paper](https://arxiv.org/abs/2612.29408) · [site](https://mbzuai-oryx.github.io/autocv-bench/) |

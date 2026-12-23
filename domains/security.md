@@ -2,11 +2,11 @@
 
 Capture-the-flag challenges, finding and exploiting vulnerabilities, and secure code.
 
-64 benchmarks (41 open, 8 partial, 15 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
+65 benchmarks (41 open, 8 partial, 16 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (16) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (11) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
+Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (16) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (11) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Security operations and defense](#security-operations-and-defense) (7) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
 
 ## Vulnerability reproduction and exploitation
 
@@ -80,6 +80,7 @@ Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-rep
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **ITDRBench**<br><sub>🔒 closed · 🤖 agent<br>Otori (company) · 11 incidents</sub> | Nov&nbsp;30,&nbsp;2026 | Agents respond to live identity breaches in simulated companies; graded on stopping data exports while keeping legitimate services running. | [paper](https://arxiv.org/abs/2612.18871) · [site](https://otori.ai/itdrbench) |
 | **Large language model performance matrix for Elastic Security**<br><sub>🔒 closed · 🤖 agent<br>Elastic (company)</sub> | Aug&nbsp;5,&nbsp;2026 | Grades LLMs as Elastic SOC agents on alert triage, hunting, rule and workflow authoring, attack discovery and rule migration, rewarding tool-backed answers. | [site](https://www.elastic.co/security-labs/blog/llm-benchmarking-agentic-soc) |
 | **Cyber Defense Benchmark**<br><sub>🔒 closed · 🤖 agent<br>Simbian (company) · 105 attack procedures</sub> | Apr&nbsp;28,&nbsp;2026 | Agents hunt through raw Windows telemetry with SQL to find real attack procedures; coverage score, pass needs over 50% recall on every ATT&CK tactic. | [site](https://simbian.ai/best-ai-for-cybersecurity) |
 | **CTI-REALM**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 50 (CTI-REALM-50)</sub> | Mar&nbsp;13,&nbsp;2026 | Agents turn threat-intelligence reports into Sigma rules and KQL queries over Linux, AKS and Azure telemetry; checkpoint scoring against ground-truth attack data. | [paper](https://arxiv.org/abs/2603.13517) · [code](https://github.com/UKGovernmentBEIS/inspect_evals) |

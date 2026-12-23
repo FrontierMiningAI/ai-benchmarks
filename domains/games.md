@@ -2,16 +2,17 @@
 
 Games, business simulations and text worlds.
 
-35 benchmarks (25 open, 3 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+36 benchmarks (25 open, 3 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (14) · [Board and card games](#board-and-card-games) (5) · [Building and management simulations](#building-and-management-simulations) (5) · [Puzzles](#puzzles) (4) · [Text games](#text-games) (4) · [Minecraft](#minecraft) (3)
+Sub-categories: [Video games](#video-games) (15) · [Board and card games](#board-and-card-games) (5) · [Building and management simulations](#building-and-management-simulations) (5) · [Puzzles](#puzzles) (4) · [Text games](#text-games) (4) · [Minecraft](#minecraft) (3)
 
 ## Video games
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **SillyBench**<br><sub>🔒 closed · 🤖 agent<br>SillyBench (community)</sub> | Dec&nbsp;21,&nbsp;2026 | Models captain and bowl a simulated ten-over cricket match against a human batter; ranked by Elo adjusted for target and conditions. | [site](https://sillybench.com/) |
 | **FactorioBench**<br><sub>🟢 open · 🤖 agent<br>Olam Labs (company) · 41 tasks</sub> | Dec&nbsp;14,&nbsp;2026 | Agents repair and build factories in Factorio worlds through ordinary Linux computer use; a replay of the saved game grades each world pass or fail. | [code](https://github.com/olamlabs/factorio-bench) · [data](https://huggingface.co/datasets/olamlabs/factorio-bench) · [site](https://olamlabs.ai/research/factorio-bench) |
 | **GameStation**<br><sub>🟢 open · 🤖 agent<br>University of Science and Technology of China; Ant Group (academia) · 130 tasks</sub> | Dec&nbsp;2,&nbsp;2026 | Multimodal agents play nine modern PC games from screenshots over hundreds of steps; an evaluator scores native task completion and milestone-based 0–100 progress. | [paper](https://arxiv.org/abs/2612.05164) · [code](https://github.com/xrose3159/GameStation) · [site](https://xrose3159.github.io/GameStation/) |
 | **SpeedrunBench**<br><sub>🟢 open · 🤖 agent<br>Patronus AI; University of Washington; Institute of Science Tokyo (company) · 9 games</sub> | Oct&nbsp;6,&nbsp;2026 | Agents try to finish games as fast as possible; completion times are compared with best-known human speedrun records. | [paper](https://arxiv.org/abs/2610.08076) · [code](https://github.com/patronus-ai/speedrun_bench) · [data](https://huggingface.co/datasets/PatronusAI/speedrunbench) |
