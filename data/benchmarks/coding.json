@@ -2949,5 +2949,53 @@
     "paper": "https://arxiv.org/abs/2612.25624",
     "code": "https://github.com/COOLPKU/SpaghettiCodeBench",
     "data": "https://huggingface.co/datasets/COOLPKU/SpaghettiCodeBench"
+  },
+  {
+    "name": "FrontierCode 2.0",
+    "domain": "coding",
+    "category": "Repository issues and features",
+    "date": "2026-10-27",
+    "org": "Cognition",
+    "maker": "company",
+    "description": "Agents make larger changes to real open-source repositories, including security and performance work; tests and stricter rubrics judge whether maintainers would merge them.",
+    "size": "132 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": true,
+    "agentic": true,
+    "site": "https://cognition.com/blog/frontier-code-2.0"
+  },
+  {
+    "name": "CloudOpsBench",
+    "domain": "coding",
+    "category": "DevOps and terminal work",
+    "date": "2026-10-29",
+    "org": "Vera Platforms",
+    "maker": "company",
+    "description": "Agents carry out AWS operations tickets, from migrations to repairs, on an emulator; code grades the final environment state, action safety and cost.",
+    "size": "45 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.35297",
+    "site": "https://cloudopsbench.ai",
+    "code": "https://github.com/CloudOpsBench/CloudOpsBench"
+  },
+  {
+    "name": "PartGround-Bench",
+    "domain": "coding",
+    "category": "Building apps, sites and programs",
+    "date": "2026-12-21",
+    "org": "Beihang University; Shanghai AI Laboratory; Fudan University",
+    "maker": "academia",
+    "description": "Vision-language models write code that rebuilds 3D objects from images and part lists; scored on shape, parts, materials and spatial relations.",
+    "size": "1,195 objects",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.33941",
+    "code": "https://github.com/MarjordCpz/PartGround"
   }
 ]

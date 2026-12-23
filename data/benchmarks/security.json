@@ -970,5 +970,21 @@
     "featured": false,
     "agentic": true,
     "site": "https://www.cyberwarbench.com/"
+  },
+  {
+    "name": "ITDRBench",
+    "domain": "security",
+    "category": "Security operations and defense",
+    "date": "2026-11-30",
+    "org": "Otori",
+    "maker": "company",
+    "description": "Agents respond to live identity breaches in simulated companies; graded on stopping data exports while keeping legitimate services running.",
+    "size": "11 incidents",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.18871",
+    "site": "https://otori.ai/itdrbench"
   }
 ]

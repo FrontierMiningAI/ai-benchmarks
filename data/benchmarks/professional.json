@@ -1618,5 +1618,53 @@
     "paper": "https://arxiv.org/abs/2612.35130",
     "site": "https://metaeda-bench.com/",
     "code": "https://github.com/hahnyuan/MetaEDA-Bench"
+  },
+  {
+    "name": "AA-InboxBench",
+    "domain": "professional",
+    "category": "Workplace and office agents",
+    "date": "2026-12-21",
+    "org": "Artificial Analysis",
+    "maker": "company",
+    "description": "An agent handles a busy person's email, chat, texts and voicemail for ten simulated minutes; a scenario counts only when all three runs pass.",
+    "size": "15 scenarios",
+    "access": "closed",
+    "status": "released",
+    "featured": true,
+    "agentic": true,
+    "site": "https://artificialanalysis.ai/evaluations/aa-inboxbench"
+  },
+  {
+    "name": "DeskEval-Slides",
+    "domain": "professional",
+    "category": "Documents, spreadsheets and data",
+    "date": "2026-12-18",
+    "org": "Tencent",
+    "maker": "ai-lab",
+    "description": "Agents turn office requests and source files into full slide decks; scored on structure, content reliability and visual quality after a rendering check.",
+    "size": "192 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.31455",
+    "site": "https://workbuddybench.com/deskeval-slides.html",
+    "code": "https://github.com/Tencent/workbuddy-bench/tree/deskeval/slides",
+    "data": "https://huggingface.co/datasets/tencent/workbuddy-bench/blob/main/wb-bench-slides-v1.0.tar.gz"
+  },
+  {
+    "name": "AG Design Benchmark",
+    "domain": "professional",
+    "category": "Industry and public sector",
+    "date": "2026-12",
+    "org": "Adrien Gonin",
+    "maker": "community",
+    "description": "Product design tickets from real client work, from interface layouts to audits and finished screens; blind AI judges and the author score each result.",
+    "size": "44 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://adriengonin.com/ag-design-benchmark/"
   }
 ]

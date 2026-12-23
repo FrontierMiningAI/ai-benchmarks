@@ -292,5 +292,22 @@
     "status": "released",
     "agentic": false,
     "code": "https://github.com/lechmazur/writing"
+  },
+  {
+    "name": "EmoLongBench",
+    "domain": "writing",
+    "category": "Emotional intelligence",
+    "date": "2026-12-22",
+    "org": "Shanghai DZP Intelligence Technology",
+    "maker": "company",
+    "description": "Models support simulated users over sessions of up to 120 turns; empathy, person-centeredness, boundaries and changes in user state are scored.",
+    "size": "50 user profiles",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.36213",
+    "site": "https://dzp-intelligence.github.io/EmoLongBench/",
+    "code": "https://github.com/DZP-Intelligence/EmoLongBench"
   }
 ]

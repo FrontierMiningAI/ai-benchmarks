@@ -1127,5 +1127,21 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.32598",
     "site": "https://surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training"
+  },
+  {
+    "name": "PostTrainBench-Pro",
+    "domain": "autonomy",
+    "category": "ML engineering",
+    "date": "2026-12-20",
+    "org": "Tsinghua University; Huazhong University of Science and Technology",
+    "maker": "academia",
+    "description": "Agents post-train small models for math, code and tool use under metered GPU-hours; checkpoints are scored on whole benchmark suites, separately and jointly.",
+    "size": "4 tracks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.33171",
+    "code": "https://github.com/jiaruixuan/PostTrainBench-Pro"
   }
 ]

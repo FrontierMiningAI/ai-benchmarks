@@ -697,5 +697,40 @@
     "site": "https://zgca-hmi-lab.github.io/DRIBench/",
     "code": "https://github.com/ZGCA-HMI-Lab/DRIBench",
     "data": "https://huggingface.co/datasets/CapyPig/DRIData"
+  },
+  {
+    "name": "RUA-Arena",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-12-22",
+    "org": "The Hong Kong Polytechnic University",
+    "maker": "academia",
+    "description": "Self-improving robot agents practice, are frozen, then face new scenes, objects, rules, instructions and robot bodies; scored by success on unseen conditions.",
+    "size": "539 instances",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.37516",
+    "site": "https://xwzhang221.github.io/RUA-Arena/",
+    "code": "https://github.com/xwzhang221/RUA-Arena",
+    "data": "https://huggingface.co/datasets/XingwuZhang/RUA-Arena-Assets"
+  },
+  {
+    "name": "RDUA-Bench",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-12-18",
+    "org": "Tsinghua University; Peking University",
+    "maker": "academia",
+    "description": "Agents design a modular robot arm and its control policy for each simulated workspace; scored on task success, actuation effort and efficiency.",
+    "size": "100 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.30328",
+    "site": "https://rdu-agent.github.io",
+    "code": "https://github.com/MobileLLM/RDUA"
   }
 ]

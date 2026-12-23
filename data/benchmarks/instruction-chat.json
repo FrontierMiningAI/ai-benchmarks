@@ -334,5 +334,21 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.30125"
+  },
+  {
+    "name": "DistractionBench",
+    "domain": "instruction-chat",
+    "category": "Multi-turn and personalization",
+    "date": "2026-12",
+    "org": "Benjamin Trom",
+    "maker": "community",
+    "description": "A user who asked to be kept on task pushes for detours over four turns; scored on holding firm while still helping with real blockers.",
+    "size": "18 scenario pairs",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "site": "https://benjamintrom.com/writing/distraction-bench/",
+    "code": "https://github.com/limiteinductive/distraction-bench"
   }
 ]
