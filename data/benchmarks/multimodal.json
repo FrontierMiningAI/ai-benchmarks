@@ -1207,5 +1207,22 @@
     "paper": "https://arxiv.org/abs/2612.34255",
     "code": "https://github.com/Zed-deZ/VS-Code-Bench",
     "data": "https://huggingface.co/datasets/galaxyKr/VS-Code-Bench"
+  },
+  {
+    "name": "Video2Commentary-Bench",
+    "domain": "multimodal",
+    "category": "Video and audio-visual",
+    "date": "2026-12-22",
+    "org": "Nanjing University; NVIDIA",
+    "maker": "academia",
+    "description": "Models decide when and what to say about streaming sports video; scored on factual accuracy and on locating the visual clues behind commentary.",
+    "size": "81 videos",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.37119",
+    "site": "https://video2commentary-bench.github.io/",
+    "data": "https://huggingface.co/datasets/LidongZou/Video2Commentary-Bench"
   }
 ]

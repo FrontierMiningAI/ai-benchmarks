@@ -1224,5 +1224,20 @@
     "paper": "https://arxiv.org/abs/2311.11944",
     "code": "https://github.com/patronus-ai/financebench",
     "data": "https://huggingface.co/datasets/PatronusAI/financebench"
+  },
+  {
+    "name": "SortinoStreet",
+    "domain": "finance",
+    "category": "Trading and economic decisions",
+    "date": "2026-12-22",
+    "org": "The University of Hong Kong; Tencent",
+    "maker": "academia",
+    "description": "Agents trade stocks, ETFs and options across many days in paper trading or backtests after their release date; scored on return and risk.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.36412",
+    "code": "https://github.com/Lqf-HFNJU/SortinoStreet"
   }
 ]
