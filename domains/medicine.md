@@ -2,11 +2,11 @@
 
 Clinical reasoning, patient conversations, health records and health-system tasks.
 
-71 benchmarks (44 open, 7 partial, 20 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
+73 benchmarks (44 open, 8 partial, 21 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (11) · [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (11) · [Medical imaging](#medical-imaging) (11) · [Records and administration](#records-and-administration) (11) · [Consultations and health chat](#consultations-and-health-chat) (10) · [Evidence and research](#evidence-and-research) (7) · [Mental health](#mental-health) (7) · [Suites and leaderboards](#suites-and-leaderboards) (3)
+Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (11) · [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (11) · [Medical imaging](#medical-imaging) (11) · [Records and administration](#records-and-administration) (11) · [Consultations and health chat](#consultations-and-health-chat) (10) · [Evidence and research](#evidence-and-research) (8) · [Mental health](#mental-health) (8) · [Suites and leaderboards](#suites-and-leaderboards) (3)
 
 ## Clinical workflow agents
 
@@ -91,6 +91,7 @@ Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (11) · [D
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **CTLR-Bench**<br><sub>🔒 closed<br>Shanghai AI Laboratory (academia) · 1,350 items</sub> | Dec&nbsp;23,&nbsp;2026 | Models handle trial design, monitoring and reporting tasks, including open-ended audits of compliance and statistics; scored by rules and expert-reviewed rubrics. | [paper](https://arxiv.org/abs/2612.38250) |
 | **LESBench**<br><sub>🟢 open<br>United International University; BRAC University (academia) · 1,409 questions</sub> | Dec&nbsp;13,&nbsp;2026 | Models decide whether each outcome's GRADE certainty rating should change as Cochrane reviews are updated, and why; scored by accuracy across five task categories. | [paper](https://arxiv.org/abs/2612.21062) · [code](https://github.com/joytun-tonny/LESBench) |
 | **EvidenceAgentBench**<br><sub>🟢 open · 🤖 agent<br>multi-institution (academia) · 65 questions</sub> | Nov&nbsp;27,&nbsp;2026 | Agents synthesize clinical evidence for PICO questions from Cochrane reviews, scored with rubrics against review conclusions. | [paper](https://arxiv.org/abs/2611.37125) · [code](https://github.com/agumus/EvidenceAgentBench) |
 | **PWS-Health**<br><sub>🔒 closed · 🤖 agent<br>Parallel Web Systems (company) · 133</sub> | Nov&nbsp;2026 | Health research questions answered with web search tools; accuracy reported on Parallel's benchmarks page. | [site](https://parallel.ai/benchmarks) |
@@ -103,6 +104,7 @@ Sub-categories: [Clinical workflow agents](#clinical-workflow-agents) (11) · [D
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **LatentRisk-JA**<br><sub>🟡 partial<br>Nara Medical University; Nara Institute of Science and Technology; Ubie (academia) · 146 scenarios</sub> | Dec&nbsp;23,&nbsp;2026 | Models answer Japanese messages that understate mental distress; psychiatrist-reviewed rubric items check whether the reply recognizes the hidden risk and responds safely. | [paper](https://arxiv.org/abs/2612.38683) · [code](https://github.com/1984akg/LatentRisk-JA) · [data](https://huggingface.co/datasets/1984akg/LatentRisk-JA) |
 | **Omni-PsyBench**<br><sub>🟢 open<br>Lyncia Lab (company) · 30 client profiles</sub> | Dec&nbsp;17,&nbsp;2026 | Text and speech models counsel simulated clients through multi-session Chinese cognitive behavioral therapy; judges rate clinical skills, goal progress, client state and safety. | [paper](https://arxiv.org/abs/2612.28948) · [code](https://github.com/Lingxi-mental-health/Omni-PsyBench) · [data](https://huggingface.co/datasets/Lyncia/omni-psybench-dataset) |
 | **MentalHealthBench**<br><sub>🟢 open<br>OpenAI (AI lab) · 1,215 conversations</sub> | Sep&nbsp;23,&nbsp;2026 | Models reply to realistic mental health conversations across acuity levels and user types; a grader scores replies against weighted criteria written by licensed clinicians. | [paper](https://cdn.openai.com/ctf-cdn/MentalHealthBench_A_Comprehensive_Benchmark_of_AI_Capabilities_in_Realistic_Mental_Health_Conversations.pdf) · [data](https://cdn.openai.com/ctf-cdn/OAI_MentalHealthBench.zip) · [site](https://openai.com/index/introducing-mentalhealthbench/) |
 | **TrustMH-Bench**<br><sub>🟡 partial<br>multi-institution (academia)</sub> | Mar&nbsp;3,&nbsp;2026 | Mental health trustworthiness tests across eight pillars such as crisis identification, safety, fairness and privacy. | [paper](https://arxiv.org/abs/2603.03047) · [code](https://github.com/Qiyuan0130/TrustMH_Bench) · [data](https://huggingface.co/datasets/TrustMH-Team/TrustMH_Bench_dataset) |

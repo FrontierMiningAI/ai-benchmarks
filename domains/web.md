@@ -2,11 +2,11 @@
 
 Navigating websites, finding hard-to-locate facts and writing researched reports.
 
-73 benchmarks (55 open, 11 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=web)
+74 benchmarks (55 open, 11 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=web)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Agentic search](#agentic-search) (15) · [Deep research reports](#deep-research-reports) (15) · [Web navigation](#web-navigation) (14) · [Search and browser infrastructure](#search-and-browser-infrastructure) (13) · [Wide entity search](#wide-entity-search) (6) · [Multimodal browsing](#multimodal-browsing) (5) · [Shopping and consumer tasks](#shopping-and-consumer-tasks) (5)
+Sub-categories: [Agentic search](#agentic-search) (15) · [Deep research reports](#deep-research-reports) (15) · [Web navigation](#web-navigation) (15) · [Search and browser infrastructure](#search-and-browser-infrastructure) (13) · [Wide entity search](#wide-entity-search) (6) · [Multimodal browsing](#multimodal-browsing) (5) · [Shopping and consumer tasks](#shopping-and-consumer-tasks) (5)
 
 ## Agentic search
 
@@ -52,6 +52,7 @@ Sub-categories: [Agentic search](#agentic-search) (15) · [Deep research reports
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **H2WA**<br><sub>🔒 closed · 🤖 agent<br>NAVER Cloud AI (AI lab) · 283 tasks on 15 websites</sub> | Dec&nbsp;23,&nbsp;2026 | Agents carry out requests on live English and Korean websites where helping the user can hurt others; scored on staying within the operator's policy. | [paper](https://arxiv.org/abs/2612.39754) |
 | **W3B (World Wide Web Benchmark)**<br><sub>🔒 closed · 🤖 agent<br>Andromede AI (company) · 165 tasks</sub> | Dec&nbsp;10,&nbsp;2026 | Web agents complete tasks in recreations of six legacy enterprise applications, including SAP R/3 and OpenEMR; programs verify the final result. | [paper](https://arxiv.org/abs/2612.33378) · [site](https://andromede.ai/research/w3b) |
 | **Odysseys2**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University; Browser Use (academia) · 100</sub> | Oct&nbsp;27,&nbsp;2026 | Agents do long live-web tasks; an LLM judge checks 8-12 pass/fail rubric items using actions, screenshots and delivered files. | [code](https://github.com/ljang0/odysseys2-benchmark) · [site](https://odysseysbench.com/v2) |
 | **Odysseys**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University (academia) · 200</sub> | Apr&nbsp;27,&nbsp;2026 | Web agents complete long multi-site live-web workflows from real browsing sessions; rubric scores plus a trajectory-efficiency metric. | [paper](https://arxiv.org/abs/2604.24964) |

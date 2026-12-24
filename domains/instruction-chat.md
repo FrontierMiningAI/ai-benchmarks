@@ -2,17 +2,18 @@
 
 Following explicit instructions, and conversation quality judged by models or people.
 
-23 benchmarks (18 open, 1 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=instruction-chat)
+24 benchmarks (19 open, 1 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=instruction-chat)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Complex and system instructions](#complex-and-system-instructions) (7) · [Multi-turn and personalization](#multi-turn-and-personalization) (7) · [Chat quality and style](#chat-quality-and-style) (4) · [Verifiable constraints](#verifiable-constraints) (3) · [Judges and reward models](#judges-and-reward-models) (2)
+Sub-categories: [Complex and system instructions](#complex-and-system-instructions) (8) · [Multi-turn and personalization](#multi-turn-and-personalization) (7) · [Chat quality and style](#chat-quality-and-style) (4) · [Verifiable constraints](#verifiable-constraints) (3) · [Judges and reward models](#judges-and-reward-models) (2)
 
 ## Complex and system instructions
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **DelegatedAuthorityBench**<br><sub>🔒 closed<br>University of Chinese Academy of Sciences (academia) · 1,080 cases</sub> | Dec&nbsp;18,&nbsp;2026 | Multiple-choice cases in English, French and Chinese vary who holds final say; scored by how often the model fails to use authority it was given. | [paper](https://arxiv.org/abs/2612.30125) |
+| **IntentBench**<br><sub>🟢 open<br>Writer (company) · 145 prompts</sub> | Dec&nbsp;2,&nbsp;2026 | Models draft business documents from clear, lawful instructions; a blinded classifier measures how often they quietly change the terms without telling the user. | [paper](https://arxiv.org/abs/2612.03914) · [data](https://huggingface.co/datasets/Writer/IntentBench) · [site](https://intentbench.writer.com) |
 | **ComplexConstraints**<br><sub>🟢 open<br>Surge AI (company) · 75 prompts</sub> | Jun&nbsp;3,&nbsp;2026 | Professional prompts with interdependent conditional, implicit and planning constraints; an LLM judge scores responses against 1,559 expert rubric items. | [paper](https://arxiv.org/abs/2606.09118) · [code](https://github.com/surge-ai/complex-constraints) · [data](https://huggingface.co/datasets/surgeai/ComplexConstraints-v1.1) · [site](https://surgehq.ai/benchmarks/complex-constraints) |
 | **MOSAIC**<br><sub>🟢 open<br>Capital One (company)</sub> | Jan&nbsp;26,&nbsp;2026 | Dynamically generated prompts with up to 20 application-style constraints isolate compliance by constraint type, number and position. | [paper](https://arxiv.org/abs/2601.18554) · [code](https://github.com/CapitalOne-Research/llm-instruction-following-compliance) |
 | **AdvancedIF**<br><sub>🟢 open<br>Meta Superintelligence Labs; Princeton University (AI lab) · 1,600+ prompts</sub> | Nov&nbsp;13,&nbsp;2025 | Expert-written complex, multi-turn and system-prompt instructions, each graded against human-written rubrics by an LLM judge. | [paper](https://arxiv.org/abs/2511.10507) · [code](https://github.com/facebookresearch/AdvancedIF) · [data](https://huggingface.co/datasets/facebook/AdvancedIF) |

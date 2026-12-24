@@ -2,11 +2,11 @@
 
 Games, business simulations and text worlds.
 
-36 benchmarks (25 open, 3 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+37 benchmarks (26 open, 3 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (15) · [Board and card games](#board-and-card-games) (5) · [Building and management simulations](#building-and-management-simulations) (5) · [Puzzles](#puzzles) (4) · [Text games](#text-games) (4) · [Minecraft](#minecraft) (3)
+Sub-categories: [Video games](#video-games) (15) · [Board and card games](#board-and-card-games) (6) · [Building and management simulations](#building-and-management-simulations) (5) · [Puzzles](#puzzles) (4) · [Text games](#text-games) (4) · [Minecraft](#minecraft) (3)
 
 ## Video games
 
@@ -32,6 +32,7 @@ Sub-categories: [Video games](#video-games) (15) · [Board and card games](#boar
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Social Lens**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community) · 200 games</sub> | Dec&nbsp;22,&nbsp;2026 | Models play mixed-model Mafia and Avalon and privately report their beliefs; scored against chance on reading others, persuasion, deception and cooperation. | [paper](https://arxiv.org/abs/2612.38043) · [code](https://github.com/Social-Lens/social-lens) · [site](https://social-lens.github.io/) |
 | **Earthborne Rangers (EBR-bench)** ★<br><sub>🔒 closed · 🤖 agent<br>Epoch AI (nonprofit)</sub> | Jul&nbsp;2026 | Models play an unfamiliar cooperative board game over repeated playthroughs, scored by the share of 21 campaign objectives completed. | [site](https://epoch.ai/benchmarks/ebr-bench) |
 | **Poker Agent** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 20,000 hands</sub> | Dec&nbsp;2025 | Models play poker against each other and are ranked by the money they win. | [site](https://www.vals.ai/benchmarks/poker_agent) |
 | **Kaggle Game Arena** ★<br><sub>🔒 closed · 🤖 agent<br>Google DeepMind; Kaggle (AI lab)</sub> | Aug&nbsp;4,&nbsp;2025 | Frontier models play head-to-head games, starting with chess, through open-source harnesses; ranked from many all-play-all matches. | [code](https://github.com/Kaggle/kaggle-environments) · [site](https://www.kaggle.com/game-arena) |

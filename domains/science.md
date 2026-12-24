@@ -2,11 +2,11 @@
 
 Physics, chemistry, biology and engineering problems, lab work and scientific discovery.
 
-99 benchmarks (72 open, 14 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
+100 benchmarks (73 open, 14 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (26) · [Scientific discovery](#scientific-discovery) (20) · [Chemistry and materials](#chemistry-and-materials) (16) · [Physics](#physics) (15) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (6) · [Earth and space science](#earth-and-space-science) (5) · [Literature and research coding](#literature-and-research-coding) (4)
+Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (26) · [Scientific discovery](#scientific-discovery) (20) · [Chemistry and materials](#chemistry-and-materials) (16) · [Physics](#physics) (15) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (7) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Earth and space science](#earth-and-space-science) (5) · [Literature and research coding](#literature-and-research-coding) (4)
 
 ## Biology and life sciences
 
@@ -105,6 +105,18 @@ Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (26) · 
 | **PhysReason**<br><sub>🟢 open<br>Xi'an Jiaotong University (academia) · 1,200 problems</sub> | Feb&nbsp;17,&nbsp;2025 | Physics problems needing long multi-theorem reasoning chains, graded on final answers and step-level solution correctness. | [paper](https://arxiv.org/abs/2502.12054) · [code](https://github.com/dxzxy12138/PhysReason) · [data](https://huggingface.co/datasets/zhibei1204/PhysReason) |
 | **UGPhysics**<br><sub>🟢 open<br>HKUST (academia) · 5,520 problems</sub> | Feb&nbsp;1,&nbsp;2025 | Undergraduate physics problems in English and Chinese across many subfields, with answers judged by a rule-plus-model answer checker. | [paper](https://arxiv.org/abs/2502.00334) · [code](https://github.com/YangLabHKUST/UGPhysics) · [data](https://huggingface.co/datasets/UGPhysics/ugphysics) |
 
+## Cross-discipline QA and suites
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **ResearchTree**<br><sub>🟢 open<br>Harvard University; Orchestra Research; multi-institution (academia) · 2,065 problems from 40 papers</sub> | Dec&nbsp;23,&nbsp;2026 | Models re-derive theoretical papers split into trees of problems, from single steps to the main result; a judge scores answers against the paper. | [paper](https://arxiv.org/abs/2612.39702) · [code](https://github.com/researchtree-bench/ResearchTree) · [data](https://huggingface.co/datasets/ResearchTree/ResearchTree) · [site](https://researchtree.online) |
+| **COMPOSITE-STEM**<br><sub>🟢 open · 🤖 agent<br>multi-institution (academia) · 70 tasks</sub> | Apr&nbsp;10,&nbsp;2026 | Doctoral-level physics, biology, chemistry and math tasks solved by an agent harness, graded by exact match, rubrics and an LLM jury. | [paper](https://arxiv.org/abs/2604.09836) · [data](https://huggingface.co/datasets/portex/COMPOSITE-STEM) |
+| **SciPredict**<br><sub>🟢 open<br>Scale AI (company) · 405</sub> | Jan&nbsp;15,&nbsp;2026 | Model predicts outcomes of physics, biology and chemistry experiments; scored by accuracy and calibration of its stated confidence. | [paper](https://arxiv.org/abs/2604.10718) · [data](https://huggingface.co/datasets/ScaleAI/SciPredict) · [site](https://labs.scale.com/papers/scipredict) |
+| **SciEvalKit**<br><sub>🟢 open<br>Shanghai AI Laboratory (nonprofit)</sub> | Dec&nbsp;26,&nbsp;2025 | Open-source toolkit bundling expert-curated science benchmarks across disciplines into one evaluation harness for scientific language and multimodal models. | [paper](https://arxiv.org/abs/2512.22334) · [code](https://github.com/InternScience/SciEvalKit) |
+| **FrontierScience** ★<br><sub>🟡 partial<br>OpenAI (AI lab) · 160 public questions</sub> | Dec&nbsp;2025 | Expert-written physics, chemistry and biology problems in an olympiad track with short answers and a research track graded by expert rubrics. | [paper](https://arxiv.org/abs/2601.21165) · [data](https://huggingface.co/datasets/openai/frontierscience) · [site](https://openai.com/index/frontierscience) |
+| **SciHorizon**<br><sub>🔒 closed<br>multi-institution (academia)</sub> | Jan&nbsp;22,&nbsp;2025 | Assesses AI-for-science readiness by scoring scientific datasets and testing LLMs on knowledge, understanding, reasoning and values across many disciplines. | [paper](https://arxiv.org/abs/2503.13503) · [code](https://github.com/CNIC-DSL/scihorizon) · [site](https://www.scihorizon.cn/en) |
+| **GPQA Diamond** ★<br><sub>🟢 open<br>New York University; Cohere; Anthropic (academia) · 198 questions</sub> | Nov&nbsp;20,&nbsp;2023 | Highest-quality GPQA subset where experts agree and most non-experts fail; the split usually reported in model cards. | [paper](https://arxiv.org/abs/2311.12022) · [code](https://github.com/idavidrein/gpqa) · [data](https://huggingface.co/datasets/Idavidrein/gpqa) |
+
 ## Scientific image reasoning
 
 | Benchmark | Released | What it tests | Links |
@@ -116,17 +128,6 @@ Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (26) · 
 | **MatVQA**<br><sub>🟢 open<br>multi-institution (academia)</sub> | May&nbsp;23,&nbsp;2025 | Visual questions on materials microstructures and figures that require reading images rather than text cues. | [paper](https://arxiv.org/abs/2505.18319) · [data](https://huggingface.co/datasets/trqcbf/MatVQA) |
 | **PhyX**<br><sub>🟢 open<br>multi-institution (academia) · 3,000 questions</sub> | May&nbsp;21,&nbsp;2025 | Image-grounded physics reasoning questions across mechanics, electromagnetism, thermodynamics, waves, optics and modern physics, in multiple-choice and open formats. | [paper](https://arxiv.org/abs/2505.15929) · [code](https://github.com/NastyMarcus/PhyX) · [data](https://huggingface.co/datasets/Cloudriver/PhyX) · [site](https://phyx-bench.github.io) |
 | **MicroVQA**<br><sub>🟢 open<br>Stanford University; multi-institution (academia) · 1,042 questions</sub> | Mar&nbsp;17,&nbsp;2025 | Expert-written multiple-choice questions on microscopy images covering expert image understanding, hypothesis generation and experiment proposal. | [paper](https://arxiv.org/abs/2503.13399) · [code](https://github.com/jmhb0/microvqa) · [data](https://huggingface.co/datasets/jmhb/microvqa) |
-
-## Cross-discipline QA and suites
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **COMPOSITE-STEM**<br><sub>🟢 open · 🤖 agent<br>multi-institution (academia) · 70 tasks</sub> | Apr&nbsp;10,&nbsp;2026 | Doctoral-level physics, biology, chemistry and math tasks solved by an agent harness, graded by exact match, rubrics and an LLM jury. | [paper](https://arxiv.org/abs/2604.09836) · [data](https://huggingface.co/datasets/portex/COMPOSITE-STEM) |
-| **SciPredict**<br><sub>🟢 open<br>Scale AI (company) · 405</sub> | Jan&nbsp;15,&nbsp;2026 | Model predicts outcomes of physics, biology and chemistry experiments; scored by accuracy and calibration of its stated confidence. | [paper](https://arxiv.org/abs/2604.10718) · [data](https://huggingface.co/datasets/ScaleAI/SciPredict) · [site](https://labs.scale.com/papers/scipredict) |
-| **SciEvalKit**<br><sub>🟢 open<br>Shanghai AI Laboratory (nonprofit)</sub> | Dec&nbsp;26,&nbsp;2025 | Open-source toolkit bundling expert-curated science benchmarks across disciplines into one evaluation harness for scientific language and multimodal models. | [paper](https://arxiv.org/abs/2512.22334) · [code](https://github.com/InternScience/SciEvalKit) |
-| **FrontierScience** ★<br><sub>🟡 partial<br>OpenAI (AI lab) · 160 public questions</sub> | Dec&nbsp;2025 | Expert-written physics, chemistry and biology problems in an olympiad track with short answers and a research track graded by expert rubrics. | [paper](https://arxiv.org/abs/2601.21165) · [data](https://huggingface.co/datasets/openai/frontierscience) · [site](https://openai.com/index/frontierscience) |
-| **SciHorizon**<br><sub>🔒 closed<br>multi-institution (academia)</sub> | Jan&nbsp;22,&nbsp;2025 | Assesses AI-for-science readiness by scoring scientific datasets and testing LLMs on knowledge, understanding, reasoning and values across many disciplines. | [paper](https://arxiv.org/abs/2503.13503) · [code](https://github.com/CNIC-DSL/scihorizon) · [site](https://www.scihorizon.cn/en) |
-| **GPQA Diamond** ★<br><sub>🟢 open<br>New York University; Cohere; Anthropic (academia) · 198 questions</sub> | Nov&nbsp;20,&nbsp;2023 | Highest-quality GPQA subset where experts agree and most non-experts fail; the split usually reported in model cards. | [paper](https://arxiv.org/abs/2311.12022) · [code](https://github.com/idavidrein/gpqa) · [data](https://huggingface.co/datasets/Idavidrein/gpqa) |
 
 ## Earth and space science
 

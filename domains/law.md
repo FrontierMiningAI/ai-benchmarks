@@ -2,11 +2,11 @@
 
 Legal research, drafting, contracts, litigation and legal reasoning.
 
-40 benchmarks (19 open, 8 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=law)
+41 benchmarks (19 open, 9 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=law)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Legal agents and practice](#legal-agents-and-practice) (10) · [Legal research and citations](#legal-research-and-citations) (8) · [Contracts](#contracts) (6) · [Exams and legal reasoning](#exams-and-legal-reasoning) (5) · [Client advice and consultation](#client-advice-and-consultation) (4) · [Litigation and drafting](#litigation-and-drafting) (4) · [Indexes and product comparisons](#indexes-and-product-comparisons) (3)
+Sub-categories: [Legal agents and practice](#legal-agents-and-practice) (10) · [Legal research and citations](#legal-research-and-citations) (8) · [Contracts](#contracts) (7) · [Exams and legal reasoning](#exams-and-legal-reasoning) (5) · [Client advice and consultation](#client-advice-and-consultation) (4) · [Litigation and drafting](#litigation-and-drafting) (4) · [Indexes and product comparisons](#indexes-and-product-comparisons) (3)
 
 ## Legal agents and practice
 
@@ -40,6 +40,7 @@ Sub-categories: [Legal agents and practice](#legal-agents-and-practice) (10) · 
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **CRRBench**<br><sub>🟡 partial<br>Hangzhou Dianzi University; Alibaba Group (academia) · 25,200 contract-rule pairs</sub> | Dec&nbsp;23,&nbsp;2026 | Models read complete business contracts and decide whether each of 20 review rules flags a risk for the named party; scored against checked labels. | [paper](https://arxiv.org/abs/2612.38322) · [code](https://github.com/TimeOverflow/CRRBench) |
 | **Ivo-micro1 ContractBench**<br><sub>🟡 partial · 🤖 agent<br>micro1; Ivo (company) · 350</sub> | Oct&nbsp;20,&nbsp;2026 | Models redline contracts and answer counterparty markups in Word files across 35 scenarios; graded by three LLM judges. | [code](https://github.com/micro1-research/contract-bench) · [data](https://huggingface.co/datasets/micro1-inc/ContractBench) · [site](https://www.micro1.ai/benchmarks/ivo-micro1-contract-bench) |
 | **Crosby-micro1 RedlineBench**<br><sub>🟢 open · 🤖 agent<br>Crosby; micro1 (company) · 12</sub> | Jun&nbsp;17,&nbsp;2026 | Models negotiate SaaS master service agreements over four redline turns in three scenarios; scored against lawyer rubrics. | [code](https://github.com/crosbylegal/redline-bench) · [data](https://huggingface.co/datasets/crosbylegal/RedlineBench) · [site](https://www.micro1.ai/benchmarks/crosby-micro1-redlinebench) |
 | **Contract Review Benchmark 2026 (LegalOn)**<br><sub>🔒 closed<br>LegalOn (company)</sub> | Jun&nbsp;2026 | Lawyers compare contract reviews by 11 AI systems against 21 review guidelines in 3,282 pairwise judgments; systems ranked by Elo. | [site](https://us-direct.legalontech.com/post/the-contract-review-benchmark-2026) |
