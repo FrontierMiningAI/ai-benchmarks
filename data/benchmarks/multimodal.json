@@ -1224,5 +1224,41 @@
     "paper": "https://arxiv.org/abs/2612.37119",
     "site": "https://video2commentary-bench.github.io/",
     "data": "https://huggingface.co/datasets/LidongZou/Video2Commentary-Bench"
+  },
+  {
+    "name": "Unlimited SVG Bench",
+    "domain": "multimodal",
+    "category": "Image and video generation",
+    "date": "2026-12-15",
+    "org": "Baidu",
+    "maker": "ai-lab",
+    "description": "Models redraw a reference image as SVG code; image-specific yes/no questions and pixel similarity score how faithfully it renders.",
+    "size": "500 images",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.24780",
+    "site": "https://unlimited-svg.github.io",
+    "code": "https://github.com/ernie-research/Unlimited-SVG-Bench",
+    "data": "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench"
+  },
+  {
+    "name": "OmniParseBench",
+    "domain": "multimodal",
+    "category": "Documents, charts and OCR",
+    "date": "2026-10-09",
+    "org": "Datalab",
+    "maker": "company",
+    "description": "Document parsers and vision-language models convert pages in 100 languages to text; model-free pass/fail tests check text, tables and layout.",
+    "size": "57,697 tests on 4,532 pages",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.37952",
+    "site": "https://www.datalab.to/blog/why-we-built-omniparsebench",
+    "code": "https://github.com/datalab-to/omni_parse_bench",
+    "data": "https://huggingface.co/datasets/datalab-to/omni_parse_bench"
   }
 ]

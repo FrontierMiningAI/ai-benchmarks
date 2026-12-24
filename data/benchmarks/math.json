@@ -1220,5 +1220,21 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2103.03874",
     "code": "https://github.com/hendrycks/math"
+  },
+  {
+    "name": "OpenProblemBench: Counterexample (OPB-CE)",
+    "domain": "math",
+    "category": "Research-level problems",
+    "date": "2026-12-23",
+    "org": "University of Science and Technology of China; Chinese Academy of Sciences",
+    "maker": "academia",
+    "description": "Models try to refute open mathematical conjectures by constructing an explicit counterexample with proof; an automated judge checks each blind against the statement.",
+    "size": "186 open conjectures",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.38824",
+    "data": "https://huggingface.co/datasets/ontovira/OpenProblemBench-Counterexample"
   }
 ]

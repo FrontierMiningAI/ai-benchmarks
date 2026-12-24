@@ -545,5 +545,22 @@
     "featured": false,
     "agentic": true,
     "site": "https://sillybench.com/"
+  },
+  {
+    "name": "Social Lens",
+    "domain": "games",
+    "category": "Board and card games",
+    "date": "2026-12-22",
+    "org": "Independent researchers",
+    "maker": "community",
+    "description": "Models play mixed-model Mafia and Avalon and privately report their beliefs; scored against chance on reading others, persuasion, deception and cooperation.",
+    "size": "200 games",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.38043",
+    "site": "https://social-lens.github.io/",
+    "code": "https://github.com/Social-Lens/social-lens"
   }
 ]

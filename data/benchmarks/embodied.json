@@ -554,5 +554,21 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.30357"
+  },
+  {
+    "name": "RoamBench",
+    "domain": "embodied",
+    "category": "Embodied agents and planning",
+    "date": "2026-12-22",
+    "org": "ZYT AI",
+    "maker": "company",
+    "description": "Vision-language models navigate reconstructed real venues to follow routes, find stores, map floors and revisit places; closed-loop checks score each task.",
+    "size": "12 tasks, 90 scenes",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.36406",
+    "site": "https://zyt-aim.github.io/ZYT-RoamBench"
   }
 ]
