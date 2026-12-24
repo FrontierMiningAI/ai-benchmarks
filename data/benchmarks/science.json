@@ -1542,5 +1542,23 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.37106",
     "code": "https://github.com/OpenDFM/CatPaw-public"
+  },
+  {
+    "name": "ResearchTree",
+    "domain": "science",
+    "category": "Cross-discipline QA and suites",
+    "date": "2026-12-23",
+    "org": "Harvard University; Orchestra Research; multi-institution",
+    "maker": "academia",
+    "description": "Models re-derive theoretical papers split into trees of problems, from single steps to the main result; a judge scores answers against the paper.",
+    "size": "2,065 problems from 40 papers",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.39702",
+    "site": "https://researchtree.online",
+    "code": "https://github.com/researchtree-bench/ResearchTree",
+    "data": "https://huggingface.co/datasets/ResearchTree/ResearchTree"
   }
 ]

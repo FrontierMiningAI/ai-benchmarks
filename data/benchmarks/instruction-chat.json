@@ -350,5 +350,22 @@
     "agentic": false,
     "site": "https://benjamintrom.com/writing/distraction-bench/",
     "code": "https://github.com/limiteinductive/distraction-bench"
+  },
+  {
+    "name": "IntentBench",
+    "domain": "instruction-chat",
+    "category": "Complex and system instructions",
+    "date": "2026-12-02",
+    "org": "Writer",
+    "maker": "company",
+    "description": "Models draft business documents from clear, lawful instructions; a blinded classifier measures how often they quietly change the terms without telling the user.",
+    "size": "145 prompts",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.03914",
+    "site": "https://intentbench.writer.com",
+    "data": "https://huggingface.co/datasets/Writer/IntentBench"
   }
 ]

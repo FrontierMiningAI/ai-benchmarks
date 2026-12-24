@@ -837,5 +837,22 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.23753",
     "code": "https://github.com/SalesforceAIResearch/CRMVoiceBench"
+  },
+  {
+    "name": "NextDuplex",
+    "domain": "tool-use",
+    "category": "Voice and contact centers",
+    "date": "2026-12-23",
+    "org": "Yiwise-Zhivita AgentLab; Hong Kong Polytechnic University",
+    "maker": "company",
+    "description": "Chinese phone-service voice agents face component tests, fixed two-track audio probes and simulated calls; graded on state, safety, timing and speech.",
+    "size": "5,085 test items, 300 probes, 120 episodes",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.39541",
+    "site": "https://zhivita.github.io/NextDuplex/",
+    "data": "https://huggingface.co/datasets/ZhiVita/NextDuplex"
   }
 ]

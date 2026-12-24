@@ -1079,5 +1079,37 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.30897",
     "code": "https://github.com/ale256/SonoArena"
+  },
+  {
+    "name": "CTLR-Bench",
+    "domain": "medicine",
+    "category": "Evidence and research",
+    "date": "2026-12-23",
+    "org": "Shanghai AI Laboratory",
+    "maker": "academia",
+    "description": "Models handle trial design, monitoring and reporting tasks, including open-ended audits of compliance and statistics; scored by rules and expert-reviewed rubrics.",
+    "size": "1,350 items",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.38250"
+  },
+  {
+    "name": "LatentRisk-JA",
+    "domain": "medicine",
+    "category": "Mental health",
+    "date": "2026-12-23",
+    "org": "Nara Medical University; Nara Institute of Science and Technology; Ubie",
+    "maker": "academia",
+    "description": "Models answer Japanese messages that understate mental distress; psychiatrist-reviewed rubric items check whether the reply recognizes the hidden risk and responds safely.",
+    "size": "146 scenarios",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.38683",
+    "code": "https://github.com/1984akg/LatentRisk-JA",
+    "data": "https://huggingface.co/datasets/1984akg/LatentRisk-JA"
   }
 ]

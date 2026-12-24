@@ -1150,5 +1150,20 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.33378",
     "site": "https://andromede.ai/research/w3b"
+  },
+  {
+    "name": "H2WA",
+    "domain": "web",
+    "category": "Web navigation",
+    "date": "2026-12-23",
+    "org": "NAVER Cloud AI",
+    "maker": "ai-lab",
+    "description": "Agents carry out requests on live English and Korean websites where helping the user can hurt others; scored on staying within the operator's policy.",
+    "size": "283 tasks on 15 websites",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.39754"
   }
 ]

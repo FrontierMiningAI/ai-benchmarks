@@ -600,5 +600,21 @@
     "agentic": true,
     "site": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
     "data": "https://huggingface.co/datasets/harveyai/legalagentbenchmark-2.0"
+  },
+  {
+    "name": "CRRBench",
+    "domain": "law",
+    "category": "Contracts",
+    "date": "2026-12-23",
+    "org": "Hangzhou Dianzi University; Alibaba Group",
+    "maker": "academia",
+    "description": "Models read complete business contracts and decide whether each of 20 review rules flags a risk for the named party; scored against checked labels.",
+    "size": "25,200 contract-rule pairs",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.38322",
+    "code": "https://github.com/TimeOverflow/CRRBench"
   }
 ]
