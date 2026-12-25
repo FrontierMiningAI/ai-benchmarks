@@ -1111,5 +1111,22 @@
     "paper": "https://arxiv.org/abs/2612.38683",
     "code": "https://github.com/1984akg/LatentRisk-JA",
     "data": "https://huggingface.co/datasets/1984akg/LatentRisk-JA"
+  },
+  {
+    "name": "EdgeCase-EHR",
+    "domain": "medicine",
+    "category": "Diagnosis and clinical reasoning",
+    "date": "2026-12-24",
+    "org": "The Hebrew University of Jerusalem; Allen Institute for AI; Microsoft",
+    "maker": "academia",
+    "description": "From an EHR-style note rebuilt from a published case report, models predict admission-time outcomes and state what is unusual; scored against outcomes and authors' insights.",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.41423",
+    "site": "https://tomhoper.github.io/edgecase-ehr/",
+    "code": "https://github.com/mika-littor/EdgeCase-EHR",
+    "data": "https://huggingface.co/datasets/mikali/EdgeCase-EHR"
   }
 ]

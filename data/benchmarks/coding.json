@@ -776,6 +776,7 @@
     "status": "released",
     "featured": true,
     "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.40054",
     "site": "https://www.vals.ai/benchmarks/code-migration-v1-1"
   },
   {
@@ -3045,5 +3046,22 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.37838"
+  },
+  {
+    "name": "3DGameAgentBench",
+    "domain": "coding",
+    "category": "Building apps, sites and programs",
+    "date": "2026-12-24",
+    "org": "The Chinese University of Hong Kong; multi-institution",
+    "maker": "academia",
+    "description": "Coding agents build browser 3D games over 5 to 11 turns of changing requests; delivered builds are tested on final and still-valid earlier requirements.",
+    "size": "65 games, 529 requests",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.41291",
+    "site": "https://3dgameagentbench.github.io/",
+    "code": "https://github.com/suyoumo/3DGameAgentBench"
   }
 ]

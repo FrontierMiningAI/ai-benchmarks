@@ -794,5 +794,23 @@
     "agentic": false,
     "site": "https://benchmarkheaven.com/jev-models",
     "code": "https://github.com/fstandhartinger/jevbench"
+  },
+  {
+    "name": "MurdokuBench",
+    "domain": "reasoning",
+    "category": "Logic and puzzles",
+    "date": "2026-12-24",
+    "org": "Georgia Institute of Technology",
+    "maker": "academia",
+    "description": "Agents solve Murdoku logic puzzles from a floor-plan screenshot or text, placing every person and naming the culprit; scored by exact solve rate.",
+    "size": "1,060 puzzles",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.41301",
+    "site": "https://everywheresafety.github.io/murdoku/",
+    "code": "https://github.com/cliff003/murdoku-bench",
+    "data": "https://huggingface.co/datasets/EverywhereSafety/murdoku-bench"
   }
 ]

@@ -562,5 +562,20 @@
     "paper": "https://arxiv.org/abs/2612.38043",
     "site": "https://social-lens.github.io/",
     "code": "https://github.com/Social-Lens/social-lens"
+  },
+  {
+    "name": "FM-Bench",
+    "domain": "games",
+    "category": "Building and management simulations",
+    "date": "2026-08-19",
+    "org": "AnalogyAI",
+    "maker": "company",
+    "description": "An agent manages a football club for 20 in-game years through 26 tools, alone or against other models; a deterministic engine gives one final score.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2608.18423",
+    "code": "https://github.com/Analogy-AI/fm-bench"
   }
 ]

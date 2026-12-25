@@ -1143,5 +1143,38 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.33171",
     "code": "https://github.com/jiaruixuan/PostTrainBench-Pro"
+  },
+  {
+    "name": "RSIBench (harness self-improvement)",
+    "domain": "autonomy",
+    "category": "Agents improving agents",
+    "date": "2026-12-24",
+    "org": "University of Waterloo; University of British Columbia",
+    "maker": "academia",
+    "description": "Agents revise their own Pi harness over rounds from task trajectories, weights fixed; scored by the final harness's score gain on held-out tasks.",
+    "size": "100 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.41450",
+    "site": "https://rsigym.org/",
+    "code": "https://github.com/AgentExams/RSIBench"
+  },
+  {
+    "name": "CoffeeBench",
+    "domain": "autonomy",
+    "category": "Running a business",
+    "date": "2026-06-15",
+    "org": "Sakana AI; KPMG AZSA",
+    "maker": "ai-lab",
+    "description": "An LLM coding agent runs a roaster in a six-firm simulated coffee supply chain for 90 days; scored by net income, with a KPI-pressure track.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2606.16613",
+    "site": "https://pub.sakana.ai/coffeebench/",
+    "code": "https://github.com/SakanaAI/CoffeeBench"
   }
 ]
