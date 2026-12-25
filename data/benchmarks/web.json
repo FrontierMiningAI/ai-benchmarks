@@ -1165,5 +1165,21 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.39754"
+  },
+  {
+    "name": "EvolvingResearch",
+    "domain": "web",
+    "category": "Deep research reports",
+    "date": "2026-12-24",
+    "org": "Zhejiang University; Ant Group",
+    "maker": "academia",
+    "description": "Deep research agents rewrite reports as a user's requirements change over turns; each report is scored on continuing and new requirements and scope compliance.",
+    "size": "150 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.41016",
+    "code": "https://github.com/zjukg/EvolvingResearch"
   }
 ]

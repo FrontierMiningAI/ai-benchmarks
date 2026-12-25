@@ -1560,5 +1560,23 @@
     "site": "https://researchtree.online",
     "code": "https://github.com/researchtree-bench/ResearchTree",
     "data": "https://huggingface.co/datasets/ResearchTree/ResearchTree"
+  },
+  {
+    "name": "DogmaBench",
+    "domain": "science",
+    "category": "Biology and life sciences",
+    "date": "2026-12-24",
+    "org": "North Carolina State University; Shanghai Artificial Intelligence Laboratory",
+    "maker": "academia",
+    "description": "Agents run long biomolecular research tasks from published wet-lab experiments on DNA, RNA and protein in offline containers; verifiers check accuracy on held-out perturbations.",
+    "size": "46 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.40388",
+    "site": "https://dogmabench.com/",
+    "code": "https://github.com/SEEK-Bio/DogmaBench",
+    "data": "https://huggingface.co/datasets/SEEK-Bio/DogmaBench"
   }
 ]
