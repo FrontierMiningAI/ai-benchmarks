@@ -2,11 +2,11 @@
 
 Expert questions, abstract reasoning, logic, puzzles and forecasting.
 
-51 benchmarks (35 open, 10 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
+52 benchmarks (36 open, 10 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (12) · [Forecasting](#forecasting) (11) · [Expert knowledge exams](#expert-knowledge-exams) (10) · [Logic and puzzles](#logic-and-puzzles) (9) · [Judging and argument evaluation](#judging-and-argument-evaluation) (5) · [Abstract reasoning](#abstract-reasoning) (4)
+Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (12) · [Forecasting](#forecasting) (11) · [Expert knowledge exams](#expert-knowledge-exams) (10) · [Logic and puzzles](#logic-and-puzzles) (10) · [Judging and argument evaluation](#judging-and-argument-evaluation) (5) · [Abstract reasoning](#abstract-reasoning) (4)
 
 ## General and commonsense reasoning
 
@@ -60,6 +60,7 @@ Sub-categories: [General and commonsense reasoning](#general-and-commonsense-rea
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **MurdokuBench**<br><sub>🟢 open · 🤖 agent<br>Georgia Institute of Technology (academia) · 1,060 puzzles</sub> | Dec&nbsp;24,&nbsp;2026 | Agents solve Murdoku logic puzzles from a floor-plan screenshot or text, placing every person and naming the culprit; scored by exact solve rate. | [paper](https://arxiv.org/abs/2612.41301) · [code](https://github.com/cliff003/murdoku-bench) · [data](https://huggingface.co/datasets/EverywhereSafety/murdoku-bench) · [site](https://everywheresafety.github.io/murdoku/) |
 | **Pencil Puzzle Bench**<br><sub>🟢 open<br>Approximate Labs (company) · 300 puzzles</sub> | Mar&nbsp;2,&nbsp;2026 | Pencil puzzles of 20 varieties solved single-shot or with iterative checking, every board state verifiable against the rules; solve rate. | [paper](https://arxiv.org/abs/2603.02119) · [data](https://huggingface.co/datasets/bluecoconut/pencil-puzzle-bench) |
 | **HardcoreLogic**<br><sub>🟢 open<br>Fudan University; University of Southern California; Huawei (academia) · 5,000+ puzzles</sub> | Oct&nbsp;14,&nbsp;2025 | Non-canonical, long-tail variants of ten logic puzzle games that punish memorized solution patterns; accuracy. | [paper](https://arxiv.org/abs/2510.12563) · [data](https://huggingface.co/datasets/xhWu-fd/HardcoreLogic) |
 | **R-ConstraintBench**<br><sub>🔒 closed<br>Labelbox (company)</sub> | Aug&nbsp;21,&nbsp;2025 | Models solve generated resource-constrained scheduling problems of rising difficulty; outputs checked for feasibility against all constraints. | [paper](https://arxiv.org/abs/2508.15204) · [site](https://labelbox.com/leaderboards/constraint-bench/) |

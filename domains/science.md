@@ -2,16 +2,17 @@
 
 Physics, chemistry, biology and engineering problems, lab work and scientific discovery.
 
-100 benchmarks (73 open, 14 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
+101 benchmarks (74 open, 14 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (26) · [Scientific discovery](#scientific-discovery) (20) · [Chemistry and materials](#chemistry-and-materials) (16) · [Physics](#physics) (15) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (7) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Earth and space science](#earth-and-space-science) (5) · [Literature and research coding](#literature-and-research-coding) (4)
+Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (27) · [Scientific discovery](#scientific-discovery) (20) · [Chemistry and materials](#chemistry-and-materials) (16) · [Physics](#physics) (15) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (7) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Earth and space science](#earth-and-space-science) (5) · [Literature and research coding](#literature-and-research-coding) (4)
 
 ## Biology and life sciences
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **DogmaBench**<br><sub>🟢 open · 🤖 agent<br>North Carolina State University; Shanghai Artificial Intelligence Laboratory (academia) · 46 tasks</sub> | Dec&nbsp;24,&nbsp;2026 | Agents run long biomolecular research tasks from published wet-lab experiments on DNA, RNA and protein in offline containers; verifiers check accuracy on held-out perturbations. | [paper](https://arxiv.org/abs/2612.40388) · [code](https://github.com/SEEK-Bio/DogmaBench) · [data](https://huggingface.co/datasets/SEEK-Bio/DogmaBench) · [site](https://dogmabench.com/) |
 | **OligoBench**<br><sub>🟢 open<br>Collage Bio; Snorkel AI (company) · 4 datasets</sub> | Dec&nbsp;22,&nbsp;2026 | Models write feature functions for antisense and siRNA design from sequence and target transcript; scored by gains in a fixed activity predictor. | [paper](https://arxiv.org/abs/2612.36282) · [code](https://github.com/CollageBio/OligoBench) |
 | **ImmunoGraphBench**<br><sub>🟢 open<br>Chinese University of Hong Kong; Xiamen University; University of Science and Technology of China (academia) · 70,000 questions</sub> | Dec&nbsp;21,&nbsp;2026 | Biomedical knowledge-graph questions whose answer depends on the experimental context of each relation; accuracy is compared with context present, swapped or removed. | [paper](https://arxiv.org/abs/2612.34946) · [data](https://huggingface.co/datasets/ImmunoGraph-Bench/ImmunoGraphBench2027) |
 | **LiveGeneBench**<br><sub>🟢 open · 🤖 agent<br>Beijing Academy of Artificial Intelligence (nonprofit) · 71 tasks</sub> | Dec&nbsp;21,&nbsp;2026 | Agents limited to pre-2022 knowledge rank causal genes and variants that later studies confirmed; scored on ranking and rubric-checked mechanisms. | [paper](https://arxiv.org/abs/2612.34691) · [code](https://github.com/ShuqiLu/LiveGeneBench) · [data](https://huggingface.co/datasets/shuqi/LiveGeneBench) · [site](https://shuqilu.github.io/LiveGeneBench/) |
