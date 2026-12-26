@@ -1257,5 +1257,21 @@
     "site": "https://agentmoneybench.com",
     "code": "https://github.com/BlockRunAI/agent-money-bench",
     "data": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench"
+  },
+  {
+    "name": "FinAudit-Benchmark",
+    "domain": "finance",
+    "category": "Filings and document reading",
+    "date": "2026-12-24",
+    "org": "Robert Tolan",
+    "maker": "community",
+    "description": "Agents answer questions on pinned SEC filings where footnotes, restatements or missing evidence change the answer; wrong answers given without abstaining count as silent failures.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://finaudit.roberttolan.com",
+    "code": "https://github.com/robertmtolan/FinAudit-Benchmark",
+    "data": "https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark"
   }
 ]

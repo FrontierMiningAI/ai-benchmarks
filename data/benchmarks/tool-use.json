@@ -870,5 +870,40 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.34938",
     "code": "https://github.com/zhngstl/halbench"
+  },
+  {
+    "name": "MultiVerse",
+    "domain": "tool-use",
+    "category": "Function calling",
+    "date": "2026-11-27",
+    "org": "Google DeepMind",
+    "maker": "ai-lab",
+    "description": "Agents complete delegated tasks across 35 simulated services with 809 tools, asking a simulated user for missing details; state checks and LLM judges score success.",
+    "size": "796 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.37957",
+    "site": "https://multiverse-benchmark.com",
+    "code": "https://github.com/google-deepmind/MultiVerse",
+    "data": "https://huggingface.co/datasets/google/MultiVerse"
+  },
+  {
+    "name": "CRM-Agent-Bench",
+    "domain": "tool-use",
+    "category": "Enterprise workflows and APIs",
+    "date": "2026-10-23",
+    "org": "Salesforce",
+    "maker": "ai-lab",
+    "description": "Agents handle multi-turn CRM requests from a simulated user in nine business domains; a task passes only if all checks on actions and state hold.",
+    "size": "555 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2610.32004",
+    "site": "https://crm-agent-bench.github.io/",
+    "code": "https://github.com/salesforce-misc/crm-agent-bench"
   }
 ]

@@ -812,5 +812,23 @@
     "site": "https://everywheresafety.github.io/murdoku/",
     "code": "https://github.com/cliff003/murdoku-bench",
     "data": "https://huggingface.co/datasets/EverywhereSafety/murdoku-bench"
+  },
+  {
+    "name": "WC2026-Agents",
+    "domain": "reasoning",
+    "category": "Forecasting",
+    "date": "2026-07-20",
+    "org": "University of Memphis",
+    "maker": "academia",
+    "description": "Models with web search forecast and place bets on the 104 matches of the 2026 World Cup; calibration and returns are scored against bookmaker odds.",
+    "size": "104 matches",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2607.17765",
+    "site": "https://graphuofm.github.io/FIFA2026LLM/",
+    "code": "https://github.com/graphuofm/FIFA2026LLM",
+    "data": "https://huggingface.co/datasets/dingjiacheng/wc2026-agents"
   }
 ]

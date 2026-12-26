@@ -732,5 +732,22 @@
     "paper": "https://arxiv.org/abs/2612.30328",
     "site": "https://rdu-agent.github.io",
     "code": "https://github.com/MobileLLM/RDUA"
+  },
+  {
+    "name": "WEDex",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-12-24",
+    "org": "WorldEngine AI",
+    "maker": "company",
+    "description": "Frontier models steer a real two-armed robot with five-fingered hands through tool calls on everyday tasks; human judges score each trial against step rubrics.",
+    "size": "33 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.40532",
+    "site": "https://worldengine.ai/wedex/",
+    "code": "https://github.com/worldEngineDev/WEDex-Harness"
   }
 ]
