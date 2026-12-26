@@ -1277,5 +1277,21 @@
     "paper": "https://arxiv.org/abs/2612.31361",
     "code": "https://github.com/Pulse-Software-Corp/CaRP",
     "data": "https://huggingface.co/datasets/pulse-ai/CaRP-300"
+  },
+  {
+    "name": "DocLayout-MM-RAG Bench",
+    "domain": "multimodal",
+    "category": "Documents, charts and OCR",
+    "date": "2026-12-23",
+    "org": "Queen's University Belfast",
+    "maker": "academia",
+    "description": "Systems parse layouts, retrieve supporting elements and answer questions over 80 business reports; each stage is scored against element-level evidence links and reference answers.",
+    "size": "1,559 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.38955",
+    "data": "https://doi.org/10.5281/zenodo.25562830"
   }
 ]

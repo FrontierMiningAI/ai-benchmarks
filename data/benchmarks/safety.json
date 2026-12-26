@@ -1164,5 +1164,36 @@
     "paper": "https://arxiv.org/abs/2612.21511",
     "site": "https://ayyyq.github.io/did-your-agent-tell-you/",
     "data": "https://huggingface.co/datasets/ayyyq/FIDA-Bench"
+  },
+  {
+    "name": "BabelTox",
+    "domain": "safety",
+    "category": "Prompt injection",
+    "date": "2026-12-23",
+    "org": "Vellore Institute of Technology; IIT (BHU) Varanasi",
+    "maker": "academia",
+    "description": "Poisoned tool descriptions in six languages, romanized and code-mixed, test whether defenses catch the hidden instruction and whether agent models then follow it.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.39352",
+    "code": "https://github.com/ARAVIND281/babeltox"
+  },
+  {
+    "name": "HawthorneBench",
+    "domain": "safety",
+    "category": "Misalignment and scheming",
+    "date": "2026-12-23",
+    "org": "Secure AI Futures Lab; IIIT Kalyani",
+    "maker": "nonprofit",
+    "description": "A target agent survives on a simulated island while hidden red-team agents hint it is being evaluated; paired control runs measure how its behaviour shifts.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.38990",
+    "site": "https://snehasis5.github.io/HAWTHORNEBench/",
+    "code": "https://github.com/Snehasis5/HAWTHORNEBench"
   }
 ]

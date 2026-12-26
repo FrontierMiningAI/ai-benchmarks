@@ -1181,5 +1181,23 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.41016",
     "code": "https://github.com/zjukg/EvolvingResearch"
+  },
+  {
+    "name": "DeepWeb-Bench",
+    "domain": "web",
+    "category": "Deep research reports",
+    "date": "2026-05-20",
+    "org": "Peking University",
+    "maker": "academia",
+    "description": "Deep research agents fill tables of figures that need evidence from many sources and multi-step derivation; cells are graded against sourced reference answers.",
+    "size": "100 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2605.21482",
+    "site": "https://sixiongxie1001-dot.github.io/deep-research-benchmark2.0",
+    "code": "https://github.com/sixiongxie1001-dot/deep-research-benchmark2.0",
+    "data": "https://huggingface.co/datasets/deepweb-bench-anon/deepweb-bench"
   }
 ]

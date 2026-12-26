@@ -327,5 +327,21 @@
     "featured": false,
     "agentic": false,
     "data": "https://huggingface.co/datasets/ytu-ce-cosmos/CulTURLU-Bench"
+  },
+  {
+    "name": "IndicDetX",
+    "domain": "multilingual",
+    "category": "Agents and broad suites",
+    "date": "2026-12-23",
+    "org": "CobuildX AI",
+    "maker": "company",
+    "description": "Detectors and prompted LLMs flag personal data, secrets, prompt injection, scams, unsafe content and emotion in 12 Indian languages and Indian English, with deployment-style scoring.",
+    "size": "29,535 items",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.38423",
+    "data": "https://huggingface.co/CobuildX-AI"
   }
 ]

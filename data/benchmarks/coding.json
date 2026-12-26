@@ -3063,5 +3063,37 @@
     "paper": "https://arxiv.org/abs/2612.41291",
     "site": "https://3dgameagentbench.github.io/",
     "code": "https://github.com/suyoumo/3DGameAgentBench"
+  },
+  {
+    "name": "EthBench",
+    "domain": "coding",
+    "category": "Repository issues and features",
+    "date": "2026-12-23",
+    "org": "Ethereum Foundation",
+    "maker": "nonprofit",
+    "description": "Coding agents implement custom Ethereum protocol upgrades in five execution and consensus clients; a task counts only if the build and every hidden test pass.",
+    "size": "195 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://ethbench.ai"
+  },
+  {
+    "name": "AgenticDataBench",
+    "domain": "coding",
+    "category": "Data science and SQL",
+    "date": "2026-07-02",
+    "org": "Tsinghua University; Ant Group",
+    "maker": "academia",
+    "description": "Data agents complete data science tasks from 15 domains, including real fintech business cases; answers are checked against ground truth with skill-level breakdowns.",
+    "size": "344 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2607.01647",
+    "site": "https://agenticdatabench.github.io",
+    "code": "https://github.com/AgenticDataBench/AgenticDataBench"
   }
 ]
