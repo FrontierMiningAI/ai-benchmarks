@@ -2,16 +2,17 @@
 
 Vision-language-action models and robot policies, in simulation and on real robots.
 
-45 benchmarks (29 open, 9 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
+46 benchmarks (29 open, 10 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (14) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (8) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Robustness and generalization](#robustness-and-generalization) (5) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3)
+Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (15) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (8) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Robustness and generalization](#robustness-and-generalization) (5) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3)
 
 ## LLM agents controlling robots
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **WEDex**<br><sub>🟡 partial · 🤖 agent<br>WorldEngine AI (company) · 33 tasks</sub> | Dec&nbsp;24,&nbsp;2026 | Frontier models steer a real two-armed robot with five-fingered hands through tool calls on everyday tasks; human judges score each trial against step rubrics. | [paper](https://arxiv.org/abs/2612.40532) · [code](https://github.com/worldEngineDev/WEDex-Harness) · [site](https://worldengine.ai/wedex/) |
 | **RUA-Arena**<br><sub>🟢 open · 🤖 agent<br>The Hong Kong Polytechnic University (academia) · 539 instances</sub> | Dec&nbsp;22,&nbsp;2026 | Self-improving robot agents practice, are frozen, then face new scenes, objects, rules, instructions and robot bodies; scored by success on unseen conditions. | [paper](https://arxiv.org/abs/2612.37516) · [code](https://github.com/xwzhang221/RUA-Arena) · [data](https://huggingface.co/datasets/XingwuZhang/RUA-Arena-Assets) · [site](https://xwzhang221.github.io/RUA-Arena/) |
 | **RoboCha-40 (Embodied Studio)**<br><sub>🟢 open · 🤖 agent<br>Adobe Research; Stanford University (company) · 40 tasks</sub> | Dec&nbsp;20,&nbsp;2026 | Multimodal models control simulated robots through tool calls on reasoning, precision, dynamic and multi-robot tasks; scored by success rate and task score. | [paper](https://arxiv.org/abs/2612.33569) · [code](https://github.com/YS-IMTech/EmbodiedStudio) · [data](https://huggingface.co/datasets/ysmikey/RoboCha-40) · [site](https://ys-imtech.github.io/projects/EmbodiedStudio/) |
 | **RDUA-Bench**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University; Peking University (academia) · 100 tasks</sub> | Dec&nbsp;18,&nbsp;2026 | Agents design a modular robot arm and its control policy for each simulated workspace; scored on task success, actuation effort and efficiency. | [paper](https://arxiv.org/abs/2612.30328) · [code](https://github.com/MobileLLM/RDUA) · [site](https://rdu-agent.github.io) |

@@ -2,11 +2,11 @@
 
 Knowledge, reasoning and conversation beyond English.
 
-21 benchmarks (21 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multilingual)
+22 benchmarks (22 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multilingual)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (6) · [Knowledge exams](#knowledge-exams) (5) · [Agents and broad suites](#agents-and-broad-suites) (4) · [Reasoning, instructions and judging](#reasoning-instructions-and-judging) (4) · [Translation and speech](#translation-and-speech) (2)
+Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (6) · [Agents and broad suites](#agents-and-broad-suites) (5) · [Knowledge exams](#knowledge-exams) (5) · [Reasoning, instructions and judging](#reasoning-instructions-and-judging) (4) · [Translation and speech](#translation-and-speech) (2)
 
 ## Cultural and local knowledge
 
@@ -19,6 +19,16 @@ Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (6
 | **JEEM**<br><sub>🟢 open<br>Toloka AI (company)</sub> | Mar&nbsp;27,&nbsp;2025 | Image captioning and visual question answering on culturally specific images in Jordanian, Emirati, Egyptian and Moroccan Arabic dialects. | [paper](https://arxiv.org/abs/2503.21910) · [data](https://huggingface.co/datasets/toloka/JEEM) |
 | **ECLeKTic**<br><sub>🟢 open<br>Google (AI lab) · 12 languages</sub> | Feb&nbsp;28,&nbsp;2025 | Questions about facts found in only one language's Wikipedia, asked in other languages to test cross-lingual knowledge transfer. | [paper](https://arxiv.org/abs/2502.21228) · [data](https://www.kaggle.com/datasets/googleai/eclektic) |
 
+## Agents and broad suites
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **IndicDetX**<br><sub>🟢 open<br>CobuildX AI (company) · 29,535 items</sub> | Dec&nbsp;23,&nbsp;2026 | Detectors and prompted LLMs flag personal data, secrets, prompt injection, scams, unsafe content and emotion in 12 Indian languages and Indian English, with deployment-style scoring. | [paper](https://arxiv.org/abs/2612.38423) · [data](https://huggingface.co/CobuildX-AI) |
+| **BabelArena**<br><sub>🟢 open · 🤖 agent<br>Alibaba Group; University of Illinois Urbana-Champaign; Northeastern University (AI lab) · 16,146 instances</sub> | Sep&nbsp;20,&nbsp;2026 | Agent tasks from four benchmark families translated with verification into 23 languages, scoring task success per language. | [paper](https://arxiv.org/abs/2609.23490) · [code](https://github.com/QwenLM/BabelArena) · [data](https://huggingface.co/datasets/Qwen/BabelArena) |
+| **PolyWorkBench**<br><sub>🟢 open · 🤖 agent<br>Beijing Jiaotong University; Tencent WeChat AI (academia) · 67 tasks</sub> | Jul&nbsp;7,&nbsp;2026 | Long-horizon workplace agent tasks over multilingual inputs in ten languages, graded by rubrics, tests and an LLM judge. | [paper](https://arxiv.org/abs/2607.06008) · [code](https://github.com/polyworkbench/PolyworkBench) |
+| **SEA-HELM**<br><sub>🟢 open<br>AI Singapore (nonprofit)</sub> | Feb&nbsp;20,&nbsp;2025 | Holistic evaluation of Southeast Asian languages covering NLP tasks, chat, instruction following, linguistics and cultural safety; leaderboard. | [paper](https://arxiv.org/abs/2502.14301) · [code](https://github.com/aisingapore/SEA-HELM) · [site](https://leaderboard.sea-lion.ai/) |
+| **BenchMAX**<br><sub>🟢 open<br>Nanjing University; Shanghai AI Laboratory (academia) · 17 languages</sub> | Feb&nbsp;11,&nbsp;2025 | Human-post-edited multilingual versions of instruction following, code, reasoning, long-context, tool-use and translation tasks in 17 languages. | [paper](https://arxiv.org/abs/2502.07346) · [code](https://github.com/CONE-MT/BenchMAX) · [data](https://huggingface.co/datasets/LLaMAX/BenchMAX_Science) |
+
 ## Knowledge exams
 
 | Benchmark | Released | What it tests | Links |
@@ -28,15 +38,6 @@ Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (6
 | **TUMLU**<br><sub>🟢 open<br>New York University; KAIST; LMU Munich (academia) · 38,139 questions</sub> | Feb&nbsp;16,&nbsp;2025 | Native school-exam questions in nine Turkic languages, several in two scripts; multiple-choice accuracy. | [paper](https://arxiv.org/abs/2502.11020) · [code](https://github.com/ceferisbarov/TUMLU) · [data](https://huggingface.co/datasets/jafarisbarov/TUMLU-mini) |
 | **Global-MMLU** ★<br><sub>🟢 open<br>Cohere For AI (AI lab) · 42 languages</sub> | Dec&nbsp;4,&nbsp;2024 | MMLU translated and post-edited into 42 languages, with questions labeled culturally sensitive or agnostic; accuracy. | [paper](https://arxiv.org/abs/2412.03304) · [data](https://huggingface.co/datasets/CohereLabs/Global-MMLU) |
 | **MILU** ★<br><sub>🟢 open<br>AI4Bharat (academia) · 11 languages</sub> | Nov&nbsp;4,&nbsp;2024 | Multiple-choice questions in 11 Indic languages from regional and national exams across eight domains; accuracy. | [paper](https://arxiv.org/abs/2411.02538) · [code](https://github.com/AI4Bharat/MILU) · [data](https://huggingface.co/datasets/ai4bharat/MILU) |
-
-## Agents and broad suites
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **BabelArena**<br><sub>🟢 open · 🤖 agent<br>Alibaba Group; University of Illinois Urbana-Champaign; Northeastern University (AI lab) · 16,146 instances</sub> | Sep&nbsp;20,&nbsp;2026 | Agent tasks from four benchmark families translated with verification into 23 languages, scoring task success per language. | [paper](https://arxiv.org/abs/2609.23490) · [code](https://github.com/QwenLM/BabelArena) · [data](https://huggingface.co/datasets/Qwen/BabelArena) |
-| **PolyWorkBench**<br><sub>🟢 open · 🤖 agent<br>Beijing Jiaotong University; Tencent WeChat AI (academia) · 67 tasks</sub> | Jul&nbsp;7,&nbsp;2026 | Long-horizon workplace agent tasks over multilingual inputs in ten languages, graded by rubrics, tests and an LLM judge. | [paper](https://arxiv.org/abs/2607.06008) · [code](https://github.com/polyworkbench/PolyworkBench) |
-| **SEA-HELM**<br><sub>🟢 open<br>AI Singapore (nonprofit)</sub> | Feb&nbsp;20,&nbsp;2025 | Holistic evaluation of Southeast Asian languages covering NLP tasks, chat, instruction following, linguistics and cultural safety; leaderboard. | [paper](https://arxiv.org/abs/2502.14301) · [code](https://github.com/aisingapore/SEA-HELM) · [site](https://leaderboard.sea-lion.ai/) |
-| **BenchMAX**<br><sub>🟢 open<br>Nanjing University; Shanghai AI Laboratory (academia) · 17 languages</sub> | Feb&nbsp;11,&nbsp;2025 | Human-post-edited multilingual versions of instruction following, code, reasoning, long-context, tool-use and translation tasks in 17 languages. | [paper](https://arxiv.org/abs/2502.07346) · [code](https://github.com/CONE-MT/BenchMAX) · [data](https://huggingface.co/datasets/LLaMAX/BenchMAX_Science) |
 
 ## Reasoning, instructions and judging
 

@@ -2,11 +2,11 @@
 
 Analyst and banking work, financial documents and numbers, accounting, tax and insurance.
 
-82 benchmarks (44 open, 18 partial, 20 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=finance)
+83 benchmarks (45 open, 18 partial, 20 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=finance)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) · [Research and advisory agents](#research-and-advisory-agents) (15) · [Filings and document reading](#filings-and-document-reading) (13) · [Financial reasoning and QA](#financial-reasoning-and-qa) (11) · [Trading and economic decisions](#trading-and-economic-decisions) (11) · [Accounting and tax](#accounting-and-tax) (9) · [Insurance and fraud](#insurance-and-fraud) (4) · [Indexes and verifier tests](#indexes-and-verifier-tests) (3)
+Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) · [Research and advisory agents](#research-and-advisory-agents) (15) · [Filings and document reading](#filings-and-document-reading) (14) · [Financial reasoning and QA](#financial-reasoning-and-qa) (11) · [Trading and economic decisions](#trading-and-economic-decisions) (11) · [Accounting and tax](#accounting-and-tax) (9) · [Insurance and fraud](#insurance-and-fraud) (4) · [Indexes and verifier tests](#indexes-and-verifier-tests) (3)
 
 ## Banking, deals and modeling
 
@@ -53,6 +53,7 @@ Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) 
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **FinAudit-Benchmark**<br><sub>🟢 open · 🤖 agent<br>Robert Tolan (community)</sub> | Dec&nbsp;24,&nbsp;2026 | Agents answer questions on pinned SEC filings where footnotes, restatements or missing evidence change the answer; wrong answers given without abstaining count as silent failures. | [code](https://github.com/robertmtolan/FinAudit-Benchmark) · [data](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark) · [site](https://finaudit.roberttolan.com) |
 | **ClaimBench** ★<br><sub>🟡 partial<br>Vals AI (company)</sub> | Oct&nbsp;20,&nbsp;2026 | Decide whether a 10-K excerpt supports, contradicts or is unrelated to a given claim; scored by classification accuracy. | [site](https://www.vals.ai/benchmarks/claimbench) |
 | **CortexRetrievalBench**<br><sub>🔒 closed<br>micro1 (company) · 140</sub> | Oct&nbsp;2026 | Retrieval systems rank authoritative financial documents from 29 companies for analyst queries; scored by Success@1. | [site](https://www.micro1.ai/benchmarks/cortex-retrieval-bench) |
 | **FinAuditing**<br><sub>🟢 open<br>The Fin AI (community) · 1,102 instances</sub> | Oct&nbsp;10,&nbsp;2025 | Taxonomy-structured XBRL filings averaging 33k tokens for semantic matching, relation extraction and mathematical consistency checks; scored per subtask. | [paper](https://arxiv.org/abs/2510.08886) · [code](https://github.com/The-FinAI/FinAuditing) |

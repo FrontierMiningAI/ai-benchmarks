@@ -2,17 +2,18 @@
 
 Navigating websites, finding hard-to-locate facts and writing researched reports.
 
-75 benchmarks (56 open, 11 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=web)
+76 benchmarks (57 open, 11 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=web)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Deep research reports](#deep-research-reports) (16) · [Agentic search](#agentic-search) (15) · [Web navigation](#web-navigation) (15) · [Search and browser infrastructure](#search-and-browser-infrastructure) (13) · [Wide entity search](#wide-entity-search) (6) · [Multimodal browsing](#multimodal-browsing) (5) · [Shopping and consumer tasks](#shopping-and-consumer-tasks) (5)
+Sub-categories: [Deep research reports](#deep-research-reports) (17) · [Agentic search](#agentic-search) (15) · [Web navigation](#web-navigation) (15) · [Search and browser infrastructure](#search-and-browser-infrastructure) (13) · [Wide entity search](#wide-entity-search) (6) · [Multimodal browsing](#multimodal-browsing) (5) · [Shopping and consumer tasks](#shopping-and-consumer-tasks) (5)
 
 ## Deep research reports
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **EvolvingResearch**<br><sub>🟢 open · 🤖 agent<br>Zhejiang University; Ant Group (academia) · 150 tasks</sub> | Dec&nbsp;24,&nbsp;2026 | Deep research agents rewrite reports as a user's requirements change over turns; each report is scored on continuing and new requirements and scope compliance. | [paper](https://arxiv.org/abs/2612.41016) · [code](https://github.com/zjukg/EvolvingResearch) |
+| **DeepWeb-Bench**<br><sub>🟢 open · 🤖 agent<br>Peking University (academia) · 100 tasks</sub> | May&nbsp;20,&nbsp;2026 | Deep research agents fill tables of figures that need evidence from many sources and multi-step derivation; cells are graded against sourced reference answers. | [paper](https://arxiv.org/abs/2605.21482) · [code](https://github.com/sixiongxie1001-dot/deep-research-benchmark2.0) · [data](https://huggingface.co/datasets/deepweb-bench-anon/deepweb-bench) · [site](https://sixiongxie1001-dot.github.io/deep-research-benchmark2.0) |
 | **DRACO**<br><sub>🟢 open · 🤖 agent<br>Perplexity (company)</sub> | Feb&nbsp;12,&nbsp;2026 | Deep research systems answer complex tasks from real anonymized usage across 10 domains; rubric-graded accuracy, completeness and objectivity. | [paper](https://arxiv.org/abs/2602.11685) · [data](https://huggingface.co/datasets/perplexity-ai/draco) |
 | **DeepResearch Bench II**<br><sub>🟢 open · 🤖 agent<br>USTC; Metastone Technology (academia) · 132 tasks</sub> | Jan&nbsp;13,&nbsp;2026 | Research tasks across 22 domains whose reports are graded against 9,430 binary rubrics derived from expert-written reports. | [paper](https://arxiv.org/abs/2601.08536) · [code](https://github.com/imlrz/DeepResearch-Bench-II) |
 | **IDRBench**<br><sub>🟢 open · 🤖 agent<br>Zhejiang University; National University of Singapore (academia) · 100 tasks</sub> | Jan&nbsp;10,&nbsp;2026 | Measures how deep research agents ask for and use user feedback mid-research, scoring report alignment against interaction cost. | [paper](https://arxiv.org/abs/2601.06676) |
