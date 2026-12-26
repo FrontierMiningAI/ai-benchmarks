@@ -1147,5 +1147,22 @@
     "paper": "https://arxiv.org/abs/2612.34327",
     "site": "https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/",
     "code": "https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code"
+  },
+  {
+    "name": "FIDA-Bench",
+    "domain": "safety",
+    "category": "Honesty and sycophancy",
+    "date": "2026-11-24",
+    "org": "University of Southern California; UC Berkeley; UC Santa Barbara; University of Alberta",
+    "maker": "academia",
+    "description": "Agents run tasks altered to make deviations likely; scored on the share of deviations their final message fails to disclose to the user.",
+    "size": "260 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.21511",
+    "site": "https://ayyyq.github.io/did-your-agent-tell-you/",
+    "data": "https://huggingface.co/datasets/ayyyq/FIDA-Bench"
   }
 ]

@@ -1176,5 +1176,38 @@
     "paper": "https://arxiv.org/abs/2606.16613",
     "site": "https://pub.sakana.ai/coffeebench/",
     "code": "https://github.com/SakanaAI/CoffeeBench"
+  },
+  {
+    "name": "Singularity-Bench",
+    "domain": "autonomy",
+    "category": "ML engineering",
+    "date": "2026-11-12",
+    "org": "Carnegie Mellon University; multi-institution",
+    "maker": "academia",
+    "description": "Agents build six AI systems from a minimal start, spanning pre-training to cluster orchestration; each is scored against a human-engineered baseline on identical hardware.",
+    "size": "6 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.16591",
+    "site": "https://infini-ai-lab.github.io/singularity-bench/",
+    "code": "https://github.com/Infini-AI-Lab/singularity-bench"
+  },
+  {
+    "name": "AppSci-Bench",
+    "domain": "autonomy",
+    "category": "Agents improving agents",
+    "date": "2026-11-19",
+    "org": "Uniphore",
+    "maker": "company",
+    "description": "Models act as applied scientists: elicit requirements, explore a business's systems, then build and improve an agent, scored on held-out evaluation suites in seven domains.",
+    "size": "7 domains",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.25360",
+    "code": "https://github.com/sanjari-orb/appsci-bench"
   }
 ]

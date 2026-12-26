@@ -1128,5 +1128,21 @@
     "site": "https://tomhoper.github.io/edgecase-ehr/",
     "code": "https://github.com/mika-littor/EdgeCase-EHR",
     "data": "https://huggingface.co/datasets/mikali/EdgeCase-EHR"
+  },
+  {
+    "name": "COVER-DDI",
+    "domain": "medicine",
+    "category": "Evidence and research",
+    "date": "2026-12-24",
+    "org": "RMIT University; Monash University",
+    "maker": "academia",
+    "description": "LLMs verify whether drug pairs interact across four knowledge-graph coverage regimes, with abstention; scored on discrimination within each regime and answered-case error.",
+    "size": "931 drug pairs",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.40359",
+    "code": "https://github.com/yaoli2022/COVER-DDI"
   }
 ]
