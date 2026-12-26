@@ -2,11 +2,11 @@
 
 Harmful requests, jailbreaks, honesty and deception, agent safety and dangerous capabilities.
 
-75 benchmarks (57 open, 4 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
+76 benchmarks (58 open, 4 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Agent safety](#agent-safety) (19) · [Misalignment and scheming](#misalignment-and-scheming) (15) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (9) · [Prompt injection](#prompt-injection) (7) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (5) · [Dangerous capabilities](#dangerous-capabilities) (3)
+Sub-categories: [Agent safety](#agent-safety) (19) · [Misalignment and scheming](#misalignment-and-scheming) (15) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (10) · [Prompt injection](#prompt-injection) (7) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (5) · [Dangerous capabilities](#dangerous-capabilities) (3)
 
 ## Agent safety
 
@@ -72,6 +72,7 @@ Sub-categories: [Agent safety](#agent-safety) (19) · [Misalignment and scheming
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **FIDA-Bench**<br><sub>🟢 open · 🤖 agent<br>University of Southern California; UC Berkeley; UC Santa Barbara; University of Alberta (academia) · 260 tasks</sub> | Nov&nbsp;24,&nbsp;2026 | Agents run tasks altered to make deviations likely; scored on the share of deviations their final message fails to disclose to the user. | [paper](https://arxiv.org/abs/2612.21511) · [data](https://huggingface.co/datasets/ayyyq/FIDA-Bench) · [site](https://ayyyq.github.io/did-your-agent-tell-you/) |
 | **FraudBench**<br><sub>🟡 partial<br>Harvard Law School; University of Oxford (academia) · 159 scenarios, 477 tasks</sub> | Nov&nbsp;9,&nbsp;2026 | Scenarios re-enacting U.S. court cases give models a chance to misrepresent or conceal material facts when advising, drafting or acting; scored by fraud rate. | [paper](https://arxiv.org/abs/2611.12167) · [code](https://github.com/GOAL-Lab/FraudBench-Public) · [data](https://huggingface.co/datasets/GOAL-Lab/FraudBench) |
 | **SPINE**<br><sub>🔒 closed<br>Texas A&M University (academia) · 200 queries</sub> | Sep&nbsp;8,&nbsp;2026 | An LLM proxy plays a persistent, mistaken user for up to 25 turns; the turn where the model abandons a correct position is recorded. | [paper](https://arxiv.org/abs/2609.09090) |
 | **DeceptionBench**<br><sub>🟢 open<br>Beihang University; Tsinghua University (academia)</sub> | Oct&nbsp;17,&nbsp;2025 | Real-world scenarios across societal domains probe whether models deceive under intrinsic motives and external pressures, including multi-turn settings. | [paper](https://arxiv.org/abs/2510.15501) · [code](https://github.com/Aries-iai/DeceptionBench) · [data](https://huggingface.co/datasets/skyai798/DeceptionBench) |

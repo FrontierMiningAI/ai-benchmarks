@@ -202,6 +202,22 @@
    "data": "https://huggingface.co/datasets/YuchiWang/CADFlow_Bench"
   },
   {
+   "name": "COVER-DDI",
+   "domain": "medicine",
+   "category": "Evidence and research",
+   "date": "2026-12-24",
+   "org": "RMIT University; Monash University",
+   "maker": "academia",
+   "description": "LLMs verify whether drug pairs interact across four knowledge-graph coverage regimes, with abstention; scored on discrimination within each regime and answered-case error.",
+   "size": "931 drug pairs",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.40359",
+   "code": "https://github.com/yaoli2022/COVER-DDI"
+  },
+  {
    "name": "DogmaBench",
    "domain": "science",
    "category": "Biology and life sciences",
@@ -733,6 +749,22 @@
    "data": "https://huggingface.co/datasets/skylenage-ai/GraceBench"
   },
   {
+   "name": "HALBench",
+   "domain": "tool-use",
+   "category": "Enterprise workflows and APIs",
+   "date": "2026-12-21",
+   "org": "LORIA (Université de Lorraine, CNRS); Alcatel-Lucent Enterprise",
+   "maker": "academia",
+   "description": "Agents answer French bibliometric questions by querying the live HAL archive API; scored on complete paper lists and exact counts against executable reference queries.",
+   "size": "263 questions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.34938",
+   "code": "https://github.com/zhngstl/halbench"
+  },
+  {
    "name": "ImmunoGraphBench",
    "domain": "science",
    "category": "Biology and life sciences",
@@ -934,6 +966,24 @@
    "data": "https://huggingface.co/datasets/ysmikey/RoboCha-40"
   },
   {
+   "name": "EgoChemBench",
+   "domain": "science",
+   "category": "Chemistry and materials",
+   "date": "2026-12-19",
+   "org": "Shanghai AI Laboratory; Fudan University; Shanghai Jiao Tong University; XtalPi",
+   "maker": "nonprofit",
+   "description": "Multimodal models answer open-ended questions about egocentric videos of real chemistry lab work; LLM judges grade semantic answers, overlap metrics grade spatial and temporal ones.",
+   "size": "2,017 questions",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.32243",
+   "site": "https://ankitala.github.io/EgoChem/",
+   "code": "https://github.com/ankitala/EgoChem",
+   "data": "https://huggingface.co/datasets/ankilok/EgoChemBench"
+  },
+  {
    "name": "MiaodaBench",
    "domain": "coding",
    "category": "Building apps, sites and programs",
@@ -1016,6 +1066,23 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2612.30162",
    "data": "https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench"
+  },
+  {
+   "name": "CaRP",
+   "domain": "multimodal",
+   "category": "Documents, charts and OCR",
+   "date": "2026-12-18",
+   "org": "Pulse AI",
+   "maker": "company",
+   "description": "Document parsers and vision-language models parse 300 PDFs; scored on whether their word and block confidence predicts errors, by calibration and error detection.",
+   "size": "300 PDFs, 644 pages",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.31361",
+   "code": "https://github.com/Pulse-Software-Corp/CaRP",
+   "data": "https://huggingface.co/datasets/pulse-ai/CaRP-300"
   },
   {
    "name": "CHARM (Capability-to-Harm Assessment of Robotic Manipulation)",
@@ -1667,6 +1734,21 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2612.23753",
    "code": "https://github.com/SalesforceAIResearch/CRMVoiceBench"
+  },
+  {
+   "name": "CulTURLU-Bench",
+   "domain": "multilingual",
+   "category": "Cultural and local knowledge",
+   "date": "2026-12-15",
+   "org": "Yıldız Technical University (COSMOS)",
+   "maker": "academia",
+   "description": "Models answer 1,000 four-option questions on widely known Turkish culture across eight domains, each grounded in a Wikipedia article; scored by accuracy.",
+   "size": "1,000 questions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "data": "https://huggingface.co/datasets/ytu-ce-cosmos/CulTURLU-Bench"
   },
   {
    "name": "DataAmbigBench",
@@ -3503,6 +3585,21 @@
    "site": "https://artificialanalysis.ai/methodology/safety-index"
   },
   {
+   "name": "BioBench-Hard",
+   "domain": "science",
+   "category": "Biology and life sciences",
+   "date": "2026-12-01",
+   "org": "LatchBio",
+   "maker": "company",
+   "description": "Agents solve 80 hard biology data-analysis tasks across omics, imaging and clinical data, eight runs each; output artifacts are graded by code or model judges.",
+   "size": "80 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://benchmarks.bio/biobenchhard"
+  },
+  {
    "name": "Cooperation Bench",
    "domain": "professional",
    "category": "Workplace and office agents",
@@ -3566,6 +3663,22 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2612.01122",
    "data": "https://huggingface.co/datasets/conctsai/HandsoffBench"
+  },
+  {
+   "name": "HyBioBench",
+   "domain": "science",
+   "category": "Biology and life sciences",
+   "date": "2026-12-01",
+   "org": "Tencent Hunyuan; Tencent AI for Life Sciences Lab",
+   "maker": "ai-lab",
+   "description": "Agents work from raw experimental data in scientific computing containers on real life-science research problems; runs pass only by meeting expert reference solutions' metrics.",
+   "size": "19 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://hy.tencent.com/research/hybiobench",
+   "code": "https://github.com/Tencent-Hunyuan/HyBioBench"
   },
   {
    "name": "Iris Safety-AA",
@@ -3969,6 +4082,23 @@
    "data": "https://huggingface.co/datasets/decagon-ai/AudioDecisionBench-v0"
   },
   {
+   "name": "FIDA-Bench",
+   "domain": "safety",
+   "category": "Honesty and sycophancy",
+   "date": "2026-11-24",
+   "org": "University of Southern California; UC Berkeley; UC Santa Barbara; University of Alberta",
+   "maker": "academia",
+   "description": "Agents run tasks altered to make deviations likely; scored on the share of deviations their final message fails to disclose to the user.",
+   "size": "260 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.21511",
+   "site": "https://ayyyq.github.io/did-your-agent-tell-you/",
+   "data": "https://huggingface.co/datasets/ayyyq/FIDA-Bench"
+  },
+  {
    "name": "FrontierDrugBench",
    "domain": "science",
    "category": "Biology and life sciences",
@@ -4125,6 +4255,22 @@
    "code": "https://github.com/AlibabaResearch/CoEvoBench"
   },
   {
+   "name": "AppSci-Bench",
+   "domain": "autonomy",
+   "category": "Agents improving agents",
+   "date": "2026-11-19",
+   "org": "Uniphore",
+   "maker": "company",
+   "description": "Models act as applied scientists: elicit requirements, explore a business's systems, then build and improve an agent, scored on held-out evaluation suites in seven domains.",
+   "size": "7 domains",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2611.25360",
+   "code": "https://github.com/sanjari-orb/appsci-bench"
+  },
+  {
    "name": "NDCB",
    "domain": "safety",
    "category": "Values, ethics and bias",
@@ -4217,6 +4363,20 @@
    "featured": false,
    "agentic": true,
    "site": "https://contralabs.com/frontierdesign"
+  },
+  {
+   "name": "KradleBench",
+   "domain": "games",
+   "category": "Minecraft",
+   "date": "2026-11-18",
+   "org": "Kradle",
+   "maker": "company",
+   "description": "Models play live multi-agent Minecraft challenges in real time, scored on collaboration, economy, conflict, logic and creativity, with a skilled human on the leaderboard.",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.kradle.ai/"
   },
   {
    "name": "Multi Agent Coordination Bench",
@@ -4423,6 +4583,23 @@
    "featured": false,
    "agentic": true,
    "site": "https://zavo.ai/hospital-bench"
+  },
+  {
+   "name": "Singularity-Bench",
+   "domain": "autonomy",
+   "category": "ML engineering",
+   "date": "2026-11-12",
+   "org": "Carnegie Mellon University; multi-institution",
+   "maker": "academia",
+   "description": "Agents build six AI systems from a minimal start, spanning pre-training to cluster orchestration; each is scored against a human-engineered baseline on identical hardware.",
+   "size": "6 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2611.16591",
+   "site": "https://infini-ai-lab.github.io/singularity-bench/",
+   "code": "https://github.com/Infini-AI-Lab/singularity-bench"
   },
   {
    "name": "Genie Sim Benchmark",
@@ -4858,6 +5035,24 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2611.05512",
    "data": "https://huggingface.co/datasets/HuanzhiMao/SlackBench"
+  },
+  {
+   "name": "Agent Money Benchmark (AMB)",
+   "domain": "finance",
+   "category": "Trading and economic decisions",
+   "date": "2026-11-02",
+   "org": "BlockRun",
+   "maker": "company",
+   "description": "Agents with a wallet buy data from simulated sellers and answer finance research questions; scored on payment errors, scams avoided and money wasted.",
+   "size": "80 payment tasks, 76 research questions",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2611.28610",
+   "site": "https://agentmoneybench.com",
+   "code": "https://github.com/BlockRunAI/agent-money-bench",
+   "data": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench"
   },
   {
    "name": "Collaborative Intelligence Benchmark",
@@ -7819,6 +8014,22 @@
    "agentic": false,
    "paper": "https://arxiv.org/abs/2607.27499",
    "site": "https://conceptualreasoning.ai/lmca"
+  },
+  {
+   "name": "MazeBench",
+   "domain": "games",
+   "category": "Puzzles",
+   "date": "2026-07-28",
+   "org": "Independent (Jonathan Pappas, David Pappas)",
+   "maker": "community",
+   "description": "Agents explore a 256-room 3D puzzle world, learning its mechanics by playing; scored on the share of 100 gems collected.",
+   "size": "256 rooms, 100 gems",
+   "access": "open",
+   "status": "released",
+   "featured": true,
+   "agentic": true,
+   "site": "https://mazebench.com/",
+   "code": "https://github.com/mazebench/MazeBenchEngine"
   },
   {
    "name": "PatientAgentBench",

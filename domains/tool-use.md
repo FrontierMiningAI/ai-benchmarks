@@ -2,11 +2,11 @@
 
 Calling functions, APIs and MCP servers correctly, and service conversations that run on tools.
 
-56 benchmarks (46 open, 6 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=tool-use)
+57 benchmarks (47 open, 6 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=tool-use)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Customer service](#customer-service) (14) · [MCP servers](#mcp-servers) (13) · [Function calling](#function-calling) (11) · [Enterprise workflows and APIs](#enterprise-workflows-and-apis) (6) · [Voice and contact centers](#voice-and-contact-centers) (6) · [Memory and long context](#memory-and-long-context) (3) · [Tool selection and retrieval](#tool-selection-and-retrieval) (3)
+Sub-categories: [Customer service](#customer-service) (14) · [MCP servers](#mcp-servers) (13) · [Function calling](#function-calling) (11) · [Enterprise workflows and APIs](#enterprise-workflows-and-apis) (7) · [Voice and contact centers](#voice-and-contact-centers) (6) · [Memory and long context](#memory-and-long-context) (3) · [Tool selection and retrieval](#tool-selection-and-retrieval) (3)
 
 ## Customer service
 
@@ -65,6 +65,7 @@ Sub-categories: [Customer service](#customer-service) (14) · [MCP servers](#mcp
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **HALBench**<br><sub>🟢 open · 🤖 agent<br>LORIA (Université de Lorraine, CNRS); Alcatel-Lucent Enterprise (academia) · 263 questions</sub> | Dec&nbsp;21,&nbsp;2026 | Agents answer French bibliometric questions by querying the live HAL archive API; scored on complete paper lists and exact counts against executable reference queries. | [paper](https://arxiv.org/abs/2612.34938) · [code](https://github.com/zhngstl/halbench) |
 | **APIFlow-Bench**<br><sub>🟢 open · 🤖 agent<br>Postman (company) · 467</sub> | Jul&nbsp;2026 | Models do real API work: auth chains, schema repair, multi-step stateful workflows, error recovery; Inspect-scored pass rate. | [code](https://github.com/postmanlabs/APIFlow-Bench) |
 | **AISE-Bench**<br><sub>🟢 open · 🤖 agent<br>Zhipu AI (Z.ai); Tsinghua University (AI lab)</sub> | Jun&nbsp;16,&nbsp;2026 | Tool agents answer real AMiner academic queries by planning and executing multi-step knowledge-graph API calls; answers checked against verified references. | [paper](https://arxiv.org/abs/2607.20498) · [code](https://github.com/zai-org/AISE-Bench) · [data](https://huggingface.co/datasets/zai-org/AISE-Bench) · [site](https://aise-bench.github.io/) |
 | **AutomationBench** ★<br><sub>🟡 partial · 🤖 agent<br>Zapier (company)</sub> | Apr&nbsp;21,&nbsp;2026 | Cross-application business workflows over simulated apps' REST APIs; agents discover endpoints and follow rules, graded only on final app state. | [paper](https://arxiv.org/abs/2604.18934) · [code](https://github.com/zapier/AutomationBench) · [site](https://zapier.com/benchmarks) |

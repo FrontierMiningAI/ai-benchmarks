@@ -2,11 +2,11 @@
 
 Analyst and banking work, financial documents and numbers, accounting, tax and insurance.
 
-81 benchmarks (44 open, 17 partial, 20 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=finance)
+82 benchmarks (44 open, 18 partial, 20 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=finance)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) · [Research and advisory agents](#research-and-advisory-agents) (15) · [Filings and document reading](#filings-and-document-reading) (13) · [Financial reasoning and QA](#financial-reasoning-and-qa) (11) · [Trading and economic decisions](#trading-and-economic-decisions) (10) · [Accounting and tax](#accounting-and-tax) (9) · [Insurance and fraud](#insurance-and-fraud) (4) · [Indexes and verifier tests](#indexes-and-verifier-tests) (3)
+Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) · [Research and advisory agents](#research-and-advisory-agents) (15) · [Filings and document reading](#filings-and-document-reading) (13) · [Financial reasoning and QA](#financial-reasoning-and-qa) (11) · [Trading and economic decisions](#trading-and-economic-decisions) (11) · [Accounting and tax](#accounting-and-tax) (9) · [Insurance and fraud](#insurance-and-fraud) (4) · [Indexes and verifier tests](#indexes-and-verifier-tests) (3)
 
 ## Banking, deals and modeling
 
@@ -88,6 +88,7 @@ Sub-categories: [Banking, deals and modeling](#banking-deals-and-modeling) (16) 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **SortinoStreet**<br><sub>🟢 open · 🤖 agent<br>The University of Hong Kong; Tencent (academia)</sub> | Dec&nbsp;22,&nbsp;2026 | Agents trade stocks, ETFs and options across many days in paper trading or backtests after their release date; scored on return and risk. | [paper](https://arxiv.org/abs/2612.36412) · [code](https://github.com/Lqf-HFNJU/SortinoStreet) |
+| **Agent Money Benchmark (AMB)**<br><sub>🟡 partial · 🤖 agent<br>BlockRun (company) · 80 payment tasks, 76 research questions</sub> | Nov&nbsp;2,&nbsp;2026 | Agents with a wallet buy data from simulated sellers and answer finance research questions; scored on payment errors, scams avoided and money wasted. | [paper](https://arxiv.org/abs/2611.28610) · [code](https://github.com/BlockRunAI/agent-money-bench) · [data](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) · [site](https://agentmoneybench.com) |
 | **Hedge-Bench**<br><sub>🟢 open · 🤖 agent<br>Trata (company) · 92</sub> | Jun&nbsp;2,&nbsp;2026 | Agents research frozen information snapshots and forecast resolved market questions; success needs a correct forecast and over 60% research coverage. | [paper](https://arxiv.org/abs/2606.03918) · [code](https://github.com/Trata-Inc/trata-hedge-bench) |
 | **EnterpriseArena**<br><sub>🟢 open · 🤖 agent<br>Georgia Institute of Technology; The Fin AI; Stevens Institute of Technology (academia)</sub> | Mar&nbsp;24,&nbsp;2026 | 132-month CFO simulation of a fintech lender in which agents allocate scarce resources under uncertainty; scored by survival and firm outcomes. | [paper](https://arxiv.org/abs/2603.23638) |
 | **TraderBench**<br><sub>🟡 partial · 🤖 agent<br>Amazon; Stony Brook University; Stanford University (AI lab) · ~50 tasks</sub> | Feb&nbsp;27,&nbsp;2026 | Agent tasks on knowledge retrieval, analysis, options and crypto trading under adversarial market conditions, scored by verifiable outcomes rather than LLM judges. | [paper](https://arxiv.org/abs/2603.00285) · [code](https://github.com/yxc20089/TraderBench) |

@@ -2,11 +2,11 @@
 
 Understanding images, documents and charts, video, audio and speech.
 
-78 benchmarks (66 open, 5 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
+79 benchmarks (67 open, 5 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multimodal)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (16) · [Video and audio-visual](#video-and-audio-visual) (16) · [Documents, charts and OCR](#documents-charts-and-ocr) (12) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [Audio understanding](#audio-understanding) (7) · [General image understanding](#general-image-understanding) (7) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (5)
+Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-agents) (16) · [Video and audio-visual](#video-and-audio-visual) (16) · [Documents, charts and OCR](#documents-charts-and-ocr) (13) · [Visual reasoning and puzzles](#visual-reasoning-and-puzzles) (9) · [Audio understanding](#audio-understanding) (7) · [General image understanding](#general-image-understanding) (7) · [Speech recognition and synthesis](#speech-recognition-and-synthesis) (6) · [Image and video generation](#image-and-video-generation) (5)
 
 ## Spoken dialogue and voice agents
 
@@ -54,6 +54,7 @@ Sub-categories: [Spoken dialogue and voice agents](#spoken-dialogue-and-voice-ag
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **CaRP**<br><sub>🟢 open<br>Pulse AI (company) · 300 PDFs, 644 pages</sub> | Dec&nbsp;18,&nbsp;2026 | Document parsers and vision-language models parse 300 PDFs; scored on whether their word and block confidence predicts errors, by calibration and error detection. | [paper](https://arxiv.org/abs/2612.31361) · [code](https://github.com/Pulse-Software-Corp/CaRP) · [data](https://huggingface.co/datasets/pulse-ai/CaRP-300) |
 | **DiffBench**<br><sub>🟢 open<br>Microsoft Research; University of Edinburgh; Peking University (AI lab) · 578 pairs</sub> | Dec&nbsp;18,&nbsp;2026 | Models list the visual differences between a real document page and its reconstruction; scored on layout, relation, content integrity and visual properties. | [paper](https://arxiv.org/abs/2612.30043) · [code](https://github.com/ChengJade/DiffBench) · [data](https://huggingface.co/datasets/JadeCheng/DiffBench) · [site](https://chengjade.github.io/DiffBench/) |
 | **OmniParseBench**<br><sub>🟢 open<br>Datalab (company) · 57,697 tests on 4,532 pages</sub> | Oct&nbsp;9,&nbsp;2026 | Document parsers and vision-language models convert pages in 100 languages to text; model-free pass/fail tests check text, tables and layout. | [paper](https://arxiv.org/abs/2612.37952) · [code](https://github.com/datalab-to/omni_parse_bench) · [data](https://huggingface.co/datasets/datalab-to/omni_parse_bench) · [site](https://www.datalab.to/blog/why-we-built-omniparsebench) |
 | **Chartography** ★<br><sub>🟢 open<br>Surge AI (company) · 100</sub> | Jul&nbsp;16,&nbsp;2026 | Models answer expert-written questions about specialised professional charts from fields like medicine, engineering and finance, scored by pass@1. | [paper](https://arxiv.org/abs/2608.10677) · [code](https://github.com/surge-ai/chartography) · [data](https://huggingface.co/datasets/surgeai/Chartography-harbor) · [site](https://surgehq.ai/benchmarks/chartography) |

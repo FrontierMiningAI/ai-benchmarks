@@ -2,11 +2,11 @@
 
 Games, business simulations and text worlds.
 
-38 benchmarks (27 open, 3 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+40 benchmarks (28 open, 3 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (15) · [Board and card games](#board-and-card-games) (6) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (4) · [Text games](#text-games) (4) · [Minecraft](#minecraft) (3)
+Sub-categories: [Video games](#video-games) (15) · [Board and card games](#board-and-card-games) (6) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (5) · [Minecraft](#minecraft) (4) · [Text games](#text-games) (4)
 
 ## Video games
 
@@ -56,8 +56,18 @@ Sub-categories: [Video games](#video-games) (15) · [Board and card games](#boar
 |---|---|---|---|
 | **WitnessBench**<br><sub>🟢 open · 🤖 agent<br>Fleet (company)</sub> | Sep&nbsp;26,&nbsp;2026 | Agents play unseen Witness-style line puzzles and must discover hidden rules by experiment; beaten levels scored against shortest solutions. | [paper](https://arxiv.org/abs/2609.32208) · [code](https://github.com/fleet-ai/witnessbench) · [site](https://witnessbench.ai) |
 | **DiG-bench**<br><sub>🟡 partial · 🤖 agent<br>Prefrontal (company) · 70 games (21 public)</sub> | Aug&nbsp;12,&nbsp;2026 | Agents play text-based games with unstated rules and win conditions, finding them by experiment; scored by the share of games won. | [paper](https://arxiv.org/abs/2608.12593) · [code](https://github.com/discos-research/dig-bench) · [site](https://digbench.ai) |
+| **MazeBench** ★<br><sub>🟢 open · 🤖 agent<br>Independent (Jonathan Pappas, David Pappas) (community) · 256 rooms, 100 gems</sub> | Jul&nbsp;28,&nbsp;2026 | Agents explore a 256-room 3D puzzle world, learning its mechanics by playing; scored on the share of 100 gems collected. | [code](https://github.com/mazebench/MazeBenchEngine) · [site](https://mazebench.com/) |
 | **BabaIsBench**<br><sub>🟢 open · 🤖 agent<br>Quesma (company) · 23</sub> | Jul&nbsp;16,&nbsp;2026 | Agents play Baba Is You levels through a text interface, rewriting rules to win; compared on levels solved, pass@k, time and cost. | [code](https://github.com/stared/baba-is-harbor) · [site](https://quesma.com/benchmarks/babaisbench/) |
 | **Chess Puzzles** ★<br><sub>🟢 open<br>Epoch AI (nonprofit) · 100</sub> | Dec&nbsp;10,&nbsp;2025 | Models receive a chess position in FEN and must give the single best move, scored by exact match with a Stockfish-derived key. | [code](https://github.com/epoch-research/chess-puzzles-mirror) · [site](https://epoch.ai/benchmarks/chess-puzzles) |
+
+## Minecraft
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **KradleBench**<br><sub>🔒 closed · 🤖 agent<br>Kradle (company)</sub> | Nov&nbsp;18,&nbsp;2026 | Models play live multi-agent Minecraft challenges in real time, scored on collaboration, economy, conflict, logic and creativity, with a skilled human on the leaderboard. | [site](https://www.kradle.ai/) |
+| **MineExplorer**<br><sub>🟢 open · 🤖 agent<br>Shanghai Jiao Tong University (academia)</sub> | May&nbsp;29,&nbsp;2026 | Open-world exploration tasks for multimodal agents in Minecraft, composed into implicit multi-hop goals that need little game-specific knowledge. | [paper](https://arxiv.org/abs/2605.30931) · [data](https://huggingface.co/datasets/meituan-longcat/MineExplorer) |
+| **MineAnyBuild**<br><sub>🟢 open · 🤖 agent<br>Sun Yat-sen University; Shanghai Jiao Tong University (academia)</sub> | May&nbsp;26,&nbsp;2025 | Agents generate executable building plans for Minecraft structures from multimodal instructions; evaluates spatial understanding, reasoning and creativity. | [paper](https://arxiv.org/abs/2505.20148) · [code](https://github.com/MineAnyBuild/MineAnyBuild) |
+| **MineCollab (MINDcraft)**<br><sub>🟢 open · 🤖 agent<br>UC San Diego (academia)</sub> | Apr&nbsp;24,&nbsp;2025 | Multi-agent Minecraft cooking, crafting and construction tasks requiring LLM agents to communicate and coordinate; success rate. | [paper](https://arxiv.org/abs/2504.17950) · [code](https://github.com/mindcraft-bots/mindcraft) · [site](https://mindcraft-minecollab.github.io/) |
 
 ## Text games
 
@@ -67,11 +77,3 @@ Sub-categories: [Video games](#video-games) (15) · [Board and card games](#boar
 | **TextQuests**<br><sub>🟢 open · 🤖 agent<br>Center for AI Safety; Carnegie Mellon University; Gray Swan AI (nonprofit) · 25 games</sub> | Jul&nbsp;31,&nbsp;2025 | Classic Infocom interactive fiction games played without external tools; scored by game progress and harmful actions over long contexts. | [paper](https://arxiv.org/abs/2507.23701) · [code](https://github.com/centerforaisafety/textquests) · [site](https://www.textquests.ai/) |
 | **TALES**<br><sub>🟢 open · 🤖 agent<br>Microsoft Research Montréal; UC San Diego; Johns Hopkins University (AI lab)</sub> | Apr&nbsp;19,&nbsp;2025 | Suite of synthetic and human-written text adventures run without privileged hints or scaffolds; agents scored by normalized game points. | [paper](https://arxiv.org/abs/2504.14128) · [code](https://github.com/microsoft/tale-suite) · [data](https://huggingface.co/datasets/PEARLS-Lab/TALES-Trajectories) |
 | **TextArena**<br><sub>🟢 open · 🤖 agent<br>A*STAR; National University of Singapore; Northeastern University (nonprofit) · 57+ games</sub> | Apr&nbsp;15,&nbsp;2025 | Collection of competitive text games played against other models and humans online; models ranked by TrueSkill ratings. | [paper](https://arxiv.org/abs/2504.11442) · [code](https://github.com/TextArena/TextArena) · [site](https://www.textarena.ai/) |
-
-## Minecraft
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **MineExplorer**<br><sub>🟢 open · 🤖 agent<br>Shanghai Jiao Tong University (academia)</sub> | May&nbsp;29,&nbsp;2026 | Open-world exploration tasks for multimodal agents in Minecraft, composed into implicit multi-hop goals that need little game-specific knowledge. | [paper](https://arxiv.org/abs/2605.30931) · [data](https://huggingface.co/datasets/meituan-longcat/MineExplorer) |
-| **MineAnyBuild**<br><sub>🟢 open · 🤖 agent<br>Sun Yat-sen University; Shanghai Jiao Tong University (academia)</sub> | May&nbsp;26,&nbsp;2025 | Agents generate executable building plans for Minecraft structures from multimodal instructions; evaluates spatial understanding, reasoning and creativity. | [paper](https://arxiv.org/abs/2505.20148) · [code](https://github.com/MineAnyBuild/MineAnyBuild) |
-| **MineCollab (MINDcraft)**<br><sub>🟢 open · 🤖 agent<br>UC San Diego (academia)</sub> | Apr&nbsp;24,&nbsp;2025 | Multi-agent Minecraft cooking, crafting and construction tasks requiring LLM agents to communicate and coordinate; success rate. | [paper](https://arxiv.org/abs/2504.17950) · [code](https://github.com/mindcraft-bots/mindcraft) · [site](https://mindcraft-minecollab.github.io/) |

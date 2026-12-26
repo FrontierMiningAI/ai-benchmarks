@@ -2,16 +2,17 @@
 
 Knowledge, reasoning and conversation beyond English.
 
-20 benchmarks (20 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multilingual)
+21 benchmarks (21 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multilingual)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (5) · [Knowledge exams](#knowledge-exams) (5) · [Agents and broad suites](#agents-and-broad-suites) (4) · [Reasoning, instructions and judging](#reasoning-instructions-and-judging) (4) · [Translation and speech](#translation-and-speech) (2)
+Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (6) · [Knowledge exams](#knowledge-exams) (5) · [Agents and broad suites](#agents-and-broad-suites) (4) · [Reasoning, instructions and judging](#reasoning-instructions-and-judging) (4) · [Translation and speech](#translation-and-speech) (2)
 
 ## Cultural and local knowledge
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **CulTURLU-Bench**<br><sub>🟢 open<br>Yıldız Technical University (COSMOS) (academia) · 1,000 questions</sub> | Dec&nbsp;15,&nbsp;2026 | Models answer 1,000 four-option questions on widely known Turkish culture across eight domains, each grounded in a Wikipedia article; scored by accuracy. | [data](https://huggingface.co/datasets/ytu-ce-cosmos/CulTURLU-Bench) |
 | **CulturALL**<br><sub>🟢 open<br>Alibaba Group; LMU Munich; MBZUAI (AI lab) · 2,610 samples</sub> | Apr&nbsp;21,&nbsp;2026 | Context-rich grounded tasks testing multilingual and multicultural competence across 14 languages and 51 regions; accuracy. | [paper](https://arxiv.org/abs/2604.19262) · [code](https://github.com/ATH-MaaS/Marco-LLM) |
 | **Global PIQA**<br><sub>🟢 open<br>UC San Diego; MRL workshop participants (academia) · 116 language varieties</sub> | Oct&nbsp;28,&nbsp;2025 | Native-speaker-written physical commonsense items in 116 language varieties, PIQA-style two-choice format; accuracy. | [paper](https://arxiv.org/abs/2510.24081) · [data](https://huggingface.co/datasets/mrlbenchmarks/global-piqa-nonparallel) |
 | **MultiLoKo**<br><sub>🟢 open<br>Meta (AI lab) · 31 languages</sub> | Apr&nbsp;14,&nbsp;2025 | Locally sourced knowledge questions for 31 languages with human and machine translations, separating local knowledge from transfer; exact match. | [paper](https://arxiv.org/abs/2504.10356) · [code](https://github.com/facebookresearch/multiloko) · [data](https://huggingface.co/datasets/facebook/multiloko) |

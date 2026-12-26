@@ -2,11 +2,11 @@
 
 Clinical reasoning, patient conversations, health records and health-system tasks.
 
-74 benchmarks (44 open, 9 partial, 21 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
+75 benchmarks (45 open, 9 partial, 21 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (12) · [Clinical workflow agents](#clinical-workflow-agents) (11) · [Medical imaging](#medical-imaging) (11) · [Records and administration](#records-and-administration) (11) · [Consultations and health chat](#consultations-and-health-chat) (10) · [Evidence and research](#evidence-and-research) (8) · [Mental health](#mental-health) (8) · [Suites and leaderboards](#suites-and-leaderboards) (3)
+Sub-categories: [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (12) · [Clinical workflow agents](#clinical-workflow-agents) (11) · [Medical imaging](#medical-imaging) (11) · [Records and administration](#records-and-administration) (11) · [Consultations and health chat](#consultations-and-health-chat) (10) · [Evidence and research](#evidence-and-research) (9) · [Mental health](#mental-health) (8) · [Suites and leaderboards](#suites-and-leaderboards) (3)
 
 ## Diagnosis and clinical reasoning
 
@@ -92,6 +92,7 @@ Sub-categories: [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reaso
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **COVER-DDI**<br><sub>🟢 open<br>RMIT University; Monash University (academia) · 931 drug pairs</sub> | Dec&nbsp;24,&nbsp;2026 | LLMs verify whether drug pairs interact across four knowledge-graph coverage regimes, with abstention; scored on discrimination within each regime and answered-case error. | [paper](https://arxiv.org/abs/2612.40359) · [code](https://github.com/yaoli2022/COVER-DDI) |
 | **CTLR-Bench**<br><sub>🔒 closed<br>Shanghai AI Laboratory (academia) · 1,350 items</sub> | Dec&nbsp;23,&nbsp;2026 | Models handle trial design, monitoring and reporting tasks, including open-ended audits of compliance and statistics; scored by rules and expert-reviewed rubrics. | [paper](https://arxiv.org/abs/2612.38250) |
 | **LESBench**<br><sub>🟢 open<br>United International University; BRAC University (academia) · 1,409 questions</sub> | Dec&nbsp;13,&nbsp;2026 | Models decide whether each outcome's GRADE certainty rating should change as Cochrane reviews are updated, and why; scored by accuracy across five task categories. | [paper](https://arxiv.org/abs/2612.21062) · [code](https://github.com/joytun-tonny/LESBench) |
 | **EvidenceAgentBench**<br><sub>🟢 open · 🤖 agent<br>multi-institution (academia) · 65 questions</sub> | Nov&nbsp;27,&nbsp;2026 | Agents synthesize clinical evidence for PICO questions from Cochrane reviews, scored with rubrics against review conclusions. | [paper](https://arxiv.org/abs/2611.37125) · [code](https://github.com/agumus/EvidenceAgentBench) |
