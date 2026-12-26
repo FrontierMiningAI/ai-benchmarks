@@ -312,5 +312,20 @@
     "paper": "https://arxiv.org/abs/2210.03057",
     "code": "https://github.com/google-research/url-nlp",
     "data": "https://huggingface.co/datasets/juletxara/mgsm"
+  },
+  {
+    "name": "CulTURLU-Bench",
+    "domain": "multilingual",
+    "category": "Cultural and local knowledge",
+    "date": "2026-12-15",
+    "org": "Yıldız Technical University (COSMOS)",
+    "maker": "academia",
+    "description": "Models answer 1,000 four-option questions on widely known Turkish culture across eight domains, each grounded in a Wikipedia article; scored by accuracy.",
+    "size": "1,000 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "data": "https://huggingface.co/datasets/ytu-ce-cosmos/CulTURLU-Bench"
   }
 ]

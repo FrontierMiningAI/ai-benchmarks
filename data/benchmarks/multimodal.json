@@ -1260,5 +1260,22 @@
     "site": "https://www.datalab.to/blog/why-we-built-omniparsebench",
     "code": "https://github.com/datalab-to/omni_parse_bench",
     "data": "https://huggingface.co/datasets/datalab-to/omni_parse_bench"
+  },
+  {
+    "name": "CaRP",
+    "domain": "multimodal",
+    "category": "Documents, charts and OCR",
+    "date": "2026-12-18",
+    "org": "Pulse AI",
+    "maker": "company",
+    "description": "Document parsers and vision-language models parse 300 PDFs; scored on whether their word and block confidence predicts errors, by calibration and error detection.",
+    "size": "300 PDFs, 644 pages",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.31361",
+    "code": "https://github.com/Pulse-Software-Corp/CaRP",
+    "data": "https://huggingface.co/datasets/pulse-ai/CaRP-300"
   }
 ]

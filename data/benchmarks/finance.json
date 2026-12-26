@@ -1239,5 +1239,23 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.36412",
     "code": "https://github.com/Lqf-HFNJU/SortinoStreet"
+  },
+  {
+    "name": "Agent Money Benchmark (AMB)",
+    "domain": "finance",
+    "category": "Trading and economic decisions",
+    "date": "2026-11-02",
+    "org": "BlockRun",
+    "maker": "company",
+    "description": "Agents with a wallet buy data from simulated sellers and answer finance research questions; scored on payment errors, scams avoided and money wasted.",
+    "size": "80 payment tasks, 76 research questions",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.28610",
+    "site": "https://agentmoneybench.com",
+    "code": "https://github.com/BlockRunAI/agent-money-bench",
+    "data": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench"
   }
 ]

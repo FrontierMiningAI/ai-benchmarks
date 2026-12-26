@@ -577,5 +577,35 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2608.18423",
     "code": "https://github.com/Analogy-AI/fm-bench"
+  },
+  {
+    "name": "MazeBench",
+    "domain": "games",
+    "category": "Puzzles",
+    "date": "2026-07-28",
+    "org": "Independent (Jonathan Pappas, David Pappas)",
+    "maker": "community",
+    "description": "Agents explore a 256-room 3D puzzle world, learning its mechanics by playing; scored on the share of 100 gems collected.",
+    "size": "256 rooms, 100 gems",
+    "access": "open",
+    "status": "released",
+    "featured": true,
+    "agentic": true,
+    "site": "https://mazebench.com/",
+    "code": "https://github.com/mazebench/MazeBenchEngine"
+  },
+  {
+    "name": "KradleBench",
+    "domain": "games",
+    "category": "Minecraft",
+    "date": "2026-11-18",
+    "org": "Kradle",
+    "maker": "company",
+    "description": "Models play live multi-agent Minecraft challenges in real time, scored on collaboration, economy, conflict, logic and creativity, with a skilled human on the leaderboard.",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://www.kradle.ai/"
   }
 ]

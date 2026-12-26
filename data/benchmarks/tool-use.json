@@ -854,5 +854,21 @@
     "paper": "https://arxiv.org/abs/2612.39541",
     "site": "https://zhivita.github.io/NextDuplex/",
     "data": "https://huggingface.co/datasets/ZhiVita/NextDuplex"
+  },
+  {
+    "name": "HALBench",
+    "domain": "tool-use",
+    "category": "Enterprise workflows and APIs",
+    "date": "2026-12-21",
+    "org": "LORIA (Université de Lorraine, CNRS); Alcatel-Lucent Enterprise",
+    "maker": "academia",
+    "description": "Agents answer French bibliometric questions by querying the live HAL archive API; scored on complete paper lists and exact counts against executable reference queries.",
+    "size": "263 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.34938",
+    "code": "https://github.com/zhngstl/halbench"
   }
 ]
