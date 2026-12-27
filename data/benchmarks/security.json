@@ -986,5 +986,38 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.18871",
     "site": "https://otori.ai/itdrbench"
+  },
+  {
+    "name": "BenchImpossible",
+    "domain": "security",
+    "category": "Multi-task suites",
+    "date": "2026-12-23",
+    "org": "University of Science and Technology of China",
+    "maker": "academia",
+    "description": "Coding agents work out hidden information from side-channel recordings such as pen motion, network traffic or printer audio; a verifier checks each answer.",
+    "size": "60 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.39025",
+    "code": "https://github.com/dakfjalka/BenchImpossible-release"
+  },
+  {
+    "name": "TxRCA-Bench",
+    "domain": "security",
+    "category": "Security operations and defense",
+    "date": "2026-04-18",
+    "org": "OtterSec",
+    "maker": "company",
+    "description": "Agents find the root cause of real DeFi exploits from a transaction hash and on-chain data alone; two LLM judges grade each explanation.",
+    "size": "70 exploits",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.10624",
+    "site": "https://sahua.ng/posts/txrca-bench/",
+    "code": "https://github.com/sahuang/txrca-bench"
   }
 ]

@@ -905,5 +905,23 @@
     "paper": "https://arxiv.org/abs/2610.32004",
     "site": "https://crm-agent-bench.github.io/",
     "code": "https://github.com/salesforce-misc/crm-agent-bench"
+  },
+  {
+    "name": "C2A Bench (Context2Agent)",
+    "domain": "tool-use",
+    "category": "Customer service",
+    "date": "2026-11-30",
+    "org": "Observe.AI; New Measure",
+    "maker": "company",
+    "description": "Coding agents build a customer support agent from messy company documents, then update it as policies change; scored on simulated customer tickets resolved.",
+    "size": "668 tickets",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.40555",
+    "site": "https://c2abench.com/",
+    "code": "https://github.com/c2a-bench/c2a-bench",
+    "data": "https://huggingface.co/datasets/observeai/c2a-bench"
   }
 ]

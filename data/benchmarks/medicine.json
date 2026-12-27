@@ -1144,5 +1144,21 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.40359",
     "code": "https://github.com/yaoli2022/COVER-DDI"
+  },
+  {
+    "name": "MedDM-Bench",
+    "domain": "medicine",
+    "category": "Diagnosis and clinical reasoning",
+    "date": "2026-12-03",
+    "org": "East China Normal University; Alibaba DAMO Academy",
+    "maker": "academia",
+    "description": "Models predict clinical findings and risks from linked chest radiographs and hospital records; scored on discrimination, calibration and error detection.",
+    "size": "14 tasks, 10,021 records",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.05872",
+    "code": "https://github.com/byhwhite/MedDM-Bench"
   }
 ]

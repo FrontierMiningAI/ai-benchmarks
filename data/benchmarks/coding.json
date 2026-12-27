@@ -3095,5 +3095,38 @@
     "paper": "https://arxiv.org/abs/2607.01647",
     "site": "https://agenticdatabench.github.io",
     "code": "https://github.com/AgenticDataBench/AgenticDataBench"
+  },
+  {
+    "name": "BG-100",
+    "domain": "coding",
+    "category": "Building apps, sites and programs",
+    "date": "2026-12-21",
+    "org": "The Hong Kong University of Science and Technology (Guangzhou); Tencent",
+    "maker": "academia",
+    "description": "Coding agents turn written board game rules into Python engines; hidden tests replay move sequences and compare them with verified reference engines.",
+    "size": "100 games, 9,624 tests",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.34655",
+    "code": "https://github.com/NineAbyss/BG-100"
+  },
+  {
+    "name": "Compact-Bench",
+    "domain": "coding",
+    "category": "Repository issues and features",
+    "date": "2026-10-22",
+    "org": "University of Science and Technology of China",
+    "maker": "academia",
+    "description": "Measures what coding agents lose when a long session is summarised: whether repository repairs still pass tests, and which details survive.",
+    "size": "35 repairs, 146 sessions, 106 chains",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2610.31710",
+    "code": "https://github.com/cai-jianfeng/compact-bench",
+    "data": "https://huggingface.co/datasets/caijanfeng/compact-bench"
   }
 ]

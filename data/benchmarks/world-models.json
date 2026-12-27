@@ -435,5 +435,23 @@
     "site": "https://mts-bench.github.io/",
     "code": "https://github.com/taco-group/MTS-Bench",
     "data": "https://huggingface.co/datasets/Xinyun-Liu/MTS-Bench"
+  },
+  {
+    "name": "WBench-Long",
+    "domain": "world-models",
+    "category": "Interactive and 3D generation",
+    "date": "2026-12-03",
+    "org": "Fudan University; Meituan LongCat",
+    "maker": "academia",
+    "description": "Interactive world models follow navigation commands for one minute to one hour; scored on control accuracy and on recognising places when they return.",
+    "size": "840 sessions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.05396",
+    "site": "https://meituan-longcat.github.io/WBench/long/",
+    "code": "https://github.com/meituan-longcat/WBench",
+    "data": "https://huggingface.co/datasets/meituan-longcat/WBench-Long"
   }
 ]

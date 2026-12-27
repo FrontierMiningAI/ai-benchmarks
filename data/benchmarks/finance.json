@@ -1273,5 +1273,21 @@
     "site": "https://finaudit.roberttolan.com",
     "code": "https://github.com/robertmtolan/FinAudit-Benchmark",
     "data": "https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark"
+  },
+  {
+    "name": "QuantDeskBench",
+    "domain": "finance",
+    "category": "Trading and economic decisions",
+    "date": "2026-12-26",
+    "org": "Fundora",
+    "maker": "company",
+    "description": "Agents write code for quantitative research and trading, from data cleaning to order execution; running that code under market constraints gives each score.",
+    "size": "45 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "code": "https://github.com/Fundora-red/QuantDeskBench",
+    "data": "https://huggingface.co/datasets/Fundora-red/QuantDeskBench"
   }
 ]

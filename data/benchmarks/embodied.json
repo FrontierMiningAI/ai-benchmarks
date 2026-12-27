@@ -570,5 +570,38 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.36406",
     "site": "https://zyt-aim.github.io/ZYT-RoamBench"
+  },
+  {
+    "name": "Kintsugi Bench",
+    "domain": "embodied",
+    "category": "Spatial reasoning on images",
+    "date": "2026-12-23",
+    "org": "Bonseki",
+    "maker": "company",
+    "description": "Agents reassemble shattered 2D images and 3D objects from shuffled pieces, some missing; scored by how closely the result matches the original.",
+    "size": "37 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://kintsugibench.com",
+    "code": "https://github.com/bonseki/kintsugibench-public"
+  },
+  {
+    "name": "ARC-AGI-3D",
+    "domain": "embodied",
+    "category": "Embodied agents and planning",
+    "date": "2026-12-17",
+    "org": "InfRec; University of the Chinese Academy of Sciences",
+    "maker": "academia",
+    "description": "Simulated robots carry out household and workplace tasks given explicit or abstract goals; scored by the share of task variants solved.",
+    "size": "48 tasks, 96 variants",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.28817",
+    "site": "https://tulirous.github.io/ARC-AGI-3D/",
+    "code": "https://github.com/Tulirous/ARC-AGI-3D"
   }
 ]
