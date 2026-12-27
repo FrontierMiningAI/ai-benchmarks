@@ -607,5 +607,20 @@
     "featured": false,
     "agentic": true,
     "site": "https://www.kradle.ai/"
+  },
+  {
+    "name": "Skydive Game Bench",
+    "domain": "games",
+    "category": "Video games",
+    "date": "2026-12-23",
+    "org": "Wang Feng",
+    "maker": "community",
+    "description": "Computer-use agents play browser games that keep running at real speed while they think; each game passed in time earns two points.",
+    "size": "50 games",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "code": "https://github.com/waple0820/skydive-game-bench"
   }
 ]

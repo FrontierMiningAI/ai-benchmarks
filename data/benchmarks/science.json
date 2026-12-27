@@ -1627,5 +1627,52 @@
     "site": "https://ankitala.github.io/EgoChem/",
     "code": "https://github.com/ankitala/EgoChem",
     "data": "https://huggingface.co/datasets/ankilok/EgoChemBench"
+  },
+  {
+    "name": "HEC-HMS Agent Benchmark",
+    "domain": "science",
+    "category": "Earth and space science",
+    "date": "2026-12-23",
+    "org": "Assaad Mrad",
+    "maker": "community",
+    "description": "Agents build and calibrate a flood model of a real watershed from one year of records; scored on measured streamflow over two unseen years.",
+    "size": "13 watersheds",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://mradassaad.github.io/hms-agent/",
+    "code": "https://github.com/mradassaad/hms-agent-bench"
+  },
+  {
+    "name": "RSI4S-Bench",
+    "domain": "science",
+    "category": "Scientific discovery",
+    "date": "2026-12-07",
+    "org": "Peking University; Peng Cheng Laboratory",
+    "maker": "academia",
+    "description": "Agents run multi-round research projects based on published studies and may rewrite their own research programs; scored on scientific results under a limited budget.",
+    "size": "48 projects",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.10785",
+    "code": "https://github.com/PKU-YuanGroup/RSI4S"
+  },
+  {
+    "name": "matplotgym",
+    "domain": "science",
+    "category": "Literature and research coding",
+    "date": "2026-12-05",
+    "org": "Tuva AI",
+    "maker": "company",
+    "description": "Models recreate published scientific figures from raw data and the claim each supports; six deterministic checks compare the plotting decisions with the original.",
+    "size": "668 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.08586"
   }
 ]

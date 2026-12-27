@@ -1293,5 +1293,23 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.38955",
     "data": "https://doi.org/10.5281/zenodo.25562830"
+  },
+  {
+    "name": "DuplexWorld-Omni",
+    "domain": "multimodal",
+    "category": "Spoken dialogue and voice agents",
+    "date": "2026-12-09",
+    "org": "University of Maryland, College Park; Centific",
+    "maker": "academia",
+    "description": "Assistants watch, listen, talk and use tools at once on live calls in five simulated worlds; scored on completing all three task stages.",
+    "size": "360 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.14354",
+    "site": "https://duplexworld.github.io/omni/",
+    "code": "https://github.com/duplexworld/duplexworld-benchmark",
+    "data": "https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni"
   }
 ]

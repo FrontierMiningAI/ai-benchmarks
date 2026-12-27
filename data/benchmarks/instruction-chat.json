@@ -367,5 +367,21 @@
     "paper": "https://arxiv.org/abs/2612.03914",
     "site": "https://intentbench.writer.com",
     "data": "https://huggingface.co/datasets/Writer/IntentBench"
+  },
+  {
+    "name": "DECIBEL",
+    "domain": "instruction-chat",
+    "category": "Judges and reward models",
+    "date": "2026-12-23",
+    "org": "University of Southern California",
+    "maker": "academia",
+    "description": "Measures how answer order, authority claims and other irrelevant cues shift the probabilities of decision models used as judges, compared with their backbone LLMs.",
+    "size": "7 bias tests",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "site": "https://decibel-audit.github.io/",
+    "code": "https://github.com/DECIBEL-Audit/DECIBEL"
   }
 ]

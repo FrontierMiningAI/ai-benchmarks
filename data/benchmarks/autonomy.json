@@ -1209,5 +1209,21 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2611.25360",
     "code": "https://github.com/sanjari-orb/appsci-bench"
+  },
+  {
+    "name": "MerchantBench",
+    "domain": "autonomy",
+    "category": "Running a business",
+    "date": "2026-07-31",
+    "org": "Alibaba Group; Zhejiang University",
+    "maker": "ai-lab",
+    "description": "Agents run an online shop for 365 simulated days, sourcing, listing and pricing products; scored by final net assets against human participants.",
+    "size": "98,843 products, 26 tools",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2607.28956",
+    "code": "https://github.com/KhanCold/merchantbench"
   }
 ]
