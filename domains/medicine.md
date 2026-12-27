@@ -2,11 +2,11 @@
 
 Clinical reasoning, patient conversations, health records and health-system tasks.
 
-75 benchmarks (45 open, 9 partial, 21 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
+76 benchmarks (45 open, 10 partial, 21 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=medicine)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (12) · [Clinical workflow agents](#clinical-workflow-agents) (11) · [Medical imaging](#medical-imaging) (11) · [Records and administration](#records-and-administration) (11) · [Consultations and health chat](#consultations-and-health-chat) (10) · [Evidence and research](#evidence-and-research) (9) · [Mental health](#mental-health) (8) · [Suites and leaderboards](#suites-and-leaderboards) (3)
+Sub-categories: [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reasoning) (13) · [Clinical workflow agents](#clinical-workflow-agents) (11) · [Medical imaging](#medical-imaging) (11) · [Records and administration](#records-and-administration) (11) · [Consultations and health chat](#consultations-and-health-chat) (10) · [Evidence and research](#evidence-and-research) (9) · [Mental health](#mental-health) (8) · [Suites and leaderboards](#suites-and-leaderboards) (3)
 
 ## Diagnosis and clinical reasoning
 
@@ -14,6 +14,7 @@ Sub-categories: [Diagnosis and clinical reasoning](#diagnosis-and-clinical-reaso
 |---|---|---|---|
 | **EdgeCase-EHR**<br><sub>🟡 partial<br>The Hebrew University of Jerusalem; Allen Institute for AI; Microsoft (academia)</sub> | Dec&nbsp;24,&nbsp;2026 | From an EHR-style note rebuilt from a published case report, models predict admission-time outcomes and state what is unusual; scored against outcomes and authors' insights. | [paper](https://arxiv.org/abs/2612.41423) · [code](https://github.com/mika-littor/EdgeCase-EHR) · [data](https://huggingface.co/datasets/mikali/EdgeCase-EHR) · [site](https://tomhoper.github.io/edgecase-ehr/) |
 | **ClinTRACE**<br><sub>🟡 partial<br>University of Illinois Urbana-Champaign (academia) · 1,464 public and 184 protected cases</sub> | Dec&nbsp;17,&nbsp;2026 | Models reason through real cases as evidence is revealed step by step, scored against time-aligned physician discussions on diagnosis, planning and hypothesis tracking. | [paper](https://arxiv.org/abs/2612.29148) · [site](https://fairhealth.github.io/clintrace/) |
+| **MedDM-Bench**<br><sub>🟡 partial<br>East China Normal University; Alibaba DAMO Academy (academia) · 14 tasks, 10,021 records</sub> | Dec&nbsp;3,&nbsp;2026 | Models predict clinical findings and risks from linked chest radiographs and hospital records; scored on discrimination, calibration and error detection. | [paper](https://arxiv.org/abs/2612.05872) · [code](https://github.com/byhwhite/MedDM-Bench) |
 | **RealmPathology**<br><sub>🔒 closed<br>micro1 (company)</sub> | Nov&nbsp;2026 | Frontier models interpret pathology reports; responses scored against expert rubrics as mean and best-of-3. | [site](https://www.micro1.ai/benchmarks/realm-pathology) |
 | **RxQA**<br><sub>🔒 closed<br>Google DeepMind (AI lab)</sub> | Apr&nbsp;30,&nbsp;2026 | Medication knowledge and reasoning questions built from OpenFDA drug labels, answered multiple-choice and open-ended; used to compare AMIE / AI co-clinician with physicians. | [site](https://deepmind.google/blog/ai-co-clinician/) |
 | **SDBench (Sequential Diagnosis Benchmark)** ★<br><sub>🔒 closed · 🤖 agent<br>Microsoft AI (AI lab) · 304 cases</sub> | Jun&nbsp;27,&nbsp;2025 | NEJM case records turned into stepwise encounters where the model asks questions and orders costed tests, scored on accuracy and spending. | [paper](https://arxiv.org/abs/2506.22405) |

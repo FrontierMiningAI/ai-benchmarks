@@ -2,16 +2,17 @@
 
 Games, business simulations and text worlds.
 
-40 benchmarks (28 open, 3 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+41 benchmarks (29 open, 3 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (15) · [Board and card games](#board-and-card-games) (6) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (5) · [Minecraft](#minecraft) (4) · [Text games](#text-games) (4)
+Sub-categories: [Video games](#video-games) (16) · [Board and card games](#board-and-card-games) (6) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (5) · [Minecraft](#minecraft) (4) · [Text games](#text-games) (4)
 
 ## Video games
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Skydive Game Bench**<br><sub>🟢 open · 🤖 agent<br>Wang Feng (community) · 50 games</sub> | Dec&nbsp;23,&nbsp;2026 | Computer-use agents play browser games that keep running at real speed while they think; each game passed in time earns two points. | [code](https://github.com/waple0820/skydive-game-bench) |
 | **SillyBench**<br><sub>🔒 closed · 🤖 agent<br>SillyBench (community)</sub> | Dec&nbsp;21,&nbsp;2026 | Models captain and bowl a simulated ten-over cricket match against a human batter; ranked by Elo adjusted for target and conditions. | [site](https://sillybench.com/) |
 | **FactorioBench**<br><sub>🟢 open · 🤖 agent<br>Olam Labs (company) · 41 tasks</sub> | Dec&nbsp;14,&nbsp;2026 | Agents repair and build factories in Factorio worlds through ordinary Linux computer use; a replay of the saved game grades each world pass or fail. | [code](https://github.com/olamlabs/factorio-bench) · [data](https://huggingface.co/datasets/olamlabs/factorio-bench) · [site](https://olamlabs.ai/research/factorio-bench) |
 | **GameStation**<br><sub>🟢 open · 🤖 agent<br>University of Science and Technology of China; Ant Group (academia) · 130 tasks</sub> | Dec&nbsp;2,&nbsp;2026 | Multimodal agents play nine modern PC games from screenshots over hundreds of steps; an evaluator scores native task completion and milestone-based 0–100 progress. | [paper](https://arxiv.org/abs/2612.05164) · [code](https://github.com/xrose3159/GameStation) · [site](https://xrose3159.github.io/GameStation/) |

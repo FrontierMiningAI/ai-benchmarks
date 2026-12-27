@@ -2,11 +2,11 @@
 
 Following explicit instructions, and conversation quality judged by models or people.
 
-24 benchmarks (19 open, 1 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=instruction-chat)
+25 benchmarks (20 open, 1 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=instruction-chat)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Complex and system instructions](#complex-and-system-instructions) (8) · [Multi-turn and personalization](#multi-turn-and-personalization) (7) · [Chat quality and style](#chat-quality-and-style) (4) · [Verifiable constraints](#verifiable-constraints) (3) · [Judges and reward models](#judges-and-reward-models) (2)
+Sub-categories: [Complex and system instructions](#complex-and-system-instructions) (8) · [Multi-turn and personalization](#multi-turn-and-personalization) (7) · [Chat quality and style](#chat-quality-and-style) (4) · [Judges and reward models](#judges-and-reward-models) (3) · [Verifiable constraints](#verifiable-constraints) (3)
 
 ## Complex and system instructions
 
@@ -42,6 +42,14 @@ Sub-categories: [Complex and system instructions](#complex-and-system-instructio
 | **NC-Bench (Natural Conversation Benchmarks)**<br><sub>🟢 open<br>IBM Research (AI lab)</sub> | Jan&nbsp;2026 | Measures how well LLMs handle natural human conversation patterns; responses scored per conversational test. | [code](https://github.com/IBM/nc-bench) |
 | **Arena-Hard v2.0**<br><sub>🟢 open<br>LMArena (company) · 750 prompts</sub> | Apr&nbsp;20,&nbsp;2025 | Updated Arena-Hard-Auto with harder fresh prompts plus a creative-writing set; stronger LLM judges compare answers pairwise against a baseline model. | [code](https://github.com/Arena-OSS/arena-hard-auto) |
 
+## Judges and reward models
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **DECIBEL**<br><sub>🟢 open<br>University of Southern California (academia) · 7 bias tests</sub> | Dec&nbsp;23,&nbsp;2026 | Measures how answer order, authority claims and other irrelevant cues shift the probabilities of decision models used as judges, compared with their backbone LLMs. | [code](https://github.com/DECIBEL-Audit/DECIBEL) · [site](https://decibel-audit.github.io/) |
+| **RubricEval**<br><sub>🔒 closed<br>Fudan University; Ant Group (academia) · 3,486 instances</sub> | Mar&nbsp;26,&nbsp;2026 | Meta-evaluates LLM judges on rubric-level verdicts for instruction-following responses, with easy and hard subsets scored by judge accuracy. | [paper](https://arxiv.org/abs/2603.25133) |
+| **RewardBench 2**<br><sub>🟢 open<br>Allen Institute for AI (nonprofit) · 1,865 prompts</sub> | Jun&nbsp;2,&nbsp;2025 | Best-of-four format where reward models must pick the correct completion across factuality, precise instruction following, math, safety, focus and ties. | [paper](https://arxiv.org/abs/2506.01937) · [code](https://github.com/allenai/reward-bench) · [data](https://huggingface.co/datasets/allenai/reward-bench-2) |
+
 ## Verifiable constraints
 
 | Benchmark | Released | What it tests | Links |
@@ -49,10 +57,3 @@ Sub-categories: [Complex and system instructions](#complex-and-system-instructio
 | **PLAIDEval**<br><sub>🔒 closed<br>IBM Research (AI lab) · 1,450 items</sub> | Dec&nbsp;3,&nbsp;2026 | Synthetic instruction-following items spanning base, reasoning, in-context, agentic and unsolvable splits, each scored by generated verifiers. | [paper](https://arxiv.org/abs/2612.06258) |
 | **Inverse IFEval**<br><sub>🟢 open<br>ByteDance Seed; M-A-P (AI lab)</sub> | Sep&nbsp;4,&nbsp;2025 | Instructions deliberately contradict habits learned in fine-tuning, such as asking for wrong answers or no formatting; judged for counter-intuitive compliance. | [paper](https://arxiv.org/abs/2509.04292) · [data](https://huggingface.co/datasets/m-a-p/Inverse_IFEval) |
 | **IFBench** ★<br><sub>🟢 open<br>Allen Institute for AI; University of Washington (nonprofit) · 58 constraints</sub> | Jul&nbsp;3,&nbsp;2025 | Follow out-of-distribution verifiable output constraints unlike IFEval's; each constraint is checked by a verification function to test generalization. | [paper](https://arxiv.org/abs/2507.02833) · [code](https://github.com/allenai/IFBench) · [data](https://huggingface.co/datasets/allenai/IFBench_test) |
-
-## Judges and reward models
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **RubricEval**<br><sub>🔒 closed<br>Fudan University; Ant Group (academia) · 3,486 instances</sub> | Mar&nbsp;26,&nbsp;2026 | Meta-evaluates LLM judges on rubric-level verdicts for instruction-following responses, with easy and hard subsets scored by judge accuracy. | [paper](https://arxiv.org/abs/2603.25133) |
-| **RewardBench 2**<br><sub>🟢 open<br>Allen Institute for AI (nonprofit) · 1,865 prompts</sub> | Jun&nbsp;2,&nbsp;2025 | Best-of-four format where reward models must pick the correct completion across factuality, precise instruction following, math, safety, focus and ties. | [paper](https://arxiv.org/abs/2506.01937) · [code](https://github.com/allenai/reward-bench) · [data](https://huggingface.co/datasets/allenai/reward-bench-2) |

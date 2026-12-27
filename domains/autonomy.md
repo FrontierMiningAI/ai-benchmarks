@@ -2,11 +2,11 @@
 
 How long a task an agent finishes on its own, and machine-learning research and engineering.
 
-77 benchmarks (47 open, 17 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
+78 benchmarks (48 open, 17 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agents improving agents](#agents-improving-agents) (12) · [ML engineering](#ml-engineering) (11) · [Running a business](#running-a-business) (10) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
+Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agents improving agents](#agents-improving-agents) (12) · [ML engineering](#ml-engineering) (11) · [Running a business](#running-a-business) (11) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
 
 ## Open-ended AI research
 
@@ -78,6 +78,7 @@ Sub-categories: [Open-ended AI research](#open-ended-ai-research) (24) · [Agent
 | **Make Me a Million-Bench (MMM-Bench)**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Dec&nbsp;4,&nbsp;2026 | Agents invent a business, build it and sell to real customers from $1,000 over 77 hours; ranked by average real-world profit. | [site](https://andonlabs.com/evals/mmm-bench) |
 | **MMM-Bench**<br><sub>🔒 closed · 🤖 agent<br>Andon Labs (company)</sub> | Dec&nbsp;4,&nbsp;2026 | Agents with $1,000 invent, build, market and sell a real business for 77 hours without humans; scored by profit. | [site](https://andonlabs.com/evals/mmm-bench) |
 | **StoreBench**<br><sub>🟡 partial · 🤖 agent<br>AfterQuery (company) · 11</sub> | Oct&nbsp;7,&nbsp;2026 | Agents run a simulated apparel store for 30 to 45 days, managing stock, pricing and operations; scored on business results. | [paper](https://arxiv.org/abs/2610.10942) · [code](https://github.com/AfterQuery/storebench) · [site](https://afterquery.com/leaderboard) |
+| **MerchantBench**<br><sub>🟢 open · 🤖 agent<br>Alibaba Group; Zhejiang University (AI lab) · 98,843 products, 26 tools</sub> | Jul&nbsp;31,&nbsp;2026 | Agents run an online shop for 365 simulated days, sourcing, listing and pricing products; scored by final net assets against human participants. | [paper](https://arxiv.org/abs/2607.28956) · [code](https://github.com/KhanCold/merchantbench) |
 | **CEO-Bench (Princeton)**<br><sub>🟢 open · 🤖 agent<br>Princeton University (academia)</sub> | Jun&nbsp;16,&nbsp;2026 | Agents run a simulated startup for 500 days through a Python interface, setting pricing, marketing and budgets; scored by the final cash balance. | [paper](https://arxiv.org/abs/2606.18543) · [code](https://github.com/zlab-princeton/ceobench-src) |
 | **CoffeeBench**<br><sub>🟢 open · 🤖 agent<br>Sakana AI; KPMG AZSA (AI lab)</sub> | Jun&nbsp;15,&nbsp;2026 | An LLM coding agent runs a roaster in a six-firm simulated coffee supply chain for 90 days; scored by net income, with a KPI-pressure track. | [paper](https://arxiv.org/abs/2606.16613) · [code](https://github.com/SakanaAI/CoffeeBench) · [site](https://pub.sakana.ai/coffeebench/) |
 | **YC-Bench**<br><sub>🟢 open · 🤖 agent<br>Collinear AI (company)</sub> | Apr&nbsp;1,&nbsp;2026 | Agent runs a simulated AI startup for a year through a CLI, managing tasks, staff, clients and cash; scored on final outcomes. | [paper](https://arxiv.org/abs/2604.01212) · [code](https://github.com/collinear-ai/yc-bench) · [site](https://collinear-ai.github.io/yc-bench/) |

@@ -2,11 +2,11 @@
 
 Whether generated worlds and videos follow physics, and world models used to train or test agents.
 
-27 benchmarks (25 open, 2 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=world-models)
+28 benchmarks (26 open, 2 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=world-models)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Physics in video generation](#physics-in-video-generation) (7) · [Robot and driving world models](#robot-and-driving-world-models) (7) · [Interactive and 3D generation](#interactive-and-3d-generation) (5) · [Physical reasoning in video](#physical-reasoning-in-video) (4) · [Simulating agent actions](#simulating-agent-actions) (4)
+Sub-categories: [Physics in video generation](#physics-in-video-generation) (7) · [Robot and driving world models](#robot-and-driving-world-models) (7) · [Interactive and 3D generation](#interactive-and-3d-generation) (6) · [Physical reasoning in video](#physical-reasoning-in-video) (4) · [Simulating agent actions](#simulating-agent-actions) (4)
 
 ## Physics in video generation
 
@@ -37,6 +37,7 @@ Sub-categories: [Physics in video generation](#physics-in-video-generation) (7) 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **DriveMirror**<br><sub>🟢 open · 🤖 agent<br>Huazhong University of Science and Technology; Alibaba (academia)</sub> | Dec&nbsp;17,&nbsp;2026 | Coding agents write Blender programs rebuilding real driving clips as executable scenes from video or image and text; scored on fidelity, plausibility and reference metrics. | [paper](https://arxiv.org/abs/2612.29442) · [code](https://github.com/H-EmbodVis/DriveMirror) · [site](https://h-embodvis.github.io/DriveMirror/) |
+| **WBench-Long**<br><sub>🟢 open<br>Fudan University; Meituan LongCat (academia) · 840 sessions</sub> | Dec&nbsp;3,&nbsp;2026 | Interactive world models follow navigation commands for one minute to one hour; scored on control accuracy and on recognising places when they return. | [paper](https://arxiv.org/abs/2612.05396) · [code](https://github.com/meituan-longcat/WBench) · [data](https://huggingface.co/datasets/meituan-longcat/WBench-Long) · [site](https://meituan-longcat.github.io/WBench/long/) |
 | **WorldAtlas**<br><sub>🟡 partial<br>OpenEnvision (community) · 5,000 world specifications</sub> | Oct&nbsp;15,&nbsp;2026 | Video, 3D, 4D and interactive world models generate next states from shared image-conditioned specifications; outputs scored as videos on quality, consistency, physical plausibility and controllability. | [paper](https://arxiv.org/abs/2612.29238) · [code](https://github.com/OpenEnvision/WorldAtlas) · [data](https://huggingface.co/datasets/OpenEnvisionLab/WorldAtlas) · [site](https://openenvision.org/WorldAtlas) |
 | **WorldMark**<br><sub>🟢 open<br>Alaya Lab; The University of Tokyo; Shanghai Innovation Institute (company)</sub> | Apr&nbsp;23,&nbsp;2026 | Common action protocol for interactive image-to-video world models, scoring action following, memory and visual quality, plus an online pairwise arena. | [paper](https://arxiv.org/abs/2604.21686) · [code](https://github.com/AlayaLab/WorldMark) · [site](https://alayalab.github.io/WorldMark/) |
 | **Omni-WorldBench**<br><sub>🟢 open<br>Alibaba (AMAP); Chinese Academy of Sciences; Beihang University (AI lab)</sub> | Mar&nbsp;23,&nbsp;2026 | Tests whether video and 3D world models respond faithfully to interaction actions over time; scored on interactive response, consistency and quality. | [paper](https://arxiv.org/abs/2603.22212) · [code](https://github.com/AMAP-ML/Omni-WorldBench) |

@@ -2,16 +2,17 @@
 
 Spatial, physical and embodied reasoning by vision-language models, and planning for robots.
 
-35 benchmarks (29 open, 0 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
+37 benchmarks (29 open, 2 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (12) · [Embodied agents and planning](#embodied-agents-and-planning) (7) · [Physical and robot reasoning](#physical-and-robot-reasoning) (7) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Indexes and suites](#indexes-and-suites) (4)
+Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (13) · [Embodied agents and planning](#embodied-agents-and-planning) (8) · [Physical and robot reasoning](#physical-and-robot-reasoning) (7) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Indexes and suites](#indexes-and-suites) (4)
 
 ## Spatial reasoning on images
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Kintsugi Bench**<br><sub>🟡 partial · 🤖 agent<br>Bonseki (company) · 37 tasks</sub> | Dec&nbsp;23,&nbsp;2026 | Agents reassemble shattered 2D images and 3D objects from shuffled pieces, some missing; scored by how closely the result matches the original. | [code](https://github.com/bonseki/kintsugibench-public) · [site](https://kintsugibench.com) |
 | **LR-Bench**<br><sub>🔒 closed<br>Peking University; Kuaishou (Kling Team) (academia) · 8,048 QA pairs</sub> | Dec&nbsp;18,&nbsp;2026 | Binary questions on a depicted person's own left and right in images and video clips; scored by accuracy and consistency under horizontal mirroring. | [paper](https://arxiv.org/abs/2612.30357) |
 | **SIGHT-Bench**<br><sub>🟢 open<br>Inner Mongolia Normal University; Dalian University of Technology (academia) · 1,000 questions</sub> | Dec&nbsp;15,&nbsp;2026 | Four-choice questions on position, viewpoint, motion and connectivity in images from elevated outdoor cameras that turn but stay in place; scored by accuracy. | [paper](https://arxiv.org/abs/2612.24114) · [code](https://github.com/ICCOLab/SIGHT-Bench) · [data](https://huggingface.co/datasets/ICCO-Lab/SIGHT-Bench) |
 | **Furniture Assembly Benchmark** ★<br><sub>🔒 closed<br>Epoch AI (nonprofit) · 60</sub> | Sep&nbsp;2026 | Models judge whether photos of IKEA furniture builds are correct and describe the mistaken step, scored by accuracy against human baselines. | [site](https://epoch.ai/benchmarks/furniture-assembly) |
@@ -30,6 +31,7 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (12)
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **RoamBench**<br><sub>🔒 closed · 🤖 agent<br>ZYT AI (company) · 12 tasks, 90 scenes</sub> | Dec&nbsp;22,&nbsp;2026 | Vision-language models navigate reconstructed real venues to follow routes, find stores, map floors and revisit places; closed-loop checks score each task. | [paper](https://arxiv.org/abs/2612.36406) · [site](https://zyt-aim.github.io/ZYT-RoamBench) |
+| **ARC-AGI-3D**<br><sub>🟡 partial · 🤖 agent<br>InfRec; University of the Chinese Academy of Sciences (academia) · 48 tasks, 96 variants</sub> | Dec&nbsp;17,&nbsp;2026 | Simulated robots carry out household and workplace tasks given explicit or abstract goals; scored by the share of task variants solved. | [paper](https://arxiv.org/abs/2612.28817) · [code](https://github.com/Tulirous/ARC-AGI-3D) · [site](https://tulirous.github.io/ARC-AGI-3D/) |
 | **Flint**<br><sub>🟢 open · 🤖 agent<br>Apple (AI lab) · 283 puzzles</sub> | Dec&nbsp;17,&nbsp;2026 | From first-person frames alone, an agent infers each 3D puzzle room's unstated goal and manipulates its mechanisms to achieve it; scored by success rate. | [paper](https://arxiv.org/abs/2612.29393) · [code](https://github.com/apple-aiml-research/ml-flint) · [site](https://apple-aiml-research.github.io/ml-flint/) |
 | **CapabilityBench**<br><sub>🟢 open · 🤖 agent<br>Moscow Independent Research Institute of Artificial Intelligence; CogAI Lab (nonprofit) · 23 scenarios</sub> | Dec&nbsp;14,&nbsp;2026 | LLM-driven household agents act over simulated days in a changing grid world, tested on manipulation, memory, online adaptation and timed actions; scored per capability cluster. | [paper](https://arxiv.org/abs/2612.23203) · [code](https://github.com/CognitiveAISystems/CapabilityBench) |
 | **AsgardBench**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 108</sub> | Mar&nbsp;16,&nbsp;2026 | VLM agents complete household tasks in AI2-THOR from egocentric images with minimal feedback; automatic goal-check success. | [paper](https://arxiv.org/abs/2603.15888) · [code](https://github.com/microsoft/AsgardBench) |

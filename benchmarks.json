@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-26",
  "repo": "FrontierMiningAI/ai-benchmarks",
  "domains": [
   {
@@ -166,6 +166,37 @@
   }
  ],
  "benchmarks": [
+  {
+   "name": "QuantDeskBench",
+   "domain": "finance",
+   "category": "Trading and economic decisions",
+   "date": "2026-12-26",
+   "org": "Fundora",
+   "maker": "company",
+   "description": "Agents write code for quantitative research and trading, from data cleaning to order execution; running that code under market constraints gives each score.",
+   "size": "45 tasks",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "code": "https://github.com/Fundora-red/QuantDeskBench",
+   "data": "https://huggingface.co/datasets/Fundora-red/QuantDeskBench"
+  },
+  {
+   "name": "SkyBench",
+   "domain": "computer-use",
+   "category": "Desktop tasks",
+   "date": "2026-12-26",
+   "org": "Swayam Shah",
+   "maker": "community",
+   "description": "Computer-use agents read a CV and complete job application forms; a run succeeds only when every field is saved correctly, with time and cost reported.",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://0xtigerclaw.github.io/skybench/",
+   "code": "https://github.com/0xtigerclaw/skybench"
+  },
   {
    "name": "3DGameAgentBench",
    "domain": "coding",
@@ -337,6 +368,22 @@
    "code": "https://github.com/worldEngineDev/WEDex-Harness"
   },
   {
+   "name": "ArchReproBench",
+   "domain": "computer-use",
+   "category": "Scientific and creative software",
+   "date": "2026-12-23",
+   "org": "Yi Wang",
+   "maker": "community",
+   "description": "Agents rebuild real buildings in Blender from three photographs within 30 minutes; AI judges compare anonymous renders in pairs.",
+   "size": "27 views of 24 buildings",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://yiwang3.github.io/ArchReproBench/en.html",
+   "code": "https://github.com/YIWANG3/ArchReproBench"
+  },
+  {
    "name": "BabelTox",
    "domain": "safety",
    "category": "Prompt injection",
@@ -350,6 +397,22 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2612.39352",
    "code": "https://github.com/ARAVIND281/babeltox"
+  },
+  {
+   "name": "BenchImpossible",
+   "domain": "security",
+   "category": "Multi-task suites",
+   "date": "2026-12-23",
+   "org": "University of Science and Technology of China",
+   "maker": "academia",
+   "description": "Coding agents work out hidden information from side-channel recordings such as pen motion, network traffic or printer audio; a verifier checks each answer.",
+   "size": "60 tasks",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.39025",
+   "code": "https://github.com/dakfjalka/BenchImpossible-release"
   },
   {
    "name": "CRRBench",
@@ -381,6 +444,22 @@
    "featured": false,
    "agentic": false,
    "paper": "https://arxiv.org/abs/2612.38250"
+  },
+  {
+   "name": "DECIBEL",
+   "domain": "instruction-chat",
+   "category": "Judges and reward models",
+   "date": "2026-12-23",
+   "org": "University of Southern California",
+   "maker": "academia",
+   "description": "Measures how answer order, authority claims and other irrelevant cues shift the probabilities of decision models used as judges, compared with their backbone LLMs.",
+   "size": "7 bias tests",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "site": "https://decibel-audit.github.io/",
+   "code": "https://github.com/DECIBEL-Audit/DECIBEL"
   },
   {
    "name": "DocLayout-MM-RAG Bench",
@@ -460,6 +539,22 @@
    "code": "https://github.com/Snehasis5/HAWTHORNEBench"
   },
   {
+   "name": "HEC-HMS Agent Benchmark",
+   "domain": "science",
+   "category": "Earth and space science",
+   "date": "2026-12-23",
+   "org": "Assaad Mrad",
+   "maker": "community",
+   "description": "Agents build and calibrate a flood model of a real watershed from one year of records; scored on measured streamflow over two unseen years.",
+   "size": "13 watersheds",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://mradassaad.github.io/hms-agent/",
+   "code": "https://github.com/mradassaad/hms-agent-bench"
+  },
+  {
    "name": "IndicDetX",
    "domain": "multilingual",
    "category": "Agents and broad suites",
@@ -474,6 +569,22 @@
    "agentic": false,
    "paper": "https://arxiv.org/abs/2612.38423",
    "data": "https://huggingface.co/CobuildX-AI"
+  },
+  {
+   "name": "Kintsugi Bench",
+   "domain": "embodied",
+   "category": "Spatial reasoning on images",
+   "date": "2026-12-23",
+   "org": "Bonseki",
+   "maker": "company",
+   "description": "Agents reassemble shattered 2D images and 3D objects from shuffled pieces, some missing; scored by how closely the result matches the original.",
+   "size": "37 tasks",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://kintsugibench.com",
+   "code": "https://github.com/bonseki/kintsugibench-public"
   },
   {
    "name": "LatentRisk-JA",
@@ -562,6 +673,21 @@
    "data": "https://huggingface.co/datasets/CostaliyA/See2Work"
   },
   {
+   "name": "Skydive Game Bench",
+   "domain": "games",
+   "category": "Video games",
+   "date": "2026-12-23",
+   "org": "Wang Feng",
+   "maker": "community",
+   "description": "Computer-use agents play browser games that keep running at real speed while they think; each game passed in time earns two points.",
+   "size": "50 games",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "code": "https://github.com/waple0820/skydive-game-bench"
+  },
+  {
    "name": "AlienLab",
    "domain": "science",
    "category": "Scientific discovery",
@@ -627,6 +753,23 @@
    "agentic": true,
    "site": "https://labs.scale.com/agentco",
    "data": "https://huggingface.co/datasets/ScaleAI/enterprise-atlas-agentic-co"
+  },
+  {
+   "name": "MoMoBench",
+   "domain": "computer-use",
+   "category": "Scientific and creative software",
+   "date": "2026-12-22",
+   "org": "Baidu",
+   "maker": "ai-lab",
+   "description": "Agents turn production briefs into native Blender projects with models and motion; automated checks across the whole timeline score quality and penalise defects.",
+   "size": "303 briefs",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://ernie-research.github.io/MoMoBench/",
+   "code": "https://github.com/ernie-research/MoMoBench",
+   "data": "https://huggingface.co/datasets/ernie-research/MoMoBench"
   },
   {
    "name": "OligoBench",
@@ -791,6 +934,22 @@
    "site": "https://liixtt.github.io/BeyondDRC/",
    "code": "https://github.com/LiixTT/BeyondDRC",
    "data": "https://huggingface.co/datasets/LiixT/BeyondDRC"
+  },
+  {
+   "name": "BG-100",
+   "domain": "coding",
+   "category": "Building apps, sites and programs",
+   "date": "2026-12-21",
+   "org": "The Hong Kong University of Science and Technology (Guangzhou); Tencent",
+   "maker": "academia",
+   "description": "Coding agents turn written board game rules into Python engines; hidden tests replay move sequences and compare them with verified reference engines.",
+   "size": "100 games, 9,624 tests",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.34655",
+   "code": "https://github.com/NineAbyss/BG-100"
   },
   {
    "name": "CyberWarBench",
@@ -1075,6 +1234,24 @@
    "site": "https://ys-imtech.github.io/projects/EmbodiedStudio/",
    "code": "https://github.com/YS-IMTech/EmbodiedStudio",
    "data": "https://huggingface.co/datasets/ysmikey/RoboCha-40"
+  },
+  {
+   "name": "DuplexCUA-Bench",
+   "domain": "computer-use",
+   "category": "Desktop tasks",
+   "date": "2026-12-19",
+   "org": "CyboPal Lab; Chinese Academy of Sciences; Tsinghua University",
+   "maker": "academia",
+   "description": "Voice agents operate web and macOS apps while users interrupt, correct or talk to others; code checks the final application state.",
+   "size": "1,116 items",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.32416",
+   "site": "https://lab.cybopal.com/full-duplex-cua-bench",
+   "code": "https://github.com/cybopal/full-duplex-cua-bench",
+   "data": "https://huggingface.co/datasets/cybopal/full-duplex-cua-bench"
   },
   {
    "name": "EgoChemBench",
@@ -1400,6 +1577,23 @@
    "agentic": true,
    "site": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/",
    "data": "https://huggingface.co/datasets/mercor/apex-agents-pro"
+  },
+  {
+   "name": "ARC-AGI-3D",
+   "domain": "embodied",
+   "category": "Embodied agents and planning",
+   "date": "2026-12-17",
+   "org": "InfRec; University of the Chinese Academy of Sciences",
+   "maker": "academia",
+   "description": "Simulated robots carry out household and workplace tasks given explicit or abstract goals; scored by the share of task variants solved.",
+   "size": "48 tasks, 96 variants",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.28817",
+   "site": "https://tulirous.github.io/ARC-AGI-3D/",
+   "code": "https://github.com/Tulirous/ARC-AGI-3D"
   },
   {
    "name": "AutoCV-Bench",
@@ -2685,6 +2879,24 @@
    "site": "https://andromede.ai/research/w3b"
   },
   {
+   "name": "DuplexWorld-Omni",
+   "domain": "multimodal",
+   "category": "Spoken dialogue and voice agents",
+   "date": "2026-12-09",
+   "org": "University of Maryland, College Park; Centific",
+   "maker": "academia",
+   "description": "Assistants watch, listen, talk and use tools at once on live calls in five simulated worlds; scored on completing all three task stages.",
+   "size": "360 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.14354",
+   "site": "https://duplexworld.github.io/omni/",
+   "code": "https://github.com/duplexworld/duplexworld-benchmark",
+   "data": "https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni"
+  },
+  {
    "name": "ExploitBench PLUS",
    "domain": "security",
    "category": "Vulnerability reproduction and exploitation",
@@ -3058,6 +3270,22 @@
    "data": "https://huggingface.co/datasets/Eason-nuo/OntologyBench"
   },
   {
+   "name": "RSI4S-Bench",
+   "domain": "science",
+   "category": "Scientific discovery",
+   "date": "2026-12-07",
+   "org": "Peking University; Peng Cheng Laboratory",
+   "maker": "academia",
+   "description": "Agents run multi-round research projects based on published studies and may rewrite their own research programs; scored on scientific results under a limited budget.",
+   "size": "48 projects",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.10785",
+   "code": "https://github.com/PKU-YuanGroup/RSI4S"
+  },
+  {
    "name": "HER-Bench",
    "domain": "autonomy",
    "category": "Agents improving agents",
@@ -3155,6 +3383,21 @@
    "paper": "https://www.minimax.io/blog/finance-last-exam",
    "site": "https://financelastexam.ai/",
    "code": "https://github.com/MiniMax-AI/Finance-Last-Exam"
+  },
+  {
+   "name": "matplotgym",
+   "domain": "science",
+   "category": "Literature and research coding",
+   "date": "2026-12-05",
+   "org": "Tuva AI",
+   "maker": "company",
+   "description": "Models recreate published scientific figures from raw data and the claim each supports; six deterministic checks compare the plotting decisions with the original.",
+   "size": "668 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.08586"
   },
   {
    "name": "PrimePCB",
@@ -3439,6 +3682,22 @@
    "data": "https://huggingface.co/datasets/GeneralAnalysis/deepcve-public"
   },
   {
+   "name": "MedDM-Bench",
+   "domain": "medicine",
+   "category": "Diagnosis and clinical reasoning",
+   "date": "2026-12-03",
+   "org": "East China Normal University; Alibaba DAMO Academy",
+   "maker": "academia",
+   "description": "Models predict clinical findings and risks from linked chest radiographs and hospital records; scored on discrimination, calibration and error detection.",
+   "size": "14 tasks, 10,021 records",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.05872",
+   "code": "https://github.com/byhwhite/MedDM-Bench"
+  },
+  {
    "name": "NeoSigma Enterprise Bench",
    "domain": "professional",
    "category": "Workplace and office agents",
@@ -3513,6 +3772,24 @@
    "agentic": true,
    "site": "https://snorkel.ai/leaderboard/revenuebench/",
    "code": "https://github.com/snorkel-ai/RevBench"
+  },
+  {
+   "name": "WBench-Long",
+   "domain": "world-models",
+   "category": "Interactive and 3D generation",
+   "date": "2026-12-03",
+   "org": "Fudan University; Meituan LongCat",
+   "maker": "academia",
+   "description": "Interactive world models follow navigation commands for one minute to one hour; scored on control accuracy and on recognising places when they return.",
+   "size": "840 sessions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2612.05396",
+   "site": "https://meituan-longcat.github.io/WBench/long/",
+   "code": "https://github.com/meituan-longcat/WBench",
+   "data": "https://huggingface.co/datasets/meituan-longcat/WBench-Long"
   },
   {
    "name": "FantasticML",
@@ -3927,6 +4204,24 @@
    "featured": false,
    "agentic": true,
    "site": "https://snorkel.ai/leaderboard/snorkel-manufacturing/"
+  },
+  {
+   "name": "C2A Bench (Context2Agent)",
+   "domain": "tool-use",
+   "category": "Customer service",
+   "date": "2026-11-30",
+   "org": "Observe.AI; New Measure",
+   "maker": "company",
+   "description": "Coding agents build a customer support agent from messy company documents, then update it as policies change; scored on simulated customer tickets resolved.",
+   "size": "668 tickets",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2611.40555",
+   "site": "https://c2abench.com/",
+   "code": "https://github.com/c2a-bench/c2a-bench",
+   "data": "https://huggingface.co/datasets/observeai/c2a-bench"
   },
   {
    "name": "Envil",
@@ -5782,6 +6077,23 @@
    "featured": true,
    "agentic": false,
    "site": "https://www.vals.ai/benchmarks/legal_index"
+  },
+  {
+   "name": "Compact-Bench",
+   "domain": "coding",
+   "category": "Repository issues and features",
+   "date": "2026-10-22",
+   "org": "University of Science and Technology of China",
+   "maker": "academia",
+   "description": "Measures what coding agents lose when a long session is summarised: whether repository repairs still pass tests, and which details survive.",
+   "size": "35 repairs, 146 sessions, 106 chains",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2610.31710",
+   "code": "https://github.com/cai-jianfeng/compact-bench",
+   "data": "https://huggingface.co/datasets/caijanfeng/compact-bench"
   },
   {
    "name": "Vals Inference Provider Index",
@@ -8082,6 +8394,22 @@
    "site": "https://www.hud.ai/blog/assemble-benchmark",
    "code": "https://github.com/hud-evals/assemble-bench",
    "data": "https://huggingface.co/datasets/hud-evals/AssembleBench"
+  },
+  {
+   "name": "MerchantBench",
+   "domain": "autonomy",
+   "category": "Running a business",
+   "date": "2026-07-31",
+   "org": "Alibaba Group; Zhejiang University",
+   "maker": "ai-lab",
+   "description": "Agents run an online shop for 365 simulated days, sourcing, listing and pricing products; scored by final net assets against human participants.",
+   "size": "98,843 products, 26 tools",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2607.28956",
+   "code": "https://github.com/KhanCold/merchantbench"
   },
   {
    "name": "ReviewBench (LangChain)",
@@ -10700,6 +11028,23 @@
    "paper": "https://arxiv.org/abs/2604.18584",
    "code": "https://github.com/ShadeAlsha/MathNet",
    "data": "https://huggingface.co/datasets/ShadenA/MathNet"
+  },
+  {
+   "name": "TxRCA-Bench",
+   "domain": "security",
+   "category": "Security operations and defense",
+   "date": "2026-04-18",
+   "org": "OtterSec",
+   "maker": "company",
+   "description": "Agents find the root cause of real DeFi exploits from a transaction hash and on-chain data alone; two LLM judges grade each explanation.",
+   "size": "70 exploits",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.10624",
+   "site": "https://sahua.ng/posts/txrca-bench/",
+   "code": "https://github.com/sahuang/txrca-bench"
   },
   {
    "name": "DELEGATE52",

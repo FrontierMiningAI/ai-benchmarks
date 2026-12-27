@@ -2,17 +2,18 @@
 
 Calling functions, APIs and MCP servers correctly, and service conversations that run on tools.
 
-59 benchmarks (48 open, 7 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=tool-use)
+60 benchmarks (49 open, 7 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=tool-use)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Customer service](#customer-service) (14) · [MCP servers](#mcp-servers) (13) · [Function calling](#function-calling) (12) · [Enterprise workflows and APIs](#enterprise-workflows-and-apis) (8) · [Voice and contact centers](#voice-and-contact-centers) (6) · [Memory and long context](#memory-and-long-context) (3) · [Tool selection and retrieval](#tool-selection-and-retrieval) (3)
+Sub-categories: [Customer service](#customer-service) (15) · [MCP servers](#mcp-servers) (13) · [Function calling](#function-calling) (12) · [Enterprise workflows and APIs](#enterprise-workflows-and-apis) (8) · [Voice and contact centers](#voice-and-contact-centers) (6) · [Memory and long context](#memory-and-long-context) (3) · [Tool selection and retrieval](#tool-selection-and-retrieval) (3)
 
 ## Customer service
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **adherence-bench**<br><sub>🟢 open · 🤖 agent<br>Decagon (company) · 100</sub> | Dec&nbsp;3,&nbsp;2026 | Agents serve simulated customers of five businesses, finding and following procedures; each step graded; pass rate, latency, cost. | [code](https://github.com/decagon-labs/adherence-bench) · [site](https://decagon.ai/blog/arcus-and-adherence-bench) |
+| **C2A Bench (Context2Agent)**<br><sub>🟢 open · 🤖 agent<br>Observe.AI; New Measure (company) · 668 tickets</sub> | Nov&nbsp;30,&nbsp;2026 | Coding agents build a customer support agent from messy company documents, then update it as policies change; scored on simulated customer tickets resolved. | [paper](https://arxiv.org/abs/2611.40555) · [code](https://github.com/c2a-bench/c2a-bench) · [data](https://huggingface.co/datasets/observeai/c2a-bench) · [site](https://c2abench.com/) |
 | **T1-Bench**<br><sub>🟢 open · 🤖 agent<br>Capital One (company)</sub> | Jun&nbsp;9,&nbsp;2026 | Customer-facing multi-domain agent benchmark with interleaved scenarios, simulated users, deterministic data and executable tools across 25 domains. | [paper](https://arxiv.org/abs/2606.11070) |
 | **STATE-Bench**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 450</sub> | May&nbsp;2026 | Agents use domain tools, a sandbox database and a simulated user for travel, support and shopping tasks; pass@1, pass^5 and cost. | [code](https://github.com/microsoft/STATE-Bench) |
 | **τ³-bench** ★<br><sub>🟢 open · 🤖 agent<br>Sierra (company)</sub> | Mar&nbsp;18,&nbsp;2026 | Third τ-bench release adding knowledge-base retrieval (banking) and full-duplex voice evaluation to the τ² domains and leaderboard. | [code](https://github.com/sierra-research/tau2-bench) · [site](https://taubench.com/) |
