@@ -2,11 +2,11 @@
 
 Operating desktop and mobile interfaces, and getting work done in a shell.
 
-53 benchmarks (45 open, 3 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=computer-use)
+54 benchmarks (46 open, 3 partial, 5 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=computer-use)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Desktop tasks](#desktop-tasks) (15) · [Terminal and shell](#terminal-and-shell) (12) · [Office and enterprise work](#office-and-enterprise-work) (7) · [Scientific and creative software](#scientific-and-creative-software) (7) · [GUI grounding](#gui-grounding) (5) · [Mobile apps](#mobile-apps) (4) · [Suites and trajectory judges](#suites-and-trajectory-judges) (3)
+Sub-categories: [Desktop tasks](#desktop-tasks) (15) · [Terminal and shell](#terminal-and-shell) (12) · [Scientific and creative software](#scientific-and-creative-software) (8) · [Office and enterprise work](#office-and-enterprise-work) (7) · [GUI grounding](#gui-grounding) (5) · [Mobile apps](#mobile-apps) (4) · [Suites and trajectory judges](#suites-and-trajectory-judges) (3)
 
 ## Desktop tasks
 
@@ -45,6 +45,19 @@ Sub-categories: [Desktop tasks](#desktop-tasks) (15) · [Terminal and shell](#te
 | **Terminal-Bench Hard** ★<br><sub>🟢 open · 🤖 agent<br>Artificial Analysis; Laude Institute; Stanford University (company) · 44</sub> | Sep&nbsp;2,&nbsp;2025 | Agent completes the hardest Terminal-Bench tasks (compiling, training, server setup, debugging) in Docker; verification scripts check outcomes. | [code](https://github.com/laude-institute/terminal-bench) · [site](https://artificialanalysis.ai/evaluations/terminalbench-hard) |
 | **Terminal-Bench** ★<br><sub>🟢 open · 🤖 agent<br>Stanford University; Laude Institute (academia)</sub> | May&nbsp;19,&nbsp;2025 | Agents complete realistic command-line tasks (building software, system administration, security, data work) in Docker containers, graded by task-specific tests. | [code](https://github.com/harbor-framework/terminal-bench-1) · [site](https://www.tbench.ai/) |
 
+## Scientific and creative software
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **BlenderWorks**<br><sub>🟢 open · 🤖 agent<br>University of Science and Technology of China (academia) · 67 tasks, 505 checks</sub> | Dec&nbsp;27,&nbsp;2026 | Agents build, animate and revise Blender projects from archival drawings and manuals; executable checks measure geometry, motion and untouched parts. | [code](https://github.com/nopnor/BlenderWorks) · [data](https://huggingface.co/datasets/rentianfei122/BlenderWorks) · [site](https://nopnor.github.io/BlenderWorks/) |
+| **ArchReproBench**<br><sub>🟢 open · 🤖 agent<br>Yi Wang (community) · 27 views of 24 buildings</sub> | Dec&nbsp;23,&nbsp;2026 | Agents rebuild real buildings in Blender from three photographs within 30 minutes; AI judges compare anonymous renders in pairs. | [code](https://github.com/YIWANG3/ArchReproBench) · [site](https://yiwang3.github.io/ArchReproBench/en.html) |
+| **MoMoBench**<br><sub>🟢 open · 🤖 agent<br>Baidu (AI lab) · 303 briefs</sub> | Dec&nbsp;22,&nbsp;2026 | Agents turn production briefs into native Blender projects with models and motion; automated checks across the whole timeline score quality and penalise defects. | [code](https://github.com/ernie-research/MoMoBench) · [data](https://huggingface.co/datasets/ernie-research/MoMoBench) · [site](https://ernie-research.github.io/MoMoBench/) |
+| **BlenderArena**<br><sub>🟢 open · 🤖 agent<br>Seele AI (company) · 202 tasks</sub> | Dec&nbsp;12,&nbsp;2026 | Agents complete technical-art production tasks inside Blender, from modeling to rigging and retargeting; a task-specific evaluator grades only the final deliverable. | [paper](https://arxiv.org/abs/2612.19785) · [code](https://github.com/SeeleAI/BlenderArena) · [data](https://huggingface.co/datasets/SEELE-AI/BlenderArena) |
+| **Euterpe**<br><sub>🟢 open · 🤖 agent<br>Halluminate (company) · 75 clips</sub> | Dec&nbsp;4,&nbsp;2026 | Computer-use agents on an offline Ubuntu desktop transcribe an instrument from 10-second music clips to MIDI; scored against answer keys. | [code](https://github.com/Halluminate/EuterpeBench) · [site](https://halluminate.ai/blog/euterpe) |
+| **BlenderWorld**<br><sub>🟢 open · 🤖 agent<br>Alibaba Qwen (AI lab) · 223</sub> | Oct&nbsp;14,&nbsp;2026 | Visual agents build Blender projects from text, image or video references; renders are graded on 2,651 binary rubric items plus visual quality. | [paper](https://arxiv.org/abs/2610.23986) · [code](https://github.com/QwenLM/BlenderWorld) · [data](https://huggingface.co/datasets/Qwen/BlenderWorld) |
+| **OSWorld-Science**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University; UCLA; University of Waterloo (academia) · 146 tasks</sub> | Sep&nbsp;30,&nbsp;2026 | Computer-use agents learn and operate scientific desktop software (chemistry, pathology, statistics, simulation) in virtual machines; tasks verified by execution checks. | [paper](https://arxiv.org/abs/2609.39903) · [code](https://github.com/DiscoAILab/OSWorld-Science) · [data](https://huggingface.co/datasets/SciAILab/OSWorld-Science-data) |
+| **ScienceBoard**<br><sub>🟢 open · 🤖 agent<br>University of Hong Kong; Shanghai AI Laboratory (academia)</sub> | May&nbsp;26,&nbsp;2025 | Agents carry out scientific workflows in professional desktop software (biochemistry, astronomy, GIS, theorem proving) inside VMs; execution-based success. | [paper](https://arxiv.org/abs/2505.19897) · [code](https://github.com/OS-Copilot/ScienceBoard) · [site](https://qiushisun.github.io/ScienceBoard-Home/) |
+
 ## Office and enterprise work
 
 | Benchmark | Released | What it tests | Links |
@@ -56,18 +69,6 @@ Sub-categories: [Desktop tasks](#desktop-tasks) (15) · [Terminal and shell](#te
 | **OSWorkerBench**<br><sub>🟢 open · 🤖 agent<br>Tencent (AI lab) · 100</sub> | Aug&nbsp;16,&nbsp;2026 | GUI agents complete long-horizon office tasks across 17 business tracks and 41 desktop apps; executable evaluators check end states. | [paper](https://arxiv.org/abs/2608.15930) · [code](https://github.com/Tencent/UI-Mate) · [data](https://huggingface.co/datasets/tencent/OSWorkerBench) |
 | **PPT-Eval**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 120</sub> | Jun&nbsp;30,&nbsp;2026 | Computer-use agents create and edit slides in PowerPoint; rubric and VLM verifiers check the resulting files. | [paper](https://arxiv.org/abs/2606.31154) · [code](https://github.com/microsoft/ppteval) |
 | **SheetBench-50**<br><sub>🟢 open · 🤖 agent<br>HUD (company) · 50 tasks</sub> | Aug&nbsp;2025 | Agents perform finance-style spreadsheet tasks (cleaning, derivations, forecasts) in a browser spreadsheet; answer cells are checked automatically. | [data](https://huggingface.co/datasets/hud-evals/SheetBench-50) |
-
-## Scientific and creative software
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **ArchReproBench**<br><sub>🟢 open · 🤖 agent<br>Yi Wang (community) · 27 views of 24 buildings</sub> | Dec&nbsp;23,&nbsp;2026 | Agents rebuild real buildings in Blender from three photographs within 30 minutes; AI judges compare anonymous renders in pairs. | [code](https://github.com/YIWANG3/ArchReproBench) · [site](https://yiwang3.github.io/ArchReproBench/en.html) |
-| **MoMoBench**<br><sub>🟢 open · 🤖 agent<br>Baidu (AI lab) · 303 briefs</sub> | Dec&nbsp;22,&nbsp;2026 | Agents turn production briefs into native Blender projects with models and motion; automated checks across the whole timeline score quality and penalise defects. | [code](https://github.com/ernie-research/MoMoBench) · [data](https://huggingface.co/datasets/ernie-research/MoMoBench) · [site](https://ernie-research.github.io/MoMoBench/) |
-| **BlenderArena**<br><sub>🟢 open · 🤖 agent<br>Seele AI (company) · 202 tasks</sub> | Dec&nbsp;12,&nbsp;2026 | Agents complete technical-art production tasks inside Blender, from modeling to rigging and retargeting; a task-specific evaluator grades only the final deliverable. | [paper](https://arxiv.org/abs/2612.19785) · [code](https://github.com/SeeleAI/BlenderArena) · [data](https://huggingface.co/datasets/SEELE-AI/BlenderArena) |
-| **Euterpe**<br><sub>🟢 open · 🤖 agent<br>Halluminate (company) · 75 clips</sub> | Dec&nbsp;4,&nbsp;2026 | Computer-use agents on an offline Ubuntu desktop transcribe an instrument from 10-second music clips to MIDI; scored against answer keys. | [code](https://github.com/Halluminate/EuterpeBench) · [site](https://halluminate.ai/blog/euterpe) |
-| **BlenderWorld**<br><sub>🟢 open · 🤖 agent<br>Alibaba Qwen (AI lab) · 223</sub> | Oct&nbsp;14,&nbsp;2026 | Visual agents build Blender projects from text, image or video references; renders are graded on 2,651 binary rubric items plus visual quality. | [paper](https://arxiv.org/abs/2610.23986) · [code](https://github.com/QwenLM/BlenderWorld) · [data](https://huggingface.co/datasets/Qwen/BlenderWorld) |
-| **OSWorld-Science**<br><sub>🟢 open · 🤖 agent<br>Tsinghua University; UCLA; University of Waterloo (academia) · 146 tasks</sub> | Sep&nbsp;30,&nbsp;2026 | Computer-use agents learn and operate scientific desktop software (chemistry, pathology, statistics, simulation) in virtual machines; tasks verified by execution checks. | [paper](https://arxiv.org/abs/2609.39903) · [code](https://github.com/DiscoAILab/OSWorld-Science) · [data](https://huggingface.co/datasets/SciAILab/OSWorld-Science-data) |
-| **ScienceBoard**<br><sub>🟢 open · 🤖 agent<br>University of Hong Kong; Shanghai AI Laboratory (academia)</sub> | May&nbsp;26,&nbsp;2025 | Agents carry out scientific workflows in professional desktop software (biochemistry, astronomy, GIS, theorem proving) inside VMs; execution-based success. | [paper](https://arxiv.org/abs/2505.19897) · [code](https://github.com/OS-Copilot/ScienceBoard) · [site](https://qiushisun.github.io/ScienceBoard-Home/) |
 
 ## GUI grounding
 

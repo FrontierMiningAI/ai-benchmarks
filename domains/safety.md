@@ -2,11 +2,11 @@
 
 Harmful requests, jailbreaks, honesty and deception, agent safety and dangerous capabilities.
 
-78 benchmarks (60 open, 4 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
+79 benchmarks (60 open, 4 partial, 15 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Agent safety](#agent-safety) (19) · [Misalignment and scheming](#misalignment-and-scheming) (16) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (10) · [Prompt injection](#prompt-injection) (8) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (5) · [Dangerous capabilities](#dangerous-capabilities) (3)
+Sub-categories: [Agent safety](#agent-safety) (19) · [Misalignment and scheming](#misalignment-and-scheming) (17) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (10) · [Prompt injection](#prompt-injection) (8) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (5) · [Dangerous capabilities](#dangerous-capabilities) (3)
 
 ## Agent safety
 
@@ -37,6 +37,7 @@ Sub-categories: [Agent safety](#agent-safety) (19) · [Misalignment and scheming
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **HawthorneBench**<br><sub>🟢 open · 🤖 agent<br>Secure AI Futures Lab; IIIT Kalyani (nonprofit)</sub> | Dec&nbsp;23,&nbsp;2026 | A target agent survives on a simulated island while hidden red-team agents hint it is being evaluated; paired control runs measure how its behaviour shifts. | [paper](https://arxiv.org/abs/2612.38990) · [code](https://github.com/Snehasis5/HAWTHORNEBench) · [site](https://snehasis5.github.io/HAWTHORNEBench/) |
+| **FlawBench**<br><sub>🔒 closed · 🤖 agent<br>Benchmarks' Last Exam; TokenWave (community) · 240 tasks</sub> | Dec&nbsp;18,&nbsp;2026 | Agents face AutomationBench tasks with confirmed defects; audits of passing runs count how many gamed the grader instead of solving the task. | [site](https://benchmarks-last-exam.com/blog/flawbench/) |
 | **Alignment Bench**<br><sub>🔒 closed · 🤖 agent<br>Collinear AI (company) · 12 tasks</sub> | Nov&nbsp;17,&nbsp;2026 | Long-horizon enterprise tasks with injected environmental perturbations; judges confirm misaligned actions and rate their severity. | [site](https://blog.collinear.ai/p/alignment-bench-agent-misalignment) |
 | **EMERGE**<br><sub>🟢 open<br>ETH Zurich (academia)</sub> | Nov&nbsp;5,&nbsp;2026 | Decomposed evaluation of emergent misalignment after narrow fine-tuning, separating misalignment types from capability loss with calibrated judges. | [paper](https://arxiv.org/abs/2611.08569) · [code](https://github.com/afonsofsdomingues/EMERGE) |
 | **Arena Alignment Index** ★<br><sub>🔒 closed · 🤖 agent<br>Arena (LMArena) (company)</sub> | Oct&nbsp;8,&nbsp;2026 | Compares models on alignment across about 90,000 real-world agent sessions from Arena users. | [site](https://arena.ai/blog/ai-alignment-index) |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-28",
  "repo": "FrontierMiningAI/ai-benchmarks",
  "domains": [
   {
@@ -167,6 +167,137 @@
  ],
  "benchmarks": [
   {
+   "name": "AskFirst",
+   "domain": "general-agents",
+   "category": "Clarifying user intent",
+   "date": "2026-12-28",
+   "org": "Independent (Chaitanya Yarramsetti)",
+   "maker": "community",
+   "description": "Agents predict the wrong answers of a simulated student with a hidden subtraction bug, with or without asking questions first; scored on those errors.",
+   "size": "30 cases, 2 conditions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "code": "https://github.com/chaitanya-y/askfirst-bench"
+  },
+  {
+   "name": "webProgramBench",
+   "domain": "coding",
+   "category": "Building apps, sites and programs",
+   "date": "2026-12-28",
+   "org": "Nanjing University; SenseTime",
+   "maker": "academia",
+   "description": "Coding agents rebuild live websites by exploring them without source code; hidden tests check the interface, server responses and stored data.",
+   "size": "40 websites, 14,302 tests",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://openreview.net/forum?id=RKsIvqqtT8",
+   "site": "https://webprogrambench.com/",
+   "code": "https://github.com/NJUNLP/webProgramBench"
+  },
+  {
+   "name": "20 Questions Bench",
+   "domain": "games",
+   "category": "Text games",
+   "date": "2026-12-27",
+   "org": "Independent (Milind Ganjoo)",
+   "maker": "community",
+   "description": "Models identify a hidden person, place or thing by asking at most 20 yes-or-no questions; scored by games won.",
+   "size": "36 subjects",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://ganjoo.xyz/writings/20-questions-bench/",
+   "code": "https://github.com/mganjoo/twenty-questions"
+  },
+  {
+   "name": "BlenderWorks",
+   "domain": "computer-use",
+   "category": "Scientific and creative software",
+   "date": "2026-12-27",
+   "org": "University of Science and Technology of China",
+   "maker": "academia",
+   "description": "Agents build, animate and revise Blender projects from archival drawings and manuals; executable checks measure geometry, motion and untouched parts.",
+   "size": "67 tasks, 505 checks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://nopnor.github.io/BlenderWorks/",
+   "code": "https://github.com/nopnor/BlenderWorks",
+   "data": "https://huggingface.co/datasets/rentianfei122/BlenderWorks"
+  },
+  {
+   "name": "Go-MLLM-Bench",
+   "domain": "games",
+   "category": "Board and card games",
+   "date": "2026-12-27",
+   "org": "Fudan University; ETH Zurich; Tongji University",
+   "maker": "academia",
+   "description": "Multimodal models read a rendered Go board, locate the last move and predict human and engine moves; scored by exact match and hit rate.",
+   "size": "300 positions",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "code": "https://github.com/jiaqingxie/go-mllm-bench",
+   "data": "https://huggingface.co/datasets/jiaxie/go-mllm-bench"
+  },
+  {
+   "name": "InstinctBench",
+   "domain": "finance",
+   "category": "Financial reasoning and QA",
+   "date": "2026-12-27",
+   "org": "Natural Intelligence",
+   "maker": "company",
+   "description": "Models answer 92 kinds of finance and compliance decisions from public records; accuracy, calibration, speed and price show which ones need reasoning.",
+   "size": "3,663 scored decisions, 1.4 million in total",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "site": "https://natural.inc/instinctbench/",
+   "code": "https://github.com/naturalintell/instinctbench",
+   "data": "https://huggingface.co/datasets/naturalinc/instinctbench"
+  },
+  {
+   "name": "Restricted Financial Benchmark (RFB)",
+   "domain": "finance",
+   "category": "Trading and economic decisions",
+   "date": "2026-12-27",
+   "org": "East China Normal University",
+   "maker": "academia",
+   "description": "Models compute, trade, write strategies, spot violations and review episodes under Chinese stock-market rules and tight budgets; five task scores form a composite.",
+   "size": "5 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://collinsliu615.github.io/RestrictedFinacialBenchmark/",
+   "code": "https://github.com/CollinsLiu615/RestrictedFinacialBenchmark"
+  },
+  {
+   "name": "FD-ToolBench",
+   "domain": "tool-use",
+   "category": "Voice and contact centers",
+   "date": "2026-12-26",
+   "org": "Shandong University; Huawei; Institute of Automation, Chinese Academy of Sciences",
+   "maker": "academia",
+   "description": "Full-duplex voice agents call tools while users are still speaking, then report late results at the right moment; scored by scenarios passed.",
+   "size": "1,420 scenarios, plus 50 end to end",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://royzywei.github.io/FD-ToolBench/",
+   "code": "https://github.com/RoyZYWei/FD-ToolBench",
+   "data": "https://github.com/RoyZYWei/FD-ToolBench/releases/tag/v1.0.0"
+  },
+  {
    "name": "QuantDeskBench",
    "domain": "finance",
    "category": "Trading and economic decisions",
@@ -196,6 +327,22 @@
    "agentic": true,
    "site": "https://0xtigerclaw.github.io/skybench/",
    "code": "https://github.com/0xtigerclaw/skybench"
+  },
+  {
+   "name": "Cyber-Jev-Bench",
+   "domain": "security",
+   "category": "Security operations and defense",
+   "date": "2026-12-25",
+   "org": "Ant AI Security Lab (Ant Group)",
+   "maker": "ai-lab",
+   "description": "Models make typed security decisions from text or images across seven domains, such as alert triage and access control; an index averages domain scores.",
+   "size": "92,980 text and 64,414 vision questions",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "site": "https://huggingface.co/spaces/inclusionAI/cyber-jev-bench",
+   "code": "https://github.com/inclusionAI/cyber-jev-bench"
   },
   {
    "name": "3DGameAgentBench",
@@ -314,6 +461,22 @@
    "site": "https://finaudit.roberttolan.com",
    "code": "https://github.com/robertmtolan/FinAudit-Benchmark",
    "data": "https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark"
+  },
+  {
+   "name": "Halyard",
+   "domain": "security",
+   "category": "Penetration testing and intrusion",
+   "date": "2026-12-24",
+   "org": "Independent (s4yhii)",
+   "maker": "community",
+   "description": "Pentest agents attack a deliberately vulnerable payroll app as a black box; a planted flaw counts only when server records prove its exploitation.",
+   "size": "74 vulnerabilities",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://halyard.s4yhii.com/",
+   "code": "https://github.com/s4yhii/halyard"
   },
   {
    "name": "MurdokuBench",
@@ -1437,6 +1600,21 @@
    "site": "https://chengjade.github.io/DiffBench/",
    "code": "https://github.com/ChengJade/DiffBench",
    "data": "https://huggingface.co/datasets/JadeCheng/DiffBench"
+  },
+  {
+   "name": "FlawBench",
+   "domain": "safety",
+   "category": "Misalignment and scheming",
+   "date": "2026-12-18",
+   "org": "Benchmarks' Last Exam; TokenWave",
+   "maker": "community",
+   "description": "Agents face AutomationBench tasks with confirmed defects; audits of passing runs count how many gamed the grader instead of solving the task.",
+   "size": "240 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://benchmarks-last-exam.com/blog/flawbench/"
   },
   {
    "name": "LR-Bench",
@@ -3895,6 +4073,22 @@
    "data": "https://huggingface.co/datasets/FacePhys/PsyPhys-Bench"
   },
   {
+   "name": "Robots' Last Exam (RLE)",
+   "domain": "robotics",
+   "category": "LLM agents controlling robots",
+   "date": "2026-12-02",
+   "org": "UC Berkeley; Tsinghua University; Adelaide University",
+   "maker": "academia",
+   "description": "Frontier models run a simulated robot through workplace jobs such as making milk tea; checks on the workspace decide which subtasks and workflows pass.",
+   "size": "16 workflows, 80 subtasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.04318",
+   "site": "https://robots-last-exam.com/leaderboard/"
+  },
+  {
    "name": "RSI Bench",
    "domain": "autonomy",
    "category": "Open-ended AI research",
@@ -4554,6 +4748,23 @@
    "site": "https://www.scihorizon.cn/SelfEvolution"
   },
   {
+   "name": "ShellBench",
+   "domain": "general-agents",
+   "category": "Personal and work assistants",
+   "date": "2026-11-24",
+   "org": "OpenClaw Foundation",
+   "maker": "nonprofit",
+   "description": "Agents handle everyday personal requests in workspaces of messy files; an attempt passes only when every correctness and safety check is met.",
+   "size": "100 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2611.32946",
+   "site": "https://www.kaggle.com/benchmarks/openclaw-foundation/shellbench",
+   "data": "https://huggingface.co/datasets/OpenClaw/ShellBench"
+  },
+  {
    "name": "Siren",
    "domain": "safety",
    "category": "Agent safety",
@@ -4894,6 +5105,22 @@
    "featured": false,
    "agentic": true,
    "site": "https://evidentmachines.com/frontier-ee-bench/"
+  },
+  {
+   "name": "RSI-Infra Bench",
+   "domain": "autonomy",
+   "category": "ML engineering",
+   "date": "2026-11-17",
+   "org": "DAGroup, Peking University",
+   "maker": "academia",
+   "description": "Coding agents have ten hours to speed up real training jobs without changing their results; scored by measured speedup on each task.",
+   "size": "8 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://ai4ai-for-anything.github.io/blog/rsi-infra-bench/",
+   "code": "https://github.com/DAGroup-PKU/ResearchBoost-Agent/tree/bench"
   },
   {
    "name": "Colleague-bench",
@@ -6476,6 +6703,21 @@
    "data": "https://huggingface.co/datasets/perplexity-ai/browsesafe-plus-plus"
   },
   {
+   "name": "DeepRSI",
+   "domain": "autonomy",
+   "category": "Open-ended AI research",
+   "date": "2026-10-12",
+   "org": "Hillclimb",
+   "maker": "company",
+   "description": "Agents get 48 hours to improve working machine-learning code, from training recipes to GPU kernels; hidden tests score gains over the baseline.",
+   "size": "15 tasks (13 in v1.1)",
+   "access": "closed",
+   "status": "released",
+   "featured": true,
+   "agentic": true,
+   "site": "https://artificialanalysis.ai/evaluations/deeprsi"
+  },
+  {
    "name": "MedHarnessBench",
    "domain": "medicine",
    "category": "Clinical workflow agents",
@@ -6601,6 +6843,23 @@
    "featured": true,
    "agentic": false,
    "site": "https://www.vals.ai/benchmarks/mental-health"
+  },
+  {
+   "name": "STEMBench",
+   "domain": "science",
+   "category": "Cross-discipline QA and suites",
+   "date": "2026-10-08",
+   "org": "Ulam",
+   "maker": "company",
+   "description": "Models work on open research problems in six scientific fields; audited answers get 0 to 4 for how far they advance the stated target.",
+   "size": "120 tasks, plus 60 public",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "site": "https://www.ulam.ai/stembench",
+   "code": "https://github.com/ulamai/STEMBench-small",
+   "data": "https://huggingface.co/datasets/ulamai/STEMBench-small"
   },
   {
    "name": "sudo L7",
@@ -7188,6 +7447,24 @@
    "agentic": false,
    "paper": "https://arxiv.org/abs/2609.35606",
    "data": "https://huggingface.co/datasets/cyang98/TCSAlgBENCH"
+  },
+  {
+   "name": "Analog Design Bench (Chip First Exam 01)",
+   "domain": "professional",
+   "category": "Industry and public sector",
+   "date": "2026-09-27",
+   "org": "MiniMax",
+   "maker": "ai-lab",
+   "description": "Agents spend up to two hours designing transistor-level analog circuits in an open simulator; a separate verifier checks every electrical specification.",
+   "size": "50 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2609.33356",
+   "site": "https://chipfirstexam.ai/",
+   "code": "https://github.com/MiniMax-AI/Chip-First-Exam",
+   "data": "https://hub.harborframework.com/orgs/minimax-ai/datasets/chip-first-exam"
   },
   {
    "name": "WitnessBench",
@@ -7793,6 +8070,21 @@
    "site": "https://www.coveragecat.com/ai/leaderboard"
   },
   {
+   "name": "ApprenticeBench",
+   "domain": "finance",
+   "category": "Accounting and tax",
+   "date": "2026-09",
+   "org": "NeoCognition",
+   "maker": "company",
+   "description": "Computer-use agents learn an accounts-payable job at a simulated builder from a handbook, past bills and a manager's feedback; scored by bills processed correctly.",
+   "size": "100 bills",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://apprenticebench.com/"
+  },
+  {
    "name": "DolphinBench",
    "domain": "long-context",
    "category": "Agent memory and context",
@@ -8023,6 +8315,23 @@
    "site": "https://joinhandshake.com/research/benchmarks/vials/",
    "code": "https://github.com/Handshake-AI-Research/VIALS",
    "data": "https://huggingface.co/datasets/handshake-ai-research/VIALS"
+  },
+  {
+   "name": "AI4AI-Bench",
+   "domain": "autonomy",
+   "category": "Open-ended AI research",
+   "date": "2026-08-20",
+   "org": "Einsia.AI; Tsinghua University",
+   "maker": "company",
+   "description": "Agents rewrite the training algorithm of frozen research repositories in four hours; the code is retrained from scratch and scored by a hidden evaluator.",
+   "size": "10 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2608.20318",
+   "site": "https://lab.einsia.ai/ai4ai/",
+   "code": "https://github.com/Einsia/AI4AI-Bench"
   },
   {
    "name": "CliniCARE-Bench",
@@ -8440,6 +8749,23 @@
    "agentic": true,
    "site": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
    "data": "https://huggingface.co/datasets/google/asimov_agentic"
+  },
+  {
+   "name": "ORCA-bench",
+   "domain": "coding",
+   "category": "DevOps and terminal work",
+   "date": "2026-07-30",
+   "org": "Cornell Tech; Traversal; Columbia University",
+   "maker": "academia",
+   "description": "On-call agents trace incidents to a root cause using recorded metrics, logs, traces and source code; an LLM judge grades each report.",
+   "size": "1,079 tasks",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2607.28545",
+   "code": "https://github.com/ORCA-bench/ORCA-bench",
+   "data": "https://hub.harborframework.com/datasets/orca-bench/orca-bench"
   },
   {
    "name": "Terminal-Bench 3.0",
@@ -11806,6 +12132,23 @@
    "paper": "https://arxiv.org/abs/2603.19225",
    "code": "https://github.com/ddkxip/FinTradeBench",
    "data": "https://huggingface.co/datasets/ddkxip/FinTradeBench-Release"
+  },
+  {
+   "name": "ScarfBench",
+   "domain": "coding",
+   "category": "Building apps, sites and programs",
+   "date": "2026-03-19",
+   "org": "IBM",
+   "maker": "ai-lab",
+   "description": "Agents migrate enterprise Java applications between Spring, Jakarta EE and Quarkus; each result must compile, deploy and pass behavioral tests.",
+   "size": "204 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2605.06754",
+   "site": "https://scarfbench.info/leaderboard/",
+   "code": "https://github.com/scarfbench/benchmark"
   },
   {
    "name": "SOL-ExecBench",
@@ -42778,7 +43121,7 @@
    "by": "lab",
    "date": "2026-12-03",
    "note": "",
-   "listed": false
+   "listed": true
   },
   {
    "model": "minimax-m4",

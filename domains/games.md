@@ -2,11 +2,11 @@
 
 Games, business simulations and text worlds.
 
-41 benchmarks (29 open, 3 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+43 benchmarks (31 open, 3 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (16) · [Board and card games](#board-and-card-games) (6) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (5) · [Minecraft](#minecraft) (4) · [Text games](#text-games) (4)
+Sub-categories: [Video games](#video-games) (16) · [Board and card games](#board-and-card-games) (7) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (5) · [Text games](#text-games) (5) · [Minecraft](#minecraft) (4)
 
 ## Video games
 
@@ -33,6 +33,7 @@ Sub-categories: [Video games](#video-games) (16) · [Board and card games](#boar
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Go-MLLM-Bench**<br><sub>🟢 open<br>Fudan University; ETH Zurich; Tongji University (academia) · 300 positions</sub> | Dec&nbsp;27,&nbsp;2026 | Multimodal models read a rendered Go board, locate the last move and predict human and engine moves; scored by exact match and hit rate. | [code](https://github.com/jiaqingxie/go-mllm-bench) · [data](https://huggingface.co/datasets/jiaxie/go-mllm-bench) |
 | **Social Lens**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community) · 200 games</sub> | Dec&nbsp;22,&nbsp;2026 | Models play mixed-model Mafia and Avalon and privately report their beliefs; scored against chance on reading others, persuasion, deception and cooperation. | [paper](https://arxiv.org/abs/2612.38043) · [code](https://github.com/Social-Lens/social-lens) · [site](https://social-lens.github.io/) |
 | **Earthborne Rangers (EBR-bench)** ★<br><sub>🔒 closed · 🤖 agent<br>Epoch AI (nonprofit)</sub> | Jul&nbsp;2026 | Models play an unfamiliar cooperative board game over repeated playthroughs, scored by the share of 21 campaign objectives completed. | [site](https://epoch.ai/benchmarks/ebr-bench) |
 | **Poker Agent** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 20,000 hands</sub> | Dec&nbsp;2025 | Models play poker against each other and are ranked by the money they win. | [site](https://www.vals.ai/benchmarks/poker_agent) |
@@ -61,6 +62,16 @@ Sub-categories: [Video games](#video-games) (16) · [Board and card games](#boar
 | **BabaIsBench**<br><sub>🟢 open · 🤖 agent<br>Quesma (company) · 23</sub> | Jul&nbsp;16,&nbsp;2026 | Agents play Baba Is You levels through a text interface, rewriting rules to win; compared on levels solved, pass@k, time and cost. | [code](https://github.com/stared/baba-is-harbor) · [site](https://quesma.com/benchmarks/babaisbench/) |
 | **Chess Puzzles** ★<br><sub>🟢 open<br>Epoch AI (nonprofit) · 100</sub> | Dec&nbsp;10,&nbsp;2025 | Models receive a chess position in FEN and must give the single best move, scored by exact match with a Stockfish-derived key. | [code](https://github.com/epoch-research/chess-puzzles-mirror) · [site](https://epoch.ai/benchmarks/chess-puzzles) |
 
+## Text games
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **20 Questions Bench**<br><sub>🟢 open · 🤖 agent<br>Independent (Milind Ganjoo) (community) · 36 subjects</sub> | Dec&nbsp;27,&nbsp;2026 | Models identify a hidden person, place or thing by asking at most 20 yes-or-no questions; scored by games won. | [code](https://github.com/mganjoo/twenty-questions) · [site](https://ganjoo.xyz/writings/20-questions-bench/) |
+| **D20 Bench**<br><sub>🟢 open<br>D20 Adventures (community) · 5 playthroughs, 48 ruling probes</sub> | Dec&nbsp;3,&nbsp;2026 | Models act as game master in a 5E tabletop engine through scripted playthroughs and single-turn rulings; every ruling and state change is graded in code. | [code](https://github.com/johnpolacek/d20adventures.com) · [site](https://d20bench.com) |
+| **TextQuests**<br><sub>🟢 open · 🤖 agent<br>Center for AI Safety; Carnegie Mellon University; Gray Swan AI (nonprofit) · 25 games</sub> | Jul&nbsp;31,&nbsp;2025 | Classic Infocom interactive fiction games played without external tools; scored by game progress and harmful actions over long contexts. | [paper](https://arxiv.org/abs/2507.23701) · [code](https://github.com/centerforaisafety/textquests) · [site](https://www.textquests.ai/) |
+| **TALES**<br><sub>🟢 open · 🤖 agent<br>Microsoft Research Montréal; UC San Diego; Johns Hopkins University (AI lab)</sub> | Apr&nbsp;19,&nbsp;2025 | Suite of synthetic and human-written text adventures run without privileged hints or scaffolds; agents scored by normalized game points. | [paper](https://arxiv.org/abs/2504.14128) · [code](https://github.com/microsoft/tale-suite) · [data](https://huggingface.co/datasets/PEARLS-Lab/TALES-Trajectories) |
+| **TextArena**<br><sub>🟢 open · 🤖 agent<br>A*STAR; National University of Singapore; Northeastern University (nonprofit) · 57+ games</sub> | Apr&nbsp;15,&nbsp;2025 | Collection of competitive text games played against other models and humans online; models ranked by TrueSkill ratings. | [paper](https://arxiv.org/abs/2504.11442) · [code](https://github.com/TextArena/TextArena) · [site](https://www.textarena.ai/) |
+
 ## Minecraft
 
 | Benchmark | Released | What it tests | Links |
@@ -69,12 +80,3 @@ Sub-categories: [Video games](#video-games) (16) · [Board and card games](#boar
 | **MineExplorer**<br><sub>🟢 open · 🤖 agent<br>Shanghai Jiao Tong University (academia)</sub> | May&nbsp;29,&nbsp;2026 | Open-world exploration tasks for multimodal agents in Minecraft, composed into implicit multi-hop goals that need little game-specific knowledge. | [paper](https://arxiv.org/abs/2605.30931) · [data](https://huggingface.co/datasets/meituan-longcat/MineExplorer) |
 | **MineAnyBuild**<br><sub>🟢 open · 🤖 agent<br>Sun Yat-sen University; Shanghai Jiao Tong University (academia)</sub> | May&nbsp;26,&nbsp;2025 | Agents generate executable building plans for Minecraft structures from multimodal instructions; evaluates spatial understanding, reasoning and creativity. | [paper](https://arxiv.org/abs/2505.20148) · [code](https://github.com/MineAnyBuild/MineAnyBuild) |
 | **MineCollab (MINDcraft)**<br><sub>🟢 open · 🤖 agent<br>UC San Diego (academia)</sub> | Apr&nbsp;24,&nbsp;2025 | Multi-agent Minecraft cooking, crafting and construction tasks requiring LLM agents to communicate and coordinate; success rate. | [paper](https://arxiv.org/abs/2504.17950) · [code](https://github.com/mindcraft-bots/mindcraft) · [site](https://mindcraft-minecollab.github.io/) |
-
-## Text games
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **D20 Bench**<br><sub>🟢 open<br>D20 Adventures (community) · 5 playthroughs, 48 ruling probes</sub> | Dec&nbsp;3,&nbsp;2026 | Models act as game master in a 5E tabletop engine through scripted playthroughs and single-turn rulings; every ruling and state change is graded in code. | [code](https://github.com/johnpolacek/d20adventures.com) · [site](https://d20bench.com) |
-| **TextQuests**<br><sub>🟢 open · 🤖 agent<br>Center for AI Safety; Carnegie Mellon University; Gray Swan AI (nonprofit) · 25 games</sub> | Jul&nbsp;31,&nbsp;2025 | Classic Infocom interactive fiction games played without external tools; scored by game progress and harmful actions over long contexts. | [paper](https://arxiv.org/abs/2507.23701) · [code](https://github.com/centerforaisafety/textquests) · [site](https://www.textquests.ai/) |
-| **TALES**<br><sub>🟢 open · 🤖 agent<br>Microsoft Research Montréal; UC San Diego; Johns Hopkins University (AI lab)</sub> | Apr&nbsp;19,&nbsp;2025 | Suite of synthetic and human-written text adventures run without privileged hints or scaffolds; agents scored by normalized game points. | [paper](https://arxiv.org/abs/2504.14128) · [code](https://github.com/microsoft/tale-suite) · [data](https://huggingface.co/datasets/PEARLS-Lab/TALES-Trajectories) |
-| **TextArena**<br><sub>🟢 open · 🤖 agent<br>A*STAR; National University of Singapore; Northeastern University (nonprofit) · 57+ games</sub> | Apr&nbsp;15,&nbsp;2025 | Collection of competitive text games played against other models and humans online; models ranked by TrueSkill ratings. | [paper](https://arxiv.org/abs/2504.11442) · [code](https://github.com/TextArena/TextArena) · [site](https://www.textarena.ai/) |

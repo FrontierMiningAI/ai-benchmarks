@@ -2,11 +2,11 @@
 
 Physics, chemistry, biology and engineering problems, lab work and scientific discovery.
 
-107 benchmarks (77 open, 15 partial, 15 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
+108 benchmarks (77 open, 16 partial, 15 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=science)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (29) · [Scientific discovery](#scientific-discovery) (21) · [Chemistry and materials](#chemistry-and-materials) (17) · [Physics](#physics) (15) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (7) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Earth and space science](#earth-and-space-science) (6) · [Literature and research coding](#literature-and-research-coding) (5)
+Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (29) · [Scientific discovery](#scientific-discovery) (21) · [Chemistry and materials](#chemistry-and-materials) (17) · [Physics](#physics) (15) · [Cross-discipline QA and suites](#cross-discipline-qa-and-suites) (8) · [Scientific image reasoning](#scientific-image-reasoning) (7) · [Earth and space science](#earth-and-space-science) (6) · [Literature and research coding](#literature-and-research-coding) (5)
 
 ## Biology and life sciences
 
@@ -115,6 +115,7 @@ Sub-categories: [Biology and life sciences](#biology-and-life-sciences) (29) · 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **ResearchTree**<br><sub>🟢 open<br>Harvard University; Orchestra Research; multi-institution (academia) · 2,065 problems from 40 papers</sub> | Dec&nbsp;23,&nbsp;2026 | Models re-derive theoretical papers split into trees of problems, from single steps to the main result; a judge scores answers against the paper. | [paper](https://arxiv.org/abs/2612.39702) · [code](https://github.com/researchtree-bench/ResearchTree) · [data](https://huggingface.co/datasets/ResearchTree/ResearchTree) · [site](https://researchtree.online) |
+| **STEMBench**<br><sub>🟡 partial<br>Ulam (company) · 120 tasks, plus 60 public</sub> | Oct&nbsp;8,&nbsp;2026 | Models work on open research problems in six scientific fields; audited answers get 0 to 4 for how far they advance the stated target. | [code](https://github.com/ulamai/STEMBench-small) · [data](https://huggingface.co/datasets/ulamai/STEMBench-small) · [site](https://www.ulam.ai/stembench) |
 | **COMPOSITE-STEM**<br><sub>🟢 open · 🤖 agent<br>multi-institution (academia) · 70 tasks</sub> | Apr&nbsp;10,&nbsp;2026 | Doctoral-level physics, biology, chemistry and math tasks solved by an agent harness, graded by exact match, rubrics and an LLM jury. | [paper](https://arxiv.org/abs/2604.09836) · [data](https://huggingface.co/datasets/portex/COMPOSITE-STEM) |
 | **SciPredict**<br><sub>🟢 open<br>Scale AI (company) · 405</sub> | Jan&nbsp;15,&nbsp;2026 | Model predicts outcomes of physics, biology and chemistry experiments; scored by accuracy and calibration of its stated confidence. | [paper](https://arxiv.org/abs/2604.10718) · [data](https://huggingface.co/datasets/ScaleAI/SciPredict) · [site](https://labs.scale.com/papers/scipredict) |
 | **SciEvalKit**<br><sub>🟢 open<br>Shanghai AI Laboratory (nonprofit)</sub> | Dec&nbsp;26,&nbsp;2025 | Open-source toolkit bundling expert-curated science benchmarks across disciplines into one evaluation harness for scientific language and multimodal models. | [paper](https://arxiv.org/abs/2512.22334) · [code](https://github.com/InternScience/SciEvalKit) |

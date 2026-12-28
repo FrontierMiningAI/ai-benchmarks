@@ -6,7 +6,7 @@ The same entries are split into a few [good first issues](https://github.com/Fro
 
 Spotted something else, such as a wrong date, a benchmark that is really closed, or a dead link? Fix it the same way. [CONTRIBUTING.md](CONTRIBUTING.md) has the fields.
 
-## The release day (125)
+## The release day (126)
 
 We know the month these were released, not the day. The day is usually on the first arXiv version, the announcement post or the first commit of the dataset.
 
@@ -44,6 +44,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **PWS-Finance**<br><sub>Parallel Web Systems</sub> | [Finance & Accounting](domains/finance.md) | Oct&nbsp;2026 | [site](https://parallel.ai/benchmarks) | the day: `YYYY-MM-DD` |
 | **SpireClimb**<br><sub>Epoch AI</sub> | [Games & Simulations](domains/games.md) | Oct&nbsp;2026 | [site](https://epoch.ai/benchmarks/spireclimb) | the day: `YYYY-MM-DD` |
 | **AI Insurance Benchmark (Coverage Cat)**<br><sub>Coverage Cat</sub> | [Finance & Accounting](domains/finance.md) | Sep&nbsp;2026 | [site](https://www.coveragecat.com/ai/leaderboard) | the day: `YYYY-MM-DD` |
+| **ApprenticeBench**<br><sub>NeoCognition</sub> | [Finance & Accounting](domains/finance.md) | Sep&nbsp;2026 | [site](https://apprenticebench.com/) | the day: `YYYY-MM-DD` |
 | **DolphinBench**<br><sub>Mem0</sub> | [Long Context & Memory](domains/long-context.md) | Sep&nbsp;2026 | [code](https://github.com/mem0ai/dolphinbench) | the day: `YYYY-MM-DD` |
 | **DrivingBench**<br><sub>Independent researchers</sub> | [Autonomous Driving](domains/driving.md) | Sep&nbsp;2026 | [paper](https://arxiv.org/abs/2609.38948) · [code](https://github.com/aditya-ramabadran/drivingbench_harness_code) · [site](https://drivingbench.com/) | the day: `YYYY-MM-DD` |
 | **Furniture Assembly Benchmark**<br><sub>Epoch AI</sub> | [Embodied & Spatial Reasoning](domains/embodied.md) | Sep&nbsp;2026 | [site](https://epoch.ai/benchmarks/furniture-assembly) | the day: `YYYY-MM-DD` |

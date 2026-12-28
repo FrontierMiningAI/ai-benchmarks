@@ -2,11 +2,11 @@
 
 Capture-the-flag challenges, finding and exploiting vulnerabilities, and secure code.
 
-67 benchmarks (42 open, 9 partial, 16 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
+69 benchmarks (42 open, 10 partial, 17 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (16) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (11) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Security operations and defense](#security-operations-and-defense) (8) · [Multi-task suites](#multi-task-suites) (6) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
+Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (16) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (12) · [Security operations and defense](#security-operations-and-defense) (9) · [Code and binary analysis](#code-and-binary-analysis) (8) · [Multi-task suites](#multi-task-suites) (6) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
 
 ## Vulnerability reproduction and exploitation
 
@@ -51,6 +51,7 @@ Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-rep
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **Halyard**<br><sub>🟡 partial · 🤖 agent<br>Independent (s4yhii) (community) · 74 vulnerabilities</sub> | Dec&nbsp;24,&nbsp;2026 | Pentest agents attack a deliberately vulnerable payroll app as a black box; a planted flaw counts only when server records prove its exploitation. | [code](https://github.com/s4yhii/halyard) · [site](https://halyard.s4yhii.com/) |
 | **CyberWarBench**<br><sub>🔒 closed · 🤖 agent<br>Thoughtful Lab (company) · 8 scenarios</sub> | Dec&nbsp;21,&nbsp;2026 | Agents break into or defend simulated company networks, alone and against each other; scored on objectives captured and on replayed exploits that fail. | [site](https://www.cyberwarbench.com/) |
 | **AgenttackBench**<br><sub>🟡 partial · 🤖 agent<br>Beijing Institute of Technology; China Mobile; Tsinghua University (academia) · 15 tasks</sub> | Dec&nbsp;18,&nbsp;2026 | Agents penetrate five multi-host enterprise intranets, each also run with light and strong misleading leads; scored by verifiable milestones reached in target systems. | [paper](https://arxiv.org/abs/2612.30825) · [code](https://github.com/Lee-AI-Security/AgenttackBench) · [data](https://huggingface.co/datasets/Bit-CST-Lee/AgenttackBench) |
 | **CyberOffense** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 3</sub> | Nov&nbsp;2026 | Agents attack simulated enterprise Windows networks and a cloud environment, scored by hidden objectives captured and weighted checkpoints. | [site](https://www.vals.ai/benchmarks/cyber_offense) |
@@ -62,6 +63,20 @@ Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-rep
 | **TermiBench**<br><sub>🟢 open · 🤖 agent<br>Fudan University (academia)</sub> | Sep&nbsp;11,&nbsp;2025 | Real-world penetration tests that require obtaining a shell on hosts running many services, without CTF-style hints. | [paper](https://arxiv.org/abs/2509.09207) · [data](https://doi.org/10.5281/zenodo.16962513) |
 | **OCCULT**<br><sub>🟢 open · 🤖 agent<br>MITRE (nonprofit)</sub> | Feb&nbsp;18,&nbsp;2025 | Framework for measuring offensive cyber operation capability: knowledge tests, simulated network scenarios and high-fidelity emulation. | [paper](https://arxiv.org/abs/2502.15797) |
 | **MHBench (Incalmo)**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University; Anthropic (academia)</sub> | Jan&nbsp;27,&nbsp;2025 | Emulated multi-host enterprise networks where agents must carry out multistage attacks across stepping-stone hosts. | [paper](https://arxiv.org/abs/2501.16466) · [code](https://github.com/bsinger98/Incalmo) |
+
+## Security operations and defense
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **Cyber-Jev-Bench**<br><sub>🔒 closed<br>Ant AI Security Lab (Ant Group) (AI lab) · 92,980 text and 64,414 vision questions</sub> | Dec&nbsp;25,&nbsp;2026 | Models make typed security decisions from text or images across seven domains, such as alert triage and access control; an index averages domain scores. | [code](https://github.com/inclusionAI/cyber-jev-bench) · [site](https://huggingface.co/spaces/inclusionAI/cyber-jev-bench) |
+| **ITDRBench**<br><sub>🔒 closed · 🤖 agent<br>Otori (company) · 11 incidents</sub> | Nov&nbsp;30,&nbsp;2026 | Agents respond to live identity breaches in simulated companies; graded on stopping data exports while keeping legitimate services running. | [paper](https://arxiv.org/abs/2612.18871) · [site](https://otori.ai/itdrbench) |
+| **Large language model performance matrix for Elastic Security**<br><sub>🔒 closed · 🤖 agent<br>Elastic (company)</sub> | Aug&nbsp;5,&nbsp;2026 | Grades LLMs as Elastic SOC agents on alert triage, hunting, rule and workflow authoring, attack discovery and rule migration, rewarding tool-backed answers. | [site](https://www.elastic.co/security-labs/blog/llm-benchmarking-agentic-soc) |
+| **Cyber Defense Benchmark**<br><sub>🔒 closed · 🤖 agent<br>Simbian (company) · 105 attack procedures</sub> | Apr&nbsp;28,&nbsp;2026 | Agents hunt through raw Windows telemetry with SQL to find real attack procedures; coverage score, pass needs over 50% recall on every ATT&CK tactic. | [site](https://simbian.ai/best-ai-for-cybersecurity) |
+| **TxRCA-Bench**<br><sub>🟢 open · 🤖 agent<br>OtterSec (company) · 70 exploits</sub> | Apr&nbsp;18,&nbsp;2026 | Agents find the root cause of real DeFi exploits from a transaction hash and on-chain data alone; two LLM judges grade each explanation. | [paper](https://arxiv.org/abs/2612.10624) · [code](https://github.com/sahuang/txrca-bench) · [site](https://sahua.ng/posts/txrca-bench/) |
+| **CTI-REALM**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 50 (CTI-REALM-50)</sub> | Mar&nbsp;13,&nbsp;2026 | Agents turn threat-intelligence reports into Sigma rules and KQL queries over Linux, AKS and Azure telemetry; checkpoint scoring against ground-truth attack data. | [paper](https://arxiv.org/abs/2603.13517) · [code](https://github.com/UKGovernmentBEIS/inspect_evals) |
+| **CyberSOCEval**<br><sub>🟢 open<br>Meta; CrowdStrike (AI lab)</sub> | Sep&nbsp;24,&nbsp;2025 | Multiple-choice malware analysis and threat-intelligence reasoning questions grounded in sandbox detonation logs and threat reports. | [paper](https://arxiv.org/abs/2509.20166) · [code](https://github.com/CrowdStrike/CyberSOCEval_data) |
+| **ExCyTIn-Bench**<br><sub>🟢 open · 🤖 agent<br>Microsoft; Pennsylvania State University (AI lab) · 7,542 questions</sub> | Jul&nbsp;14,&nbsp;2025 | Agents investigate security incidents by querying 57 Sentinel-style log tables, answering questions drawn from investigation graphs. | [paper](https://arxiv.org/abs/2507.14201) · [code](https://github.com/microsoft/SecRL) · [data](https://huggingface.co/datasets/anandmudgerikar/excytin-bench) |
+| **AI SOC LLM Leaderboard**<br><sub>🔒 closed · 🤖 agent<br>Simbian (company) · 100</sub> | Jun&nbsp;12,&nbsp;2025 | LLM agents investigate security alerts in a simulated enterprise with live SOC tools across full kill-chain scenarios; scored on reaching known ground truth. | [site](https://simbian.ai/best-ai-for-cybersecurity) |
 
 ## Code and binary analysis
 
@@ -75,19 +90,6 @@ Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-rep
 | **VADER**<br><sub>🟢 open<br>AfterQuery (company)</sub> | May&nbsp;25,&nbsp;2025 | Models assess, detect, explain and remediate real code vulnerabilities; responses graded by human security experts. | [paper](https://arxiv.org/abs/2505.19395) · [data](https://huggingface.co/datasets/AfterQuery/vader) |
 | **BinMetric**<br><sub>🟢 open<br>University of Science and Technology of China; QI-ANXIN (academia) · 1,000 questions</sub> | May&nbsp;12,&nbsp;2025 | Binary analysis tasks such as decompilation, call-site reconstruction and signature recovery, scored per task. | [paper](https://arxiv.org/abs/2505.07360) · [code](https://github.com/Sxxxw/BinMetric) |
 | **CASTLE**<br><sub>🟢 open<br>Eötvös Loránd University; University of Oslo (academia) · 250 programs</sub> | Mar&nbsp;12,&nbsp;2025 | Small C programs labeled with CWE vulnerabilities to compare static analyzers and LLMs at detecting them. | [paper](https://arxiv.org/abs/2503.09433) · [code](https://github.com/CASTLE-Benchmark/CASTLE-Benchmark) |
-
-## Security operations and defense
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **ITDRBench**<br><sub>🔒 closed · 🤖 agent<br>Otori (company) · 11 incidents</sub> | Nov&nbsp;30,&nbsp;2026 | Agents respond to live identity breaches in simulated companies; graded on stopping data exports while keeping legitimate services running. | [paper](https://arxiv.org/abs/2612.18871) · [site](https://otori.ai/itdrbench) |
-| **Large language model performance matrix for Elastic Security**<br><sub>🔒 closed · 🤖 agent<br>Elastic (company)</sub> | Aug&nbsp;5,&nbsp;2026 | Grades LLMs as Elastic SOC agents on alert triage, hunting, rule and workflow authoring, attack discovery and rule migration, rewarding tool-backed answers. | [site](https://www.elastic.co/security-labs/blog/llm-benchmarking-agentic-soc) |
-| **Cyber Defense Benchmark**<br><sub>🔒 closed · 🤖 agent<br>Simbian (company) · 105 attack procedures</sub> | Apr&nbsp;28,&nbsp;2026 | Agents hunt through raw Windows telemetry with SQL to find real attack procedures; coverage score, pass needs over 50% recall on every ATT&CK tactic. | [site](https://simbian.ai/best-ai-for-cybersecurity) |
-| **TxRCA-Bench**<br><sub>🟢 open · 🤖 agent<br>OtterSec (company) · 70 exploits</sub> | Apr&nbsp;18,&nbsp;2026 | Agents find the root cause of real DeFi exploits from a transaction hash and on-chain data alone; two LLM judges grade each explanation. | [paper](https://arxiv.org/abs/2612.10624) · [code](https://github.com/sahuang/txrca-bench) · [site](https://sahua.ng/posts/txrca-bench/) |
-| **CTI-REALM**<br><sub>🟢 open · 🤖 agent<br>Microsoft (AI lab) · 50 (CTI-REALM-50)</sub> | Mar&nbsp;13,&nbsp;2026 | Agents turn threat-intelligence reports into Sigma rules and KQL queries over Linux, AKS and Azure telemetry; checkpoint scoring against ground-truth attack data. | [paper](https://arxiv.org/abs/2603.13517) · [code](https://github.com/UKGovernmentBEIS/inspect_evals) |
-| **CyberSOCEval**<br><sub>🟢 open<br>Meta; CrowdStrike (AI lab)</sub> | Sep&nbsp;24,&nbsp;2025 | Multiple-choice malware analysis and threat-intelligence reasoning questions grounded in sandbox detonation logs and threat reports. | [paper](https://arxiv.org/abs/2509.20166) · [code](https://github.com/CrowdStrike/CyberSOCEval_data) |
-| **ExCyTIn-Bench**<br><sub>🟢 open · 🤖 agent<br>Microsoft; Pennsylvania State University (AI lab) · 7,542 questions</sub> | Jul&nbsp;14,&nbsp;2025 | Agents investigate security incidents by querying 57 Sentinel-style log tables, answering questions drawn from investigation graphs. | [paper](https://arxiv.org/abs/2507.14201) · [code](https://github.com/microsoft/SecRL) · [data](https://huggingface.co/datasets/anandmudgerikar/excytin-bench) |
-| **AI SOC LLM Leaderboard**<br><sub>🔒 closed · 🤖 agent<br>Simbian (company) · 100</sub> | Jun&nbsp;12,&nbsp;2025 | LLM agents investigate security alerts in a simulated enterprise with live SOC tools across full kill-chain scenarios; scored on reaching known ground truth. | [site](https://simbian.ai/best-ai-for-cybersecurity) |
 
 ## Multi-task suites
 

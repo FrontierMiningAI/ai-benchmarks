@@ -33,6 +33,7 @@ MiniMax · released Dec 3, 2026 · [model card](https://minimax.io/blog/m4) · t
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [PostTrainBench](../domains/autonomy.md#open-ended-ai-research) | 38.2% | score as printed in Table 2; Max reasoning effort, temperature 1.0, top-p 0.95; Table 2 of tech report (also in launch blog image); internal, official v1.2 configuration | [MiniMax](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf), Dec 3, 2026 |
+| [RSI-Infra Bench](../domains/autonomy.md#ml-engineering) | 22.5% | score as printed in Table 2; Max reasoning effort, temperature 1.0, top-p 0.95; Table 2 of tech report (also in launch blog image); official evaluation results | [MiniMax](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf), Dec 3, 2026 |
 
 ## General Agents
 
@@ -65,7 +66,6 @@ MiniMax · released Dec 3, 2026 · [model card](https://minimax.io/blog/m4) · t
 | OSWorld 2.1 | 80% | score as printed in Table 2; Max reasoning effort, temperature 1.0, top-p 0.95; Table 2 of tech report (also in launch blog image); internal, Full Set, Claude Code and MiniMax Computer-Use MCP | [MiniMax](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf), Dec 3, 2026 |
 | PMPP-Hard | 85.5% | score as printed in Table 2; Max reasoning effort, temperature 1.0, top-p 0.95; Table 2 of tech report (also in launch blog image); internal, Claude Code v2.1.126, one run per task | [MiniMax](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf), Dec 3, 2026 |
 | Razavi-Bench | 94.3% | score as printed in Table 2; Max reasoning effort, temperature 1.0, top-p 0.95; Table 2 of tech report (also in launch blog image); internal, official protocol | [MiniMax](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf), Dec 3, 2026 |
-| RSI-Infra Bench | 22.5% | score as printed in Table 2; Max reasoning effort, temperature 1.0, top-p 0.95; Table 2 of tech report (also in launch blog image); official evaluation results | [MiniMax](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf), Dec 3, 2026 |
 | SWE-Marathon v1.2 | 44% | score as printed in Table 2; Max reasoning effort, temperature 1.0, top-p 0.95; Table 2 of tech report (also in launch blog image); scores from abundant.ai | [MiniMax](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf), Dec 3, 2026 |
 | YC-Bench (Net Worth, USD) | 2900000 USD | mean net worth across seeds 1,2,3; official harness, latest 20 conversation turns retained; Max reasoning effort, temperature 1.0, top-p 0.95; Table 2 of tech report (also in launch blog image) | [MiniMax](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf), Dec 3, 2026 |
 

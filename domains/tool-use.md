@@ -2,11 +2,11 @@
 
 Calling functions, APIs and MCP servers correctly, and service conversations that run on tools.
 
-60 benchmarks (49 open, 7 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=tool-use)
+61 benchmarks (50 open, 7 partial, 4 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=tool-use)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Customer service](#customer-service) (15) · [MCP servers](#mcp-servers) (13) · [Function calling](#function-calling) (12) · [Enterprise workflows and APIs](#enterprise-workflows-and-apis) (8) · [Voice and contact centers](#voice-and-contact-centers) (6) · [Memory and long context](#memory-and-long-context) (3) · [Tool selection and retrieval](#tool-selection-and-retrieval) (3)
+Sub-categories: [Customer service](#customer-service) (15) · [MCP servers](#mcp-servers) (13) · [Function calling](#function-calling) (12) · [Enterprise workflows and APIs](#enterprise-workflows-and-apis) (8) · [Voice and contact centers](#voice-and-contact-centers) (7) · [Memory and long context](#memory-and-long-context) (3) · [Tool selection and retrieval](#tool-selection-and-retrieval) (3)
 
 ## Customer service
 
@@ -80,6 +80,7 @@ Sub-categories: [Customer service](#customer-service) (15) · [MCP servers](#mcp
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **FD-ToolBench**<br><sub>🟢 open · 🤖 agent<br>Shandong University; Huawei; Institute of Automation, Chinese Academy of Sciences (academia) · 1,420 scenarios, plus 50 end to end</sub> | Dec&nbsp;26,&nbsp;2026 | Full-duplex voice agents call tools while users are still speaking, then report late results at the right moment; scored by scenarios passed. | [code](https://github.com/RoyZYWei/FD-ToolBench) · [data](https://github.com/RoyZYWei/FD-ToolBench/releases/tag/v1.0.0) · [site](https://royzywei.github.io/FD-ToolBench/) |
 | **NextDuplex**<br><sub>🟡 partial · 🤖 agent<br>Yiwise-Zhivita AgentLab; Hong Kong Polytechnic University (company) · 5,085 test items, 300 probes, 120 episodes</sub> | Dec&nbsp;23,&nbsp;2026 | Chinese phone-service voice agents face component tests, fixed two-track audio probes and simulated calls; graded on state, safety, timing and speech. | [paper](https://arxiv.org/abs/2612.39541) · [data](https://huggingface.co/datasets/ZhiVita/NextDuplex) · [site](https://zhivita.github.io/NextDuplex/) |
 | **CRMVoiceBench**<br><sub>🟢 open · 🤖 agent<br>Salesforce AI Research (AI lab) · 160 scenarios (212 calls)</sub> | Dec&nbsp;15,&nbsp;2026 | Voice agents handle sales and service calls from a simulated caller, using CRM tools; judged on the conversation, committed CRM state and audit history. | [paper](https://arxiv.org/abs/2612.23753) · [code](https://github.com/SalesforceAIResearch/CRMVoiceBench) |
 | **CALLM Bench**<br><sub>🟡 partial · 🤖 agent<br>Bluejay (company) · 180</sub> | Nov&nbsp;2026 | LLMs run a multi-agent front desk over ASR-noised text with a simulated caller; verifier checks tool calls, handoff path and database state. | [code](https://github.com/bluejay-ai-dev/callm-bench) |
