@@ -749,5 +749,21 @@
     "paper": "https://arxiv.org/abs/2612.40532",
     "site": "https://worldengine.ai/wedex/",
     "code": "https://github.com/worldEngineDev/WEDex-Harness"
+  },
+  {
+    "name": "Robots' Last Exam (RLE)",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-12-02",
+    "org": "UC Berkeley; Tsinghua University; Adelaide University",
+    "maker": "academia",
+    "description": "Frontier models run a simulated robot through workplace jobs such as making milk tea; checks on the workspace decide which subtasks and workflows pass.",
+    "size": "16 workflows, 80 subtasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.04318",
+    "site": "https://robots-last-exam.com/leaderboard/"
   }
 ]

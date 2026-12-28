@@ -841,5 +841,22 @@
     "site": "https://lab.cybopal.com/full-duplex-cua-bench",
     "code": "https://github.com/cybopal/full-duplex-cua-bench",
     "data": "https://huggingface.co/datasets/cybopal/full-duplex-cua-bench"
+  },
+  {
+    "name": "BlenderWorks",
+    "domain": "computer-use",
+    "category": "Scientific and creative software",
+    "date": "2026-12-27",
+    "org": "University of Science and Technology of China",
+    "maker": "academia",
+    "description": "Agents build, animate and revise Blender projects from archival drawings and manuals; executable checks measure geometry, motion and untouched parts.",
+    "size": "67 tasks, 505 checks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://nopnor.github.io/BlenderWorks/",
+    "code": "https://github.com/nopnor/BlenderWorks",
+    "data": "https://huggingface.co/datasets/rentianfei122/BlenderWorks"
   }
 ]

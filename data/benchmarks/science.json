@@ -1674,5 +1674,22 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.08586"
+  },
+  {
+    "name": "STEMBench",
+    "domain": "science",
+    "category": "Cross-discipline QA and suites",
+    "date": "2026-10-08",
+    "org": "Ulam",
+    "maker": "company",
+    "description": "Models work on open research problems in six scientific fields; audited answers get 0 to 4 for how far they advance the stated target.",
+    "size": "120 tasks, plus 60 public",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "site": "https://www.ulam.ai/stembench",
+    "code": "https://github.com/ulamai/STEMBench-small",
+    "data": "https://huggingface.co/datasets/ulamai/STEMBench-small"
   }
 ]

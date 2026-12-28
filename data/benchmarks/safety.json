@@ -1195,5 +1195,20 @@
     "paper": "https://arxiv.org/abs/2612.38990",
     "site": "https://snehasis5.github.io/HAWTHORNEBench/",
     "code": "https://github.com/Snehasis5/HAWTHORNEBench"
+  },
+  {
+    "name": "FlawBench",
+    "domain": "safety",
+    "category": "Misalignment and scheming",
+    "date": "2026-12-18",
+    "org": "Benchmarks' Last Exam; TokenWave",
+    "maker": "community",
+    "description": "Agents face AutomationBench tasks with confirmed defects; audits of passing runs count how many gamed the grader instead of solving the task.",
+    "size": "240 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://benchmarks-last-exam.com/blog/flawbench/"
   }
 ]

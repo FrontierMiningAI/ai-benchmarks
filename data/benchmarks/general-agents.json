@@ -798,5 +798,37 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2611.06687",
     "site": "https://openai.com/index/lifeval/"
+  },
+  {
+    "name": "AskFirst",
+    "domain": "general-agents",
+    "category": "Clarifying user intent",
+    "date": "2026-12-28",
+    "org": "Independent (Chaitanya Yarramsetti)",
+    "maker": "community",
+    "description": "Agents predict the wrong answers of a simulated student with a hidden subtraction bug, with or without asking questions first; scored on those errors.",
+    "size": "30 cases, 2 conditions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "code": "https://github.com/chaitanya-y/askfirst-bench"
+  },
+  {
+    "name": "ShellBench",
+    "domain": "general-agents",
+    "category": "Personal and work assistants",
+    "date": "2026-11-24",
+    "org": "OpenClaw Foundation",
+    "maker": "nonprofit",
+    "description": "Agents handle everyday personal requests in workspaces of messy files; an attempt passes only when every correctness and safety check is met.",
+    "size": "100 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.32946",
+    "site": "https://www.kaggle.com/benchmarks/openclaw-foundation/shellbench",
+    "data": "https://huggingface.co/datasets/OpenClaw/ShellBench"
   }
 ]

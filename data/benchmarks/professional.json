@@ -1783,5 +1783,23 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2601.22130",
     "code": "https://github.com/Skyfall-Research/world-of-workflows"
+  },
+  {
+    "name": "Analog Design Bench (Chip First Exam 01)",
+    "domain": "professional",
+    "category": "Industry and public sector",
+    "date": "2026-09-27",
+    "org": "MiniMax",
+    "maker": "ai-lab",
+    "description": "Agents spend up to two hours designing transistor-level analog circuits in an open simulator; a separate verifier checks every electrical specification.",
+    "size": "50 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2609.33356",
+    "site": "https://chipfirstexam.ai/",
+    "code": "https://github.com/MiniMax-AI/Chip-First-Exam",
+    "data": "https://hub.harborframework.com/orgs/minimax-ai/datasets/chip-first-exam"
   }
 ]
