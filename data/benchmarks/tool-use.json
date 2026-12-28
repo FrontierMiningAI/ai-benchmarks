@@ -923,5 +923,22 @@
     "site": "https://c2abench.com/",
     "code": "https://github.com/c2a-bench/c2a-bench",
     "data": "https://huggingface.co/datasets/observeai/c2a-bench"
+  },
+  {
+    "name": "FD-ToolBench",
+    "domain": "tool-use",
+    "category": "Voice and contact centers",
+    "date": "2026-12-26",
+    "org": "Shandong University; Huawei; Institute of Automation, Chinese Academy of Sciences",
+    "maker": "academia",
+    "description": "Full-duplex voice agents call tools while users are still speaking, then report late results at the right moment; scored by scenarios passed.",
+    "size": "1,420 scenarios, plus 50 end to end",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://royzywei.github.io/FD-ToolBench/",
+    "code": "https://github.com/RoyZYWei/FD-ToolBench",
+    "data": "https://github.com/RoyZYWei/FD-ToolBench/releases/tag/v1.0.0"
   }
 ]

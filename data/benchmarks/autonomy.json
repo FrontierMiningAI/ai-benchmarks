@@ -1225,5 +1225,53 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2607.28956",
     "code": "https://github.com/KhanCold/merchantbench"
+  },
+  {
+    "name": "DeepRSI",
+    "domain": "autonomy",
+    "category": "Open-ended AI research",
+    "date": "2026-10-12",
+    "org": "Hillclimb",
+    "maker": "company",
+    "description": "Agents get 48 hours to improve working machine-learning code, from training recipes to GPU kernels; hidden tests score gains over the baseline.",
+    "size": "15 tasks (13 in v1.1)",
+    "access": "closed",
+    "status": "released",
+    "featured": true,
+    "agentic": true,
+    "site": "https://artificialanalysis.ai/evaluations/deeprsi"
+  },
+  {
+    "name": "RSI-Infra Bench",
+    "domain": "autonomy",
+    "category": "ML engineering",
+    "date": "2026-11-17",
+    "org": "DAGroup, Peking University",
+    "maker": "academia",
+    "description": "Coding agents have ten hours to speed up real training jobs without changing their results; scored by measured speedup on each task.",
+    "size": "8 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://ai4ai-for-anything.github.io/blog/rsi-infra-bench/",
+    "code": "https://github.com/DAGroup-PKU/ResearchBoost-Agent/tree/bench"
+  },
+  {
+    "name": "AI4AI-Bench",
+    "domain": "autonomy",
+    "category": "Open-ended AI research",
+    "date": "2026-08-20",
+    "org": "Einsia.AI; Tsinghua University",
+    "maker": "company",
+    "description": "Agents rewrite the training algorithm of frozen research repositories in four hours; the code is retrained from scratch and scored by a hidden evaluator.",
+    "size": "10 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2608.20318",
+    "site": "https://lab.einsia.ai/ai4ai/",
+    "code": "https://github.com/Einsia/AI4AI-Bench"
   }
 ]

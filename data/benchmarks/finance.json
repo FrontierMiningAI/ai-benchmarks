@@ -1289,5 +1289,53 @@
     "agentic": true,
     "code": "https://github.com/Fundora-red/QuantDeskBench",
     "data": "https://huggingface.co/datasets/Fundora-red/QuantDeskBench"
+  },
+  {
+    "name": "InstinctBench",
+    "domain": "finance",
+    "category": "Financial reasoning and QA",
+    "date": "2026-12-27",
+    "org": "Natural Intelligence",
+    "maker": "company",
+    "description": "Models answer 92 kinds of finance and compliance decisions from public records; accuracy, calibration, speed and price show which ones need reasoning.",
+    "size": "3,663 scored decisions, 1.4 million in total",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "site": "https://natural.inc/instinctbench/",
+    "code": "https://github.com/naturalintell/instinctbench",
+    "data": "https://huggingface.co/datasets/naturalinc/instinctbench"
+  },
+  {
+    "name": "Restricted Financial Benchmark (RFB)",
+    "domain": "finance",
+    "category": "Trading and economic decisions",
+    "date": "2026-12-27",
+    "org": "East China Normal University",
+    "maker": "academia",
+    "description": "Models compute, trade, write strategies, spot violations and review episodes under Chinese stock-market rules and tight budgets; five task scores form a composite.",
+    "size": "5 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://collinsliu615.github.io/RestrictedFinacialBenchmark/",
+    "code": "https://github.com/CollinsLiu615/RestrictedFinacialBenchmark"
+  },
+  {
+    "name": "ApprenticeBench",
+    "domain": "finance",
+    "category": "Accounting and tax",
+    "date": "2026-09",
+    "org": "NeoCognition",
+    "maker": "company",
+    "description": "Computer-use agents learn an accounts-payable job at a simulated builder from a handbook, past bills and a manager's feedback; scored by bills processed correctly.",
+    "size": "100 bills",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://apprenticebench.com/"
   }
 ]

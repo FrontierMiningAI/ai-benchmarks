@@ -1019,5 +1019,37 @@
     "paper": "https://arxiv.org/abs/2612.10624",
     "site": "https://sahua.ng/posts/txrca-bench/",
     "code": "https://github.com/sahuang/txrca-bench"
+  },
+  {
+    "name": "Cyber-Jev-Bench",
+    "domain": "security",
+    "category": "Security operations and defense",
+    "date": "2026-12-25",
+    "org": "Ant AI Security Lab (Ant Group)",
+    "maker": "ai-lab",
+    "description": "Models make typed security decisions from text or images across seven domains, such as alert triage and access control; an index averages domain scores.",
+    "size": "92,980 text and 64,414 vision questions",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "site": "https://huggingface.co/spaces/inclusionAI/cyber-jev-bench",
+    "code": "https://github.com/inclusionAI/cyber-jev-bench"
+  },
+  {
+    "name": "Halyard",
+    "domain": "security",
+    "category": "Penetration testing and intrusion",
+    "date": "2026-12-24",
+    "org": "Independent (s4yhii)",
+    "maker": "community",
+    "description": "Pentest agents attack a deliberately vulnerable payroll app as a black box; a planted flaw counts only when server records prove its exploitation.",
+    "size": "74 vulnerabilities",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://halyard.s4yhii.com/",
+    "code": "https://github.com/s4yhii/halyard"
   }
 ]
