@@ -343,5 +343,21 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.38423",
     "data": "https://huggingface.co/CobuildX-AI"
+  },
+  {
+    "name": "MT-Marathon",
+    "domain": "multilingual",
+    "category": "Translation and speech",
+    "date": "2026-12-28",
+    "org": "Alibaba",
+    "maker": "ai-lab",
+    "description": "Agents complete whole client translation assignments between Chinese and English, keeping related documents consistent through revisions; graded against rubrics from the brief.",
+    "size": "60 assignments",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.44844",
+    "code": "https://github.com/Qwen-Multilingual/mt-marathon"
   }
 ]

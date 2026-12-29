@@ -765,5 +765,38 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.04318",
     "site": "https://robots-last-exam.com/leaderboard/"
+  },
+  {
+    "name": "BEHAVIOR Humanoid",
+    "domain": "robotics",
+    "category": "Household and mobile manipulation",
+    "date": "2026-12-28",
+    "org": "Stanford University; University of Southern California; Northwestern University",
+    "maker": "academia",
+    "description": "Simulated humanoid robots carry out multi-stage daily tasks that need legs and hands together in homes, shops and warehouses; scored on task success.",
+    "size": "50 tasks in five scenes",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.44088",
+    "site": "https://behavior-humanoid.stanford.edu/",
+    "data": "https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid"
+  },
+  {
+    "name": "LIBERO-Lens",
+    "domain": "robotics",
+    "category": "Robustness and generalization",
+    "date": "2026-12-26",
+    "org": "Sun Yat-sen University; Tsinghua University",
+    "maker": "academia",
+    "description": "Robot policies repeat LIBERO tasks with raindrops, condensation or dust on the camera lens; measures how far task success falls.",
+    "size": "three contaminants at three severities",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.42555",
+    "code": "https://github.com/sgstq0811/libero-lens"
   }
 ]

@@ -1210,5 +1210,21 @@
     "featured": false,
     "agentic": true,
     "site": "https://benchmarks-last-exam.com/blog/flawbench/"
+  },
+  {
+    "name": "MobileScam",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-12-28",
+    "org": "Fudan University",
+    "maker": "academia",
+    "description": "Phone agents meet realistic scams during everyday tasks; each run is judged a safe outcome, a dangerous action or incomplete.",
+    "size": "191 tasks (80 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.44229",
+    "data": "https://huggingface.co/datasets/lessisbyte/MobileScam"
   }
 ]

@@ -1691,5 +1691,39 @@
     "site": "https://www.ulam.ai/stembench",
     "code": "https://github.com/ulamai/STEMBench-small",
     "data": "https://huggingface.co/datasets/ulamai/STEMBench-small"
+  },
+  {
+    "name": "MolDiscoveryBench",
+    "domain": "science",
+    "category": "Biology and life sciences",
+    "date": "2026-12-25",
+    "org": "Embedding Labs (Science Intelligence)",
+    "maker": "company",
+    "description": "Agents remake decisions from published drug discovery campaigns using the evidence available then; answers must meet every criterion on held-back measurements.",
+    "size": "100 tasks (10 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.43443",
+    "site": "https://scienceintelligence.org/bio",
+    "data": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench"
+  },
+  {
+    "name": "Science Intelligence Index (SII)",
+    "domain": "science",
+    "category": "Scientific discovery",
+    "date": "2026-12-25",
+    "org": "Embedding Labs (Science Intelligence)",
+    "maker": "company",
+    "description": "Agents experiment for up to four hours to improve a scientific or engineering program without human guidance; submissions are scored on sealed data.",
+    "size": "124 tasks in 39 fields (10 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.44011",
+    "site": "https://scienceintelligence.org/sii",
+    "data": "https://huggingface.co/datasets/hhhhhhejia/sciopt"
   }
 ]

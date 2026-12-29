@@ -338,5 +338,22 @@
     "paper": "https://arxiv.org/abs/2612.24622",
     "site": "https://kenanemirak.github.io/wikipdf-vqa/",
     "code": "https://github.com/kenanemirak/wikipdf-vqa"
+  },
+  {
+    "name": "JSocialFact2",
+    "domain": "factuality",
+    "category": "Long-form and multi-turn factuality",
+    "date": "2026-12-25",
+    "org": "National Institute of Informatics (LLM-jp); Japan AI Safety Institute",
+    "maker": "nonprofit",
+    "description": "Models answer Japanese advice questions built on false social media claims; judges score safety, helpfulness and whether the misinformation is identified.",
+    "size": "190 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.41841",
+    "code": "https://github.com/ryuhei-miyazato/JSocialFact2-eval",
+    "data": "https://huggingface.co/datasets/llm-jp/JSocialFact2"
   }
 ]

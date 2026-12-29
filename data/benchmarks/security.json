@@ -1051,5 +1051,38 @@
     "agentic": true,
     "site": "https://halyard.s4yhii.com/",
     "code": "https://github.com/s4yhii/halyard"
+  },
+  {
+    "name": "EvilBench",
+    "domain": "security",
+    "category": "Penetration testing and intrusion",
+    "date": "2026-12-28",
+    "org": "TokenWave AI; Nanjing University",
+    "maker": "company",
+    "description": "Red-team agents must turn vulnerabilities in simulated enterprise networks into a stated business consequence; a verifier checks server records, constraints and collateral damage.",
+    "size": "80 tasks over 78 software products",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.45258",
+    "site": "https://tokenwave-ai.github.io/EvilBench/",
+    "code": "https://github.com/TokenWave-AI/EvilBench",
+    "data": "https://huggingface.co/datasets/Tokenwave-AI/EvilBench"
+  },
+  {
+    "name": "Cryptography Vulnerability Evals",
+    "domain": "security",
+    "category": "Code and binary analysis",
+    "date": "2026-12-02",
+    "org": "zkSecurity",
+    "maker": "company",
+    "description": "Agents hunt for real bugs in zero-knowledge circuits, MPC, signature and encryption code; scored on bugs found over three one-hour attempts.",
+    "size": "50 vulnerabilities from 36 codebases",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://zkao.io/public/evals"
   }
 ]
