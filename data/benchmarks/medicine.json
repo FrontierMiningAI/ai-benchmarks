@@ -1160,5 +1160,21 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.05872",
     "code": "https://github.com/byhwhite/MedDM-Bench"
+  },
+  {
+    "name": "MedGlocal-Bench",
+    "domain": "medicine",
+    "category": "Diagnosis and clinical reasoning",
+    "date": "2026-12-28",
+    "org": "Ant Group; Peking University Third Hospital",
+    "maker": "ai-lab",
+    "description": "Models answer the same clinical case for different places of care in Chinese and English; scored on following the standard that applies there.",
+    "size": "983 scenarios",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.44412",
+    "data": "https://huggingface.co/datasets/MedGlocalBench/medglocalbench"
   }
 ]

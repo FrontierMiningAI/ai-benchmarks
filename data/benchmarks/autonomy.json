@@ -1273,5 +1273,22 @@
     "paper": "https://arxiv.org/abs/2608.20318",
     "site": "https://lab.einsia.ai/ai4ai/",
     "code": "https://github.com/Einsia/AI4AI-Bench"
+  },
+  {
+    "name": "The Climb",
+    "domain": "autonomy",
+    "category": "Open-ended AI research",
+    "date": "2026-12-28",
+    "org": "Evolvent AI",
+    "maker": "company",
+    "description": "Agents get one machine and 12 hours per research task to beat human and human-guided results; ranked by the share of frontier references passed.",
+    "size": "31 tasks in nine fields",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://the-climb-bench.ai/",
+    "code": "https://github.com/evolvent-ai/the-climb",
+    "data": "https://huggingface.co/datasets/Jakumetsu/the-climb-official-release"
   }
 ]

@@ -654,5 +654,22 @@
     "agentic": false,
     "code": "https://github.com/jiaqingxie/go-mllm-bench",
     "data": "https://huggingface.co/datasets/jiaxie/go-mllm-bench"
+  },
+  {
+    "name": "Generalist Gaming Agents (GG Agents)",
+    "domain": "games",
+    "category": "Video games",
+    "date": "2026-11-23",
+    "org": "Princeton University; Generalist Agent Research Collective (GARC)",
+    "maker": "academia",
+    "description": "Agents play hidden real-time video games in one session from pixels, keyboard and mouse, carrying memory between games; ranked on in-game scores.",
+    "size": "100 private games; 32 in the Kaggle competition",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.43281",
+    "site": "https://generalistgaming.org/",
+    "data": "https://www.kaggle.com/competitions/generalist-gaming-agent"
   }
 ]
