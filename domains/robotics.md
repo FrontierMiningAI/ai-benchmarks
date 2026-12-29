@@ -2,11 +2,11 @@
 
 Vision-language-action models and robot policies, in simulation and on real robots.
 
-47 benchmarks (29 open, 10 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
+49 benchmarks (30 open, 11 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=robotics)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (16) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (8) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Household and mobile manipulation](#household-and-mobile-manipulation) (5) · [Robustness and generalization](#robustness-and-generalization) (5) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3)
+Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) (16) · [Tabletop and dexterous manipulation](#tabletop-and-dexterous-manipulation) (8) · [Household and mobile manipulation](#household-and-mobile-manipulation) (6) · [Real-robot evaluation](#real-robot-evaluation) (6) · [Robustness and generalization](#robustness-and-generalization) (6) · [Simulation platforms and suites](#simulation-platforms-and-suites) (4) · [Real-to-sim evaluation](#real-to-sim-evaluation) (3)
 
 ## LLM agents controlling robots
 
@@ -42,6 +42,17 @@ Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) 
 | **LIBERO** ★<br><sub>🟢 open · 🤖 agent<br>UT Austin; Tsinghua University (academia) · 130</sub> | Jun&nbsp;5,&nbsp;2023 | Robot policies solve 130 language-conditioned tabletop and kitchen manipulation tasks in four suites; scored by task success rate. | [paper](https://arxiv.org/abs/2306.03310) · [code](https://github.com/Lifelong-Robot-Learning/LIBERO) · [site](https://libero-project.github.io/) |
 | **CALVIN** ★<br><sub>🟢 open · 🤖 agent<br>University of Freiburg (academia) · 34</sub> | Dec&nbsp;6,&nbsp;2021 | Policies chain up to five language-instructed manipulation subtasks in a row; scored by average number of consecutive subtasks completed. | [paper](https://arxiv.org/abs/2112.03227) · [code](https://github.com/mees/calvin) · [site](http://calvin.cs.uni-freiburg.de/) |
 
+## Household and mobile manipulation
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **BEHAVIOR Humanoid**<br><sub>🟡 partial · 🤖 agent<br>Stanford University; University of Southern California; Northwestern University (academia) · 50 tasks in five scenes</sub> | Dec&nbsp;28,&nbsp;2026 | Simulated humanoid robots carry out multi-stage daily tasks that need legs and hands together in homes, shops and warehouses; scored on task success. | [paper](https://arxiv.org/abs/2612.44088) · [data](https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid) · [site](https://behavior-humanoid.stanford.edu/) |
+| **HUMANO**<br><sub>🟢 open · 🤖 agent<br>Symbiosis Robotics (company) · 100</sub> | Nov&nbsp;30,&nbsp;2026 | Generalist humanoid policies attempt 100 whole-body loco-manipulation tasks in eight capability suites with out-of-distribution factors; scored by success. | [paper](https://arxiv.org/abs/2611.41337) · [site](https://symbiosis-robotics.github.io/HUMANO/) |
+| **RoboCasa365**<br><sub>🟢 open · 🤖 agent<br>UT Austin; NVIDIA (academia) · 365</sub> | Mar&nbsp;4,&nbsp;2026 | Generalist robot policies attempt 365 everyday tasks across 2,500 procedurally generated kitchens; scored by task success rate. | [paper](https://arxiv.org/abs/2603.04356) · [code](https://github.com/robocasa/robocasa) · [site](https://robocasa.ai/) |
+| **BEHAVIOR Challenge**<br><sub>🟡 partial · 🤖 agent<br>Stanford University (academia) · 100</sub> | Sep&nbsp;2,&nbsp;2025 | Whole-body robots complete full-length household tasks in BEHAVIOR-1K (50 in 2025, 100 in 2026); ranked by task success with partial goal credit. | [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/challenge/) |
+| **RoboCasa** ★<br><sub>🟢 open · 🤖 agent<br>UT Austin; NVIDIA (academia) · 100</sub> | Jun&nbsp;4,&nbsp;2024 | Mobile manipulators perform atomic and composite kitchen tasks across procedurally generated kitchens; scored by task success rate. | [paper](https://arxiv.org/abs/2406.02523) · [code](https://github.com/robocasa/robocasa) · [site](https://robocasa.ai/) |
+| **BEHAVIOR-1K** ★<br><sub>🟢 open · 🤖 agent<br>Stanford University (academia) · 1000</sub> | Dec&nbsp;2022 | Embodied agents perform 1,000 everyday household activities in realistic OmniGibson scenes; scored by satisfied BDDL goal conditions. | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) |
+
 ## Real-robot evaluation
 
 | Benchmark | Released | What it tests | Links |
@@ -53,20 +64,11 @@ Sub-categories: [LLM agents controlling robots](#llm-agents-controlling-robots) 
 | **AgiBot World Challenge**<br><sub>🟡 partial · 🤖 agent<br>AgiBot; OpenDriveLab (company)</sub> | May&nbsp;2025 | Annual competition (IROS 2025, ICRA 2026) with manipulation or reasoning-to-action tracks on AgiBot robots and a world-model prediction track; real-robot finals. | [data](https://huggingface.co/agibot-world) · [site](https://agibot.com/article/231/detail/42.html) |
 | **AutoEval**<br><sub>🟡 partial · 🤖 agent<br>UC Berkeley (academia)</sub> | Mar&nbsp;31,&nbsp;2025 | Always-on real robot cells with learned success detectors and automatic resets evaluate submitted manipulation policies; scored by success rate. | [paper](https://arxiv.org/abs/2503.24278) · [code](https://github.com/zhouzypaul/auto_eval) · [site](https://auto-eval.github.io/) |
 
-## Household and mobile manipulation
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **HUMANO**<br><sub>🟢 open · 🤖 agent<br>Symbiosis Robotics (company) · 100</sub> | Nov&nbsp;30,&nbsp;2026 | Generalist humanoid policies attempt 100 whole-body loco-manipulation tasks in eight capability suites with out-of-distribution factors; scored by success. | [paper](https://arxiv.org/abs/2611.41337) · [site](https://symbiosis-robotics.github.io/HUMANO/) |
-| **RoboCasa365**<br><sub>🟢 open · 🤖 agent<br>UT Austin; NVIDIA (academia) · 365</sub> | Mar&nbsp;4,&nbsp;2026 | Generalist robot policies attempt 365 everyday tasks across 2,500 procedurally generated kitchens; scored by task success rate. | [paper](https://arxiv.org/abs/2603.04356) · [code](https://github.com/robocasa/robocasa) · [site](https://robocasa.ai/) |
-| **BEHAVIOR Challenge**<br><sub>🟡 partial · 🤖 agent<br>Stanford University (academia) · 100</sub> | Sep&nbsp;2,&nbsp;2025 | Whole-body robots complete full-length household tasks in BEHAVIOR-1K (50 in 2025, 100 in 2026); ranked by task success with partial goal credit. | [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/challenge/) |
-| **RoboCasa** ★<br><sub>🟢 open · 🤖 agent<br>UT Austin; NVIDIA (academia) · 100</sub> | Jun&nbsp;4,&nbsp;2024 | Mobile manipulators perform atomic and composite kitchen tasks across procedurally generated kitchens; scored by task success rate. | [paper](https://arxiv.org/abs/2406.02523) · [code](https://github.com/robocasa/robocasa) · [site](https://robocasa.ai/) |
-| **BEHAVIOR-1K** ★<br><sub>🟢 open · 🤖 agent<br>Stanford University (academia) · 1000</sub> | Dec&nbsp;2022 | Embodied agents perform 1,000 everyday household activities in realistic OmniGibson scenes; scored by satisfied BDDL goal conditions. | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) |
-
 ## Robustness and generalization
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **LIBERO-Lens**<br><sub>🟢 open · 🤖 agent<br>Sun Yat-sen University; Tsinghua University (academia) · three contaminants at three severities</sub> | Dec&nbsp;26,&nbsp;2026 | Robot policies repeat LIBERO tasks with raindrops, condensation or dust on the camera lens; measures how far task success falls. | [paper](https://arxiv.org/abs/2612.42555) · [code](https://github.com/sgstq0811/libero-lens) |
 | **EmbodiGrade**<br><sub>🟡 partial · 🤖 agent<br>Meituan; Beihang University (company) · 618 tasks</sub> | Dec&nbsp;21,&nbsp;2026 | Robot policies and agents attempt laboratory and real-work manipulation tasks zero-shot, few-shot or from one demonstration; scored on success, safety, quality and latency. | [paper](https://arxiv.org/abs/2612.34004) · [code](https://github.com/meituan-longcat/EmbodiGrade) · [data](https://huggingface.co/datasets/meituan-longcat/EmbodiGrade) · [site](https://meituan-longcat.github.io/EmbodiGrade/) |
 | **CHARM (Capability-to-Harm Assessment of Robotic Manipulation)**<br><sub>🔒 closed<br>Zhejiang University (academia) · 50 scenarios</sub> | Dec&nbsp;18,&nbsp;2026 | Generalist robot policies attempt matched benign and hazardous manipulation tasks in simulation; a state-based Hazard Progress Score measures progress toward harmful outcomes. | [paper](https://arxiv.org/abs/2612.30271) |
 | **VLA-Arena**<br><sub>🟢 open · 🤖 agent<br>Peking University; Beijing Academy of Artificial Intelligence (academia)</sub> | Dec&nbsp;27,&nbsp;2025 | Manipulation tasks graded on task-structure, language and visual difficulty axes map where VLA policies break; scored by success per difficulty level. | [paper](https://arxiv.org/abs/2512.22539) · [code](https://github.com/PKU-Alignment/VLA-Arena) · [site](https://vla-arena.github.io/) |

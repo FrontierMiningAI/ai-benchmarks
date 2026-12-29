@@ -2,11 +2,11 @@
 
 Games, business simulations and text worlds.
 
-43 benchmarks (31 open, 3 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+44 benchmarks (31 open, 4 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (16) · [Board and card games](#board-and-card-games) (7) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (5) · [Text games](#text-games) (5) · [Minecraft](#minecraft) (4)
+Sub-categories: [Video games](#video-games) (17) · [Board and card games](#board-and-card-games) (7) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (5) · [Text games](#text-games) (5) · [Minecraft](#minecraft) (4)
 
 ## Video games
 
@@ -16,6 +16,7 @@ Sub-categories: [Video games](#video-games) (16) · [Board and card games](#boar
 | **SillyBench**<br><sub>🔒 closed · 🤖 agent<br>SillyBench (community)</sub> | Dec&nbsp;21,&nbsp;2026 | Models captain and bowl a simulated ten-over cricket match against a human batter; ranked by Elo adjusted for target and conditions. | [site](https://sillybench.com/) |
 | **FactorioBench**<br><sub>🟢 open · 🤖 agent<br>Olam Labs (company) · 41 tasks</sub> | Dec&nbsp;14,&nbsp;2026 | Agents repair and build factories in Factorio worlds through ordinary Linux computer use; a replay of the saved game grades each world pass or fail. | [code](https://github.com/olamlabs/factorio-bench) · [data](https://huggingface.co/datasets/olamlabs/factorio-bench) · [site](https://olamlabs.ai/research/factorio-bench) |
 | **GameStation**<br><sub>🟢 open · 🤖 agent<br>University of Science and Technology of China; Ant Group (academia) · 130 tasks</sub> | Dec&nbsp;2,&nbsp;2026 | Multimodal agents play nine modern PC games from screenshots over hundreds of steps; an evaluator scores native task completion and milestone-based 0–100 progress. | [paper](https://arxiv.org/abs/2612.05164) · [code](https://github.com/xrose3159/GameStation) · [site](https://xrose3159.github.io/GameStation/) |
+| **Generalist Gaming Agents (GG Agents)**<br><sub>🟡 partial · 🤖 agent<br>Princeton University; Generalist Agent Research Collective (GARC) (academia) · 100 private games; 32 in the Kaggle competition</sub> | Nov&nbsp;23,&nbsp;2026 | Agents play hidden real-time video games in one session from pixels, keyboard and mouse, carrying memory between games; ranked on in-game scores. | [paper](https://arxiv.org/abs/2612.43281) · [data](https://www.kaggle.com/competitions/generalist-gaming-agent) · [site](https://generalistgaming.org/) |
 | **SpeedrunBench**<br><sub>🟢 open · 🤖 agent<br>Patronus AI; University of Washington; Institute of Science Tokyo (company) · 9 games</sub> | Oct&nbsp;6,&nbsp;2026 | Agents try to finish games as fast as possible; completion times are compared with best-known human speedrun records. | [paper](https://arxiv.org/abs/2610.08076) · [code](https://github.com/patronus-ai/speedrun_bench) · [data](https://huggingface.co/datasets/PatronusAI/speedrunbench) |
 | **SpireClimb** ★<br><sub>🔒 closed · 🤖 agent<br>Epoch AI (nonprofit) · 135</sub> | Oct&nbsp;2026 | Models play Slay the Spire 1 and 2 at maximum difficulty through a computer-use harness, scored by averaged win rates. | [site](https://epoch.ai/benchmarks/spireclimb) |
 | **CUA-bench** ★<br><sub>🟡 partial · 🤖 agent<br>Vals AI (company) · 6 games</sub> | Sep&nbsp;18,&nbsp;2026 | Agent plays commercial video games in real time using only screen, keyboard and mouse; scored on ordered milestone ladders per game. | [site](https://www.vals.ai/benchmarks/cua_bench) |

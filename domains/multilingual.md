@@ -2,11 +2,11 @@
 
 Knowledge, reasoning and conversation beyond English.
 
-22 benchmarks (22 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multilingual)
+23 benchmarks (23 open, 0 partial, 0 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=multilingual)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (6) · [Agents and broad suites](#agents-and-broad-suites) (5) · [Knowledge exams](#knowledge-exams) (5) · [Reasoning, instructions and judging](#reasoning-instructions-and-judging) (4) · [Translation and speech](#translation-and-speech) (2)
+Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (6) · [Agents and broad suites](#agents-and-broad-suites) (5) · [Knowledge exams](#knowledge-exams) (5) · [Reasoning, instructions and judging](#reasoning-instructions-and-judging) (4) · [Translation and speech](#translation-and-speech) (3)
 
 ## Cultural and local knowledge
 
@@ -52,5 +52,6 @@ Sub-categories: [Cultural and local knowledge](#cultural-and-local-knowledge) (6
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **MT-Marathon**<br><sub>🟢 open · 🤖 agent<br>Alibaba (AI lab) · 60 assignments</sub> | Dec&nbsp;28,&nbsp;2026 | Agents complete whole client translation assignments between Chinese and English, keeping related documents consistent through revisions; graded against rubrics from the brief. | [paper](https://arxiv.org/abs/2612.44844) · [code](https://github.com/Qwen-Multilingual/mt-marathon) |
 | **μ-Bench (MU-Bench)**<br><sub>🟢 open<br>Sierra (company) · 4270</sub> | Apr&nbsp;2026 | Speech-to-text systems transcribe real 8kHz customer-service calls in five locales; scored by WER, utterance error rate and latency. | [code](https://github.com/sierra-research/mu-bench) · [data](https://huggingface.co/datasets/sierra-research/mu-bench) |
 | **WMT24++**<br><sub>🟢 open<br>Google (AI lab) · 55 languages</sub> | Feb&nbsp;18,&nbsp;2025 | WMT24 English source documents with human references in 55 languages and dialects; scored with MetricX, COMET and similar metrics. | [paper](https://arxiv.org/abs/2502.12404) · [data](https://huggingface.co/datasets/google/wmt24pp) |

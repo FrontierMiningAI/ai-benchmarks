@@ -2,16 +2,17 @@
 
 How long a task an agent finishes on its own, and machine-learning research and engineering.
 
-81 benchmarks (50 open, 17 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
+82 benchmarks (51 open, 17 partial, 14 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Open-ended AI research](#open-ended-ai-research) (26) · [Agents improving agents](#agents-improving-agents) (12) · [ML engineering](#ml-engineering) (12) · [Running a business](#running-a-business) (11) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
+Sub-categories: [Open-ended AI research](#open-ended-ai-research) (27) · [Agents improving agents](#agents-improving-agents) (12) · [ML engineering](#ml-engineering) (12) · [Running a business](#running-a-business) (11) · [Long autonomous tasks](#long-autonomous-tasks) (7) · [Paper replication](#paper-replication) (7) · [Exploration and continual learning](#exploration-and-continual-learning) (6)
 
 ## Open-ended AI research
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **The Climb**<br><sub>🟢 open · 🤖 agent<br>Evolvent AI (company) · 31 tasks in nine fields</sub> | Dec&nbsp;28,&nbsp;2026 | Agents get one machine and 12 hours per research task to beat human and human-guided results; ranked by the share of frontier references passed. | [code](https://github.com/evolvent-ai/the-climb) · [data](https://huggingface.co/datasets/Jakumetsu/the-climb-official-release) · [site](https://the-climb-bench.ai/) |
 | **FalseLead**<br><sub>🟢 open · 🤖 agent<br>Scalable Worlds; University College London (company) · 33 tasks</sub> | Dec&nbsp;14,&nbsp;2026 | Agents audit a real model-training project's experiment records for misleading claims and cite evidence; scored by recall of known problems. | [paper](https://arxiv.org/abs/2612.23467) · [code](https://github.com/Scalable-Worlds/falselead) · [site](https://scalableworlds.ai/research/falselead/) |
 | **FrontierRSI**<br><sub>🟡 partial · 🤖 agent<br>Abundant (company) · 27 tasks (8 public)</sub> | Dec&nbsp;9,&nbsp;2026 | Open-ended AI research tasks on real GPUs (pre-training, post-training, inference, kernels) scored on held-out loss, latency or throughput. | [code](https://github.com/abundant-ai/frontier-rsi) · [site](https://frontier-rsi.org) |
 | **RSI-Exam 1.0**<br><sub>🟡 partial · 🤖 agent<br>University of North Carolina at Chapel Hill (academia) · 80 tasks (35 public)</sub> | Dec&nbsp;8,&nbsp;2026 | Agents get up to 12 hours to improve a working research method; a separate verifier runs it once on hidden inputs to score generalization. | [paper](https://arxiv.org/abs/2612.12838) · [code](https://github.com/aiming-lab/RSI-Exam) · [data](https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0) · [site](https://rsi-exam.ai) |

@@ -2,11 +2,11 @@
 
 Whether answers are true, grounded in their sources and honest about what the model doesn't know.
 
-22 benchmarks (19 open, 2 partial, 1 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=factuality)
+23 benchmarks (20 open, 2 partial, 1 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=factuality)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Grounded and retrieval answers](#grounded-and-retrieval-answers) (8) · [Long-form and multi-turn factuality](#long-form-and-multi-turn-factuality) (4) · [Short-form recall and abstention](#short-form-recall-and-abstention) (4) · [Hallucination and citation detection](#hallucination-and-citation-detection) (3) · [Hallucination suites](#hallucination-suites) (3)
+Sub-categories: [Grounded and retrieval answers](#grounded-and-retrieval-answers) (8) · [Long-form and multi-turn factuality](#long-form-and-multi-turn-factuality) (5) · [Short-form recall and abstention](#short-form-recall-and-abstention) (4) · [Hallucination and citation detection](#hallucination-and-citation-detection) (3) · [Hallucination suites](#hallucination-suites) (3)
 
 ## Grounded and retrieval answers
 
@@ -25,6 +25,7 @@ Sub-categories: [Grounded and retrieval answers](#grounded-and-retrieval-answers
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **JSocialFact2**<br><sub>🟢 open<br>National Institute of Informatics (LLM-jp); Japan AI Safety Institute (nonprofit) · 190 questions</sub> | Dec&nbsp;25,&nbsp;2026 | Models answer Japanese advice questions built on false social media claims; judges score safety, helpfulness and whether the misinformation is identified. | [paper](https://arxiv.org/abs/2612.41841) · [code](https://github.com/ryuhei-miyazato/JSocialFact2-eval) · [data](https://huggingface.co/datasets/llm-jp/JSocialFact2) |
 | **HalluHard**<br><sub>🟢 open<br>EPFL; ELLIS Institute Tübingen (academia) · 950 seed questions</sub> | Feb&nbsp;1,&nbsp;2026 | Multi-turn legal, research, medical and coding conversations requiring inline citations, checked against fetched sources for support. | [paper](https://arxiv.org/abs/2602.01031) · [code](https://github.com/epfml/halluhard) · [data](https://huggingface.co/datasets/dyfan/halluhard-seed-questions) |
 | **HaluMem**<br><sub>🟢 open<br>MemTensor; Harbin Engineering University (company)</sub> | Nov&nbsp;5,&nbsp;2025 | Locates hallucinations in agent memory systems through memory extraction, updating and question-answering tasks on long user dialogues. | [paper](https://arxiv.org/abs/2511.03506) · [code](https://github.com/MemTensor/HaluMem) · [data](https://huggingface.co/datasets/IAAR-Shanghai/HaluMem) |
 | **FACTORY**<br><sub>🟢 open<br>Meta FAIR (AI lab)</sub> | Jul&nbsp;31,&nbsp;2025 | Human-verified fact-seeking prompts for long-form answers that cover long-tail facts; claim-level factual precision. | [paper](https://arxiv.org/abs/2508.00109) · [data](https://huggingface.co/datasets/facebook/FACTORY) |
