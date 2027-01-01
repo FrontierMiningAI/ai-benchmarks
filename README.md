@@ -1,14 +1,14 @@
 # Awesome AI Benchmarks
 
-A map of **1,654 benchmarks** for LLMs, AI agents and physical AI, focused on what came out since 2025: the frontier benchmarks every model card cites, and the domain benchmarks that AI labs, startups and universities publish for law, finance, medicine, science, software and other real work.
+A map of **1,655 benchmarks** for LLMs, AI agents and physical AI, focused on what came out since 2025: the frontier benchmarks every model card cites, and the domain benchmarks that AI labs, startups and universities publish for law, finance, medicine, science, software and other real work.
 
 **[Browse them by domain and by model, search and filter them on the site →](https://frontiermining.ai/bench/)**
 
 > **Know a benchmark that's missing?** [Comment on this issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/1) with its name and a link; that's all we need. Spot a mistake? [Tell us in an issue](https://github.com/FrontierMiningAI/ai-benchmarks/issues/new/choose), or [fix it yourself](CONTRIBUTING.md) by editing one JSON file, right in the browser. See [Contribute](#contribute).
 
-- **1606** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
-- **1158 open, 230 partial, 266 closed**; 4 are announced and not out yet.
-- **589** come from companies and startups, 310 from AI labs, 637 from universities, 81 from nonprofits and institutes and 37 from independent researchers and communities.
+- **1607** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
+- **1159 open, 230 partial, 266 closed**; 4 are announced and not out yet.
+- **589** come from companies and startups, 310 from AI labs, 638 from universities, 81 from nonprofits and institutes and 37 from independent researchers and communities.
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
@@ -49,7 +49,7 @@ Maintained by [Frontier Mining Lab](https://frontiermining.ai) with contribution
 | **[Math](domains/math.md)**<br><sub>Competition, research-level and proof-based problems, and formal proofs.</sub> | 79 | 69 · 5 · 5 | Competition final answers, Research-level problems, Formal proofs in Lean, Competition proofs, Multilingual, multimodal and agentic, Proof grading and verification, School and university problems, Robustness and perturbation |
 | **[Factuality & Hallucination](domains/factuality.md)**<br><sub>Whether answers are true, grounded in their sources and honest about what the model doesn't know.</sub> | 23 | 20 · 2 · 1 | Grounded and retrieval answers, Long-form and multi-turn factuality, Short-form recall and abstention, Hallucination and citation detection, Hallucination suites |
 | **[Long Context & Memory](domains/long-context.md)**<br><sub>Finding and reasoning over information spread across very long inputs, and remembering across sessions.</sub> | 30 | 26 · 2 · 2 | Reasoning over long inputs, Agent memory and context, Long-term memory, Retrieval and extraction, Learning from context, Multi-task suites |
-| **[Multimodal](domains/multimodal.md)**<br><sub>Understanding images, documents and charts, video, audio and speech.</sub> | 87 | 75 · 5 · 7 | Spoken dialogue and voice agents, Video and audio-visual, Documents, charts and OCR, Visual reasoning and puzzles, Audio understanding, General image understanding, Image and video generation, Speech recognition and synthesis |
+| **[Multimodal](domains/multimodal.md)**<br><sub>Understanding images, documents and charts, video, audio and speech.</sub> | 88 | 76 · 5 · 7 | Spoken dialogue and voice agents, Video and audio-visual, Documents, charts and OCR, Visual reasoning and puzzles, Audio understanding, General image understanding, Image and video generation, Speech recognition and synthesis |
 | **[Multilingual](domains/multilingual.md)**<br><sub>Knowledge, reasoning and conversation beyond English.</sub> | 23 | 23 · 0 · 0 | Cultural and local knowledge, Agents and broad suites, Knowledge exams, Reasoning, instructions and judging, Translation and speech |
 | **[Instruction Following & Chat](domains/instruction-chat.md)**<br><sub>Following explicit instructions, and conversation quality judged by models or people.</sub> | 25 | 20 · 1 · 4 | Complex and system instructions, Multi-turn and personalization, Chat quality and style, Judges and reward models, Verifiable constraints |
 | **[Writing & Creativity](domains/writing.md)**<br><sub>Long-form and creative writing, emotional intelligence and role-play.</sub> | 21 | 19 · 0 · 2 | Emotional intelligence, Creative writing and humor, Role-play and persona, General writing and judging |
