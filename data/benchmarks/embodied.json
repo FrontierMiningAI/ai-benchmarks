@@ -603,5 +603,40 @@
     "paper": "https://arxiv.org/abs/2612.28817",
     "site": "https://tulirous.github.io/ARC-AGI-3D/",
     "code": "https://github.com/Tulirous/ARC-AGI-3D"
+  },
+  {
+    "name": "MapNavBench",
+    "domain": "embodied",
+    "category": "Embodied agents and planning",
+    "date": "2026-12-28",
+    "org": "MBZUAI",
+    "maker": "academia",
+    "description": "Vision-language models steer robots to a named place with a map that is simplified, out of scale or outdated; scored by success rate.",
+    "size": "75 maps, 68 worlds",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.45578",
+    "site": "https://muxin-zhou.github.io/MapNavBench/",
+    "code": "https://github.com/muxin-zhou/MapNavBench",
+    "data": "https://huggingface.co/datasets/MuxinZhou/MapNavBench"
+  },
+  {
+    "name": "BAAI REAL",
+    "domain": "embodied",
+    "category": "Indexes and suites",
+    "date": "2026-11-24",
+    "org": "Beijing Academy of Artificial Intelligence",
+    "maker": "nonprofit",
+    "description": "Four leaderboards rate world models, embodied reasoning and robot manipulation, simulated and real, with every score mapped to a list of 55 capabilities.",
+    "size": "4 benchmarks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.46224",
+    "site": "https://realphysical.ai/",
+    "data": "https://huggingface.co/RealPhysicalAI"
   }
 ]

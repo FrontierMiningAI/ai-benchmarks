@@ -671,5 +671,41 @@
     "paper": "https://arxiv.org/abs/2612.43281",
     "site": "https://generalistgaming.org/",
     "data": "https://www.kaggle.com/competitions/generalist-gaming-agent"
+  },
+  {
+    "name": "GameCUA",
+    "domain": "games",
+    "category": "Video games",
+    "date": "2026-12-29",
+    "org": "Touchstone AI",
+    "maker": "company",
+    "description": "Agents play commercial games from screenshots with keyboard and mouse for up to three hours; progress is scored on milestones in the game's own records.",
+    "size": "15 games",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.47286",
+    "site": "https://touchstone-ai-lab.github.io/bench/game-cua",
+    "code": "https://github.com/Touchstone-AI-Lab/GameCUA",
+    "data": "https://huggingface.co/datasets/Zhuhan/GameCUA"
+  },
+  {
+    "name": "MAS-World",
+    "domain": "games",
+    "category": "Minecraft",
+    "date": "2026-12-28",
+    "org": "Southeast University; Alibaba (Qwen)",
+    "maker": "academia",
+    "description": "Agents, in teams or alone, build a blueprint in a shared Minecraft world; the structure is compared with the target by blocks and views.",
+    "size": "71 blueprints",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.46738",
+    "site": "https://masbench-project.netlify.app/",
+    "code": "https://github.com/YsTvT/MAS-World",
+    "data": "https://huggingface.co/datasets/YsTuT/MAS-World"
   }
 ]

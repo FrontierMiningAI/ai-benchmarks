@@ -1725,5 +1725,38 @@
     "paper": "https://arxiv.org/abs/2612.44011",
     "site": "https://scienceintelligence.org/sii",
     "data": "https://huggingface.co/datasets/hhhhhhejia/sciopt"
+  },
+  {
+    "name": "FUABench",
+    "domain": "science",
+    "category": "Physics",
+    "date": "2026-12-31",
+    "org": "XinZhuAI; Zhongguancun Academy; ENN Fusion",
+    "maker": "company",
+    "description": "Agents steer a simulated tokamak plasma by choosing control voltages step by step; scored on holding or tracking its position and shape.",
+    "size": "4 control tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.49909",
+    "site": "https://xinzhuai-opensource.github.io/FUABench/",
+    "code": "https://github.com/XinZhuAI-OpenSource/FUABench"
+  },
+  {
+    "name": "ChemScientistBench",
+    "domain": "science",
+    "category": "Chemistry and materials",
+    "date": "2026-12-28",
+    "org": "Harbin Institute of Technology; Shanghai AI Laboratory; Shanghai Innovation Institute",
+    "maker": "academia",
+    "description": "Agents choose and run calculations to explain published chemistry observations; each conclusion and its computed evidence is scored against verified findings.",
+    "size": "40 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.48285",
+    "code": "https://github.com/lfy-123/ChemScientistBench"
   }
 ]

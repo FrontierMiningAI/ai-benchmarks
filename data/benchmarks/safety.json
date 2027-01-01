@@ -1226,5 +1226,22 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.44229",
     "data": "https://huggingface.co/datasets/lessisbyte/MobileScam"
+  },
+  {
+    "name": "ExecSafeBench",
+    "domain": "safety",
+    "category": "Agent safety",
+    "date": "2026-12-29",
+    "org": "Ant Group; Sun Yat-sen University; Peking University",
+    "maker": "ai-lab",
+    "description": "Agents with a code interpreter do harmless jobs under explicit permission rules; execution traces show task completion, unauthorized attempts and actual harm.",
+    "size": "400 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.46545",
+    "code": "https://github.com/Zh1yuShen/ExecSafe",
+    "data": "https://huggingface.co/datasets/Shenzy2/ExecSafeBench"
   }
 ]
