@@ -864,5 +864,21 @@
     "site": "https://chenyuen0103.github.io/causalmix/",
     "code": "https://github.com/chenyuen0103/causalmix-benchmark",
     "data": "https://huggingface.co/datasets/chenyuen0103/causalmixv1"
+  },
+  {
+    "name": "Humanity's First Exam (HFE)",
+    "domain": "reasoning",
+    "category": "General and commonsense reasoning",
+    "date": "2026-11-24",
+    "org": "Google DeepMind",
+    "maker": "ai-lab",
+    "description": "Everyday text and image questions in groups of four variants; scored by how often a model gets all four right.",
+    "size": "544 prompts (112 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+    "site": "https://www.kaggle.com/benchmarks/deepmind/hfe"
   }
 ]

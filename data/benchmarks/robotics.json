@@ -848,5 +848,23 @@
     "agentic": true,
     "site": "https://goalimagebench.github.io/",
     "code": "https://github.com/GoalImageBench/goal-image-bench"
+  },
+  {
+    "name": "Embodied First Exam",
+    "domain": "robotics",
+    "category": "LLM agents controlling robots",
+    "date": "2026-10-19",
+    "org": "Northwestern University; Carnegie Mellon University; UC Berkeley",
+    "maker": "academia",
+    "description": "Coding agents control simulated robots directly, by writing code or by training a policy; scored by success on tasks with sensor-only, real-time or full-state access.",
+    "size": "1,156 tasks (481 core)",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.12177",
+    "site": "https://www.embodied-first-exam.ai/",
+    "code": "https://github.com/mll-lab-nu/embodied-first-exam",
+    "data": "https://huggingface.co/datasets/MLL-Lab/embodied-first-exam-public"
   }
 ]

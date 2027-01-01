@@ -1236,5 +1236,23 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.38824",
     "data": "https://huggingface.co/datasets/ontovira/OpenProblemBench-Counterexample"
+  },
+  {
+    "name": "LeanLean",
+    "domain": "math",
+    "category": "Formal proofs in Lean",
+    "date": "2026-10-06",
+    "org": "ETH Zurich",
+    "maker": "academia",
+    "description": "Agents get 12 hours to shrink real Lean repositories while every protected theorem still verifies; scored by the reduction in Lean tokens.",
+    "size": "64 repositories",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://files.sri.inf.ethz.ch/website/papers/rognvaldsson2026leanlean.pdf",
+    "site": "https://matharena.ai/leanlean_october/",
+    "code": "https://github.com/eth-sri/lean-lean",
+    "data": "https://huggingface.co/datasets/eth-sri/lean-lean"
   }
 ]

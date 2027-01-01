@@ -1758,5 +1758,36 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.48285",
     "code": "https://github.com/lfy-123/ChemScientistBench"
+  },
+  {
+    "name": "SciUniverse",
+    "domain": "science",
+    "category": "Scientific discovery",
+    "date": "2026-09-24",
+    "org": "C5R",
+    "maker": "company",
+    "description": "Models run chemistry, biology and materials experiments in a real lab, controlling instruments and directing human operators; scored by pass rate per task family.",
+    "size": "92 tasks (Level 1)",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://c5r.net/sciuniverse/"
+  },
+  {
+    "name": "FrontierBioML",
+    "domain": "science",
+    "category": "Biology and life sciences",
+    "date": "2026-11-12",
+    "org": "Valen Labs",
+    "maker": "company",
+    "description": "Agents write prediction scripts for antibodies, proteins and gene function from experimental data in an offline sandbox; scored on hidden test sets.",
+    "size": "25 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://www.frontierbioml.com/",
+    "data": "https://hub.harborframework.com/datasets/valenlabs/frontierbioml"
   }
 ]
