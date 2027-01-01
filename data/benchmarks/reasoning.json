@@ -830,5 +830,39 @@
     "site": "https://graphuofm.github.io/FIFA2026LLM/",
     "code": "https://github.com/graphuofm/FIFA2026LLM",
     "data": "https://huggingface.co/datasets/dingjiacheng/wc2026-agents"
+  },
+  {
+    "name": "Frontier Ladder (Turandot)",
+    "domain": "reasoning",
+    "category": "Logic and puzzles",
+    "date": "2026-12-31",
+    "org": "TU Dresden; TIB",
+    "maker": "academia",
+    "description": "Models write reasoning problems for one another and solve them without tools; programs check every answer and head-to-head results set the ratings.",
+    "size": "5,235 tasks",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.50506",
+    "site": "https://frontierladder.ai/"
+  },
+  {
+    "name": "CausalMix",
+    "domain": "reasoning",
+    "category": "General and commonsense reasoning",
+    "date": "2026-12-18",
+    "org": "University of Illinois Urbana-Champaign",
+    "maker": "academia",
+    "description": "Models recover causal graphs from variable descriptions, data samples or both, to show what each source adds; scored by directed-edge F1.",
+    "size": "31 causal graphs",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.47348",
+    "site": "https://chenyuen0103.github.io/causalmix/",
+    "code": "https://github.com/chenyuen0103/causalmix-benchmark",
+    "data": "https://huggingface.co/datasets/chenyuen0103/causalmixv1"
   }
 ]

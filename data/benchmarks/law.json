@@ -616,5 +616,23 @@
     "agentic": false,
     "paper": "https://arxiv.org/abs/2612.38322",
     "code": "https://github.com/TimeOverflow/CRRBench"
+  },
+  {
+    "name": "RegBench",
+    "domain": "law",
+    "category": "Exams and legal reasoning",
+    "date": "2026-05-04",
+    "org": "Fudan University",
+    "maker": "academia",
+    "description": "Questions that follow cross-references through ship-design rules and US bank capital regulation; an answer counts only if it states every required fact.",
+    "size": "827 questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2612.49873",
+    "site": "https://regbench.github.io/",
+    "code": "https://github.com/regbench/regbench",
+    "data": "https://huggingface.co/datasets/regbench/regbench-release"
   }
 ]
