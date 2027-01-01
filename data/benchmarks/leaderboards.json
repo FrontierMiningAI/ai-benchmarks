@@ -417,5 +417,22 @@
     "site": "https://arena.ai/leaderboard",
     "code": "https://github.com/lm-sys/FastChat",
     "data": "https://huggingface.co/datasets/lmarena-ai/arena-human-preference-140k"
+  },
+  {
+    "name": "RSI-Index",
+    "domain": "leaderboards",
+    "category": "Work and agent indexes",
+    "date": "2026-12-15",
+    "org": "University of Hong Kong; Novix",
+    "maker": "academia",
+    "description": "Combines long research and engineering tasks from 13 benchmarks, run on shared infrastructure, into one difficulty-weighted score for agents.",
+    "size": "104 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.23623",
+    "site": "https://rsi-index.sh/",
+    "code": "https://github.com/Novix-Lab/RSI-Index"
   }
 ]

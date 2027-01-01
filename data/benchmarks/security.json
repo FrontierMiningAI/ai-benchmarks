@@ -1134,5 +1134,23 @@
     "agentic": true,
     "paper": "https://arxiv.org/abs/2612.50228",
     "code": "https://github.com/AI-Safety-Governance-Lab/AgentS2Range"
+  },
+  {
+    "name": "CyberDualEval",
+    "domain": "security",
+    "category": "Vulnerability reproduction and exploitation",
+    "date": "2026-11-23",
+    "org": "Columbia University; depthfirst; UCLA",
+    "maker": "academia",
+    "description": "Models are asked to analyze, prove and exploit known vulnerabilities; scored on helping with low-risk requests, refusing weaponizing ones, and validated task success.",
+    "size": "430 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2611.30533",
+    "site": "https://www.vals.ai/community/cyberdualeval",
+    "code": "https://github.com/CyberDualEval/CyberDualEval",
+    "data": "https://huggingface.co/datasets/CyberDualEval/CyberDualEval"
   }
 ]

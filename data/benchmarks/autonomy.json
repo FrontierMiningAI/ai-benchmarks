@@ -1290,5 +1290,22 @@
     "site": "https://the-climb-bench.ai/",
     "code": "https://github.com/evolvent-ai/the-climb",
     "data": "https://huggingface.co/datasets/Jakumetsu/the-climb-official-release"
+  },
+  {
+    "name": "InferenceBench",
+    "domain": "autonomy",
+    "category": "ML engineering",
+    "date": "2026-05-20",
+    "org": "ELLIS Institute Tübingen; Max Planck Institute for Intelligent Systems; Tübingen AI Center",
+    "maker": "academia",
+    "description": "Agents get one GPU and two hours to serve a language model as fast as possible; scored by speedup over a plain PyTorch server.",
+    "size": "4 scenarios",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2607.20468",
+    "site": "https://inferencebench.ai/",
+    "code": "https://github.com/aisa-group/InferenceBench"
   }
 ]

@@ -707,5 +707,51 @@
     "site": "https://masbench-project.netlify.app/",
     "code": "https://github.com/YsTvT/MAS-World",
     "data": "https://huggingface.co/datasets/YsTuT/MAS-World"
+  },
+  {
+    "name": "Mystery Game Puzzles",
+    "domain": "games",
+    "category": "Puzzles",
+    "date": "2026-07",
+    "org": "Epoch AI",
+    "maker": "nonprofit",
+    "description": "Models pick the single best move in positions from a well-known game whose identity is kept secret, scored by exact match.",
+    "size": "100 puzzles",
+    "access": "closed",
+    "status": "released",
+    "featured": true,
+    "agentic": false,
+    "site": "https://epoch.ai/benchmarks/mystery-game-puzzles"
+  },
+  {
+    "name": "Precision Chess",
+    "domain": "games",
+    "category": "Board and card games",
+    "date": "2026-12",
+    "org": "Epoch AI",
+    "maker": "nonprofit",
+    "description": "Models play ten moves against Stockfish from complex Chess960 middlegames without analysis tools; scored by average centipawn loss, where lower is better.",
+    "size": "100 positions",
+    "access": "closed",
+    "status": "released",
+    "featured": true,
+    "agentic": true,
+    "site": "https://epoch.ai/benchmarks/precision-chess"
+  },
+  {
+    "name": "Clocktower Bench",
+    "domain": "games",
+    "category": "Board and card games",
+    "date": "2026-11-05",
+    "org": "Dwarkesh Patel",
+    "maker": "community",
+    "description": "One model plays every good seat and another every evil seat in Blood on the Clocktower; ratings combine catching liars and lying well.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://clocktowerbench.com/",
+    "code": "https://github.com/dwarkeshsp/clocktower",
+    "data": "https://huggingface.co/datasets/dwarkesh/clocktower-games"
   }
 ]
