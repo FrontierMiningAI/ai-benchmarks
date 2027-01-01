@@ -11,6 +11,7 @@ xAI · released Aug 12, 2026 · [model card](https://x.ai/news/grok-4-6) · prev
 | [AA-Briefcase](../domains/professional.md#consulting-and-management) | 1577 Elo | Elo; High; Artificial Analysis harness | [xAI](https://x.ai/news/grok-4-6), Aug 12, 2026 |
 | [APEX-Agents](../domains/professional.md#cross-occupation-expert-work) | 57.5% | score; High; Mercor harness | [xAI](https://x.ai/news/grok-4-6), Aug 12, 2026 |
 | [APEX-Agents](../domains/professional.md#cross-occupation-expert-work) | 65.3% ◦ | Pass@1 | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
+| [CADGenBench](../domains/professional.md#industry-and-public-sector) | 40.9% | score (generation split); High; Grok Build harness | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 | [GDPval-AA](../domains/professional.md#cross-occupation-expert-work) | 1753 Elo | Elo (GDPval-AA v2); High | [xAI](https://x.ai/news/grok-4-6), Aug 12, 2026 |
 | [OfficeQA Pro](../domains/professional.md#documents-spreadsheets-and-data) | 63.2% | score; High; Databricks harness | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 
@@ -76,6 +77,7 @@ xAI · released Aug 12, 2026 · [model card](https://x.ai/news/grok-4-6) · prev
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 33% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 34% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 14, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -125,7 +127,6 @@ xAI · released Aug 12, 2026 · [model card](https://x.ai/news/grok-4-6) · prev
 | 3DCodeBench | 54% | score; High; Grok Build harness | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 | Biosecurity VCT | 47.8% | accuracy; High | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 | CADBench | 87.8% | score; High; Grok Build harness, run by gNucleus | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
-| CADGenBench | 40.9% | score (generation split); High; Grok Build harness | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 | CursorBench 3.2.0 | 69.9% | score (v3.2); High; Cursor agent harness | [xAI](https://x.ai/news/grok-4-6), Aug 12, 2026 |
 | DTBench | 97.33% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
 | EBR-bench | 30.476% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 18, 2026 |
@@ -135,7 +136,6 @@ xAI · released Aug 12, 2026 · [model card](https://x.ai/news/grok-4-6) · prev
 | InferenceEval | 46.9% | accuracy; High; Grok Build harness | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 | KernelBenchInternal | 37.2% | score (v1.1); High; Grok Build harness | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 | LMCA | 48.45% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
-| Mystery Game Puzzles | 34% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 14, 2026 |
 | PartBench | 58.5% | reward; xhigh; Grok Build harness | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 | ProtocolQA Open-Ended | 79.6% | accuracy; High | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |
 | SecureCodeReview | 58.7% | score; High; Grok Build harness | [xAI](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf), Aug 12, 2026 |

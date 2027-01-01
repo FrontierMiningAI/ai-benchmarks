@@ -21,6 +21,7 @@ Zhipu AI · released Nov 23, 2026 · [model card](https://docs.z.ai/guides/llm/g
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 39% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 3, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 43% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 3, 2026 |
 
 ## Math
 
@@ -46,6 +47,5 @@ Zhipu AI · released Nov 23, 2026 · [model card](https://docs.z.ai/guides/llm/g
 |---|---:|---|---|
 | FrontierMath Tier 4 v2 (Private) | 41.463% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 3, 2026 |
 | FrontierMath Tiers 1-3 v2 (Private) | 67.368% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 3, 2026 |
-| Mystery Game Puzzles | 43% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 3, 2026 |
 
 ◦ measured independently, not by the lab. Found a wrong or missing score? Edit [`data/scores/glm-5-4.json`](../data/scores/glm-5-4.json); see [CONTRIBUTING.md](../CONTRIBUTING.md).

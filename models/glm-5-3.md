@@ -76,6 +76,7 @@ Zhipu AI · released Aug 14, 2026 · [model card](https://docs.z.ai/guides/llm/g
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 37% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 33% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 30, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -105,7 +106,6 @@ Zhipu AI · released Aug 14, 2026 · [model card](https://docs.z.ai/guides/llm/g
 | FrontierMath Tier 4 v2 (Private) | 29.268% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 25, 2026 |
 | FrontierMath Tiers 1-3 v2 (Private) | 68.772% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 25, 2026 |
 | LMCA | 55.51% ◦ | score | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
-| Mystery Game Puzzles | 33% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 30, 2026 |
 | WeirdML | 75.4% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
 | Z.ai Code Bench (Internal) | 34.5% | score as stated in text; Max effort; in-house benchmark, about 75K output tokens per task | [Zhipu AI](https://z.ai/blog/glm-5.3), Aug 14, 2026 |
 

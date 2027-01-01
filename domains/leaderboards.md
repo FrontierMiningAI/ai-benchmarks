@@ -2,11 +2,11 @@
 
 Indexes, leaderboards and arenas that combine many benchmarks across many models.
 
-29 benchmarks (4 open, 19 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=leaderboards)
+30 benchmarks (5 open, 19 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=leaderboards)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Domain-specific indexes](#domain-specific-indexes) (7) · [Leaderboards and evaluation tools](#leaderboards-and-evaluation-tools) (7) · [Work and agent indexes](#work-and-agent-indexes) (6) · [General capability indexes](#general-capability-indexes) (4) · [Human preference arenas](#human-preference-arenas) (3) · [Routers and inference providers](#routers-and-inference-providers) (2)
+Sub-categories: [Domain-specific indexes](#domain-specific-indexes) (7) · [Leaderboards and evaluation tools](#leaderboards-and-evaluation-tools) (7) · [Work and agent indexes](#work-and-agent-indexes) (7) · [General capability indexes](#general-capability-indexes) (4) · [Human preference arenas](#human-preference-arenas) (3) · [Routers and inference providers](#routers-and-inference-providers) (2)
 
 ## Domain-specific indexes
 
@@ -36,6 +36,7 @@ Sub-categories: [Domain-specific indexes](#domain-specific-indexes) (7) · [Lead
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **RSI-Index**<br><sub>🟢 open · 🤖 agent<br>University of Hong Kong; Novix (academia) · 104 tasks</sub> | Dec&nbsp;15,&nbsp;2026 | Combines long research and engineering tasks from 13 benchmarks, run on shared infrastructure, into one difficulty-weighted score for agents. | [paper](https://arxiv.org/abs/2612.23623) · [code](https://github.com/Novix-Lab/RSI-Index) · [site](https://rsi-index.sh/) |
 | **LiveBench 2.0** ★<br><sub>🟡 partial · 🤖 agent<br>LiveBench team (Abacus.AI; New York University) (company)</sub> | Dec&nbsp;1,&nbsp;2026 | Models act as agents in a Linux sandbox on refreshed tasks in coding, browsing, research, design, data analysis and reasoning, each scored by a grader. | [code](https://github.com/LiveBench/LiveBench) · [site](https://livebench.ai) |
 | **Digital Work Index**<br><sub>🔒 closed<br>Snorkel AI (company)</sub> | Nov&nbsp;2026 | Composite index ranking models on eight of Snorkel's agentic knowledge-work benchmarks. | [site](https://snorkel.ai/leaderboard/digital-work-index/) |
 | **Toloka Arena**<br><sub>🔒 closed · 🤖 agent<br>Toloka (company)</sub> | Nov&nbsp;2026 | Agents complete tasks in private enterprise environments for airlines, banking, logistics and manufacturing; graded by final database state with pass^5. | [site](https://toloka.ai/arena) |

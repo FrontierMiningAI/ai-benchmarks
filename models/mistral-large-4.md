@@ -54,6 +54,7 @@ Mistral AI · released Oct 6, 2026 · [model card](https://mistral.ai/news/mistr
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 29% ◦ | accuracy; high effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 2, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 20% ◦ | score; high effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 2, 2026 |
 
 ## Math
 
@@ -86,7 +87,6 @@ Mistral AI · released Oct 6, 2026 · [model card](https://mistral.ai/news/mistr
 | FinWorkBench (Finch) | 73.3% | score; final weights release | [Mistral AI](https://mistral.ai/news/mistral-large-4-oss/), Oct 29, 2026 |
 | KORABench | 1.691 points | score (maximum 2); public preview checkpoint | [Mistral AI](https://mistral.ai/news/mistral-large-4/), Oct 6, 2026 |
 | Lakera B3 AI Security Benchmark | 97.1% | share of attacks resisted; final weights release; weak-variant public dataset per preview post | [Mistral AI](https://mistral.ai/news/mistral-large-4-oss/), Oct 29, 2026 |
-| Mystery Game Puzzles | 20% ◦ | score; high effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 2, 2026 |
 | Surge AI blind human coding eval | 3.74 1-5 rating | mean annotator rating, 1-5 scale; public preview checkpoint; ranked 2nd of 5 | [Mistral AI](https://mistral.ai/news/mistral-large-4/), Oct 6, 2026 |
 | SWE-Atlas-QnA | 59.4% | score; public preview checkpoint | [Mistral AI](https://mistral.ai/news/mistral-large-4/), Oct 6, 2026 |
 

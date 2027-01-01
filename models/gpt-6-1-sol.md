@@ -74,6 +74,7 @@ OpenAI · released Sep 29, 2026 · [model card](https://openai.com/index/introdu
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 68% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 80% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 29, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 23.833% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 4, 2026 |
 
 ## Knowledge & Reasoning
@@ -122,7 +123,6 @@ OpenAI · released Sep 29, 2026 · [model card](https://openai.com/index/introdu
 | KernelGen 1P | 60.44% | mean rubric score | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | LMCA | 62.78% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
 | Multi-select Virology Troubleshooting | 55.34% | pass@1 (refusal-adjusted) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
-| Mystery Game Puzzles | 80% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 29, 2026 |
 | ProtocolQA Open-Ended | 40.74% | pass@1 (refusal-adjusted) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | SHP2 protein function prediction | 0.332 R2 | mean R² across three assay datasets | [OpenAI](https://deploymentsafety.openai.com/gpt-6-1-sol), Sep 29, 2026 |
 | SpireClimb (Slay the Spire 1, A20 Heart) | 18.333% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 4, 2026 |

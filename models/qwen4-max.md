@@ -60,6 +60,7 @@ Alibaba Qwen · released Nov 15, 2026 · [model card](https://qwen.ai/blog?id=qw
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 36% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 20, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 36% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 20, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 0% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 23, 2026 |
 
 ## Knowledge & Reasoning
@@ -102,7 +103,6 @@ Alibaba Qwen · released Nov 15, 2026 · [model card](https://qwen.ai/blog?id=qw
 | FrontierMath Tier 4 v2 (Private) | 53.659% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 20, 2026 |
 | FrontierMath Tiers 1-3 v2 (Private) | 78.596% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 20, 2026 |
 | HLAB-Vals-1.1 | 21.3% | reported score | [Alibaba Qwen](https://qwen.ai/blog?id=qwen4-max), Nov 15, 2026 |
-| Mystery Game Puzzles | 36% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 20, 2026 |
 | SpireClimb (Slay the Spire 1, A20 Heart) | 0% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 23, 2026 |
 | SpireClimb (Slay the Spire 2, A10) | 0% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 23, 2026 |
 | Video-Index | 68.1% | reported score | [Alibaba Qwen](https://qwen.ai/blog?id=qwen4-max), Nov 15, 2026 |

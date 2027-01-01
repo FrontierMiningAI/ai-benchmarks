@@ -75,6 +75,7 @@ Moonshot AI · released Nov 2, 2026 · [model card](https://huggingface.co/moons
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 45% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 6, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 42% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 6, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 0% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 13, 2026 |
 
 ## Knowledge & Reasoning
@@ -137,7 +138,6 @@ Moonshot AI · released Nov 2, 2026 · [model card](https://huggingface.co/moons
 | Kimi Code Bench 2.0 (Internal) | 77.1% | score as printed in model card table; reasoning effort max, temperature 1.0, top-p 0.95; Claude Code; internal benchmark | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), Nov 2, 2026 |
 | Kimi Code Bench 3.0 Long-horizon (Internal) | 61.2% | score as printed in model card table; reasoning effort max, temperature 1.0, top-p 0.95; Claude Code; internal benchmark | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), Nov 2, 2026 |
 | LMCA | 57.61% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
-| Mystery Game Puzzles | 42% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 6, 2026 |
 | OSWorld 2.1 | 79.6% | score as printed in model card table; Kimi Agent harness, official OSWorld v2 repo | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), Nov 2, 2026 |
 | PerceptionBench | 68.3% | score as printed in model card table; in-house atomic visual perception benchmark | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), Nov 2, 2026 |
 | SpireClimb (Slay the Spire 1, A20 Heart) | 0% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 13, 2026 |

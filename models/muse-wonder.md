@@ -39,6 +39,12 @@ Meta · released Oct 12, 2026 · [model card](https://dev.meta.ai/models/muse-wo
 | [Vending-Bench 2](../domains/autonomy.md#running-a-business) | 9432.18 USD ◦ | final money balance | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | [WeirdML v3](../domains/autonomy.md#ml-engineering) | 15.138% ◦ | score; muse-wonder-1.0_xhigh; Agent: codex_cli; Reasoning effort: xhigh | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 
+## Games & Simulations
+
+| Benchmark | Score | Setting | Source |
+|---|---:|---|---|
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 51% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 14, 2026 |
+
 ## Math
 
 | Benchmark | Score | Setting | Source |
@@ -62,6 +68,5 @@ Meta · released Oct 12, 2026 · [model card](https://dev.meta.ai/models/muse-wo
 | FrontierMath Tier 4 v2 (Private) | 70.732% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 12, 2026 |
 | FrontierMath Tiers 1-3 v2 (Private) | 82.105% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 12, 2026 |
 | LMCA | 56.84% ◦ | score | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
-| Mystery Game Puzzles | 51% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 14, 2026 |
 
 ◦ measured independently, not by the lab. Found a wrong or missing score? Edit [`data/scores/muse-wonder.json`](../data/scores/muse-wonder.json); see [CONTRIBUTING.md](../CONTRIBUTING.md).

@@ -84,6 +84,7 @@ Anthropic · released Sep 22, 2026 · [model card](https://www.anthropic.com/new
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 67% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 71% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 29, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 5.833% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 4, 2026 |
 
 ## Knowledge & Reasoning
@@ -150,7 +151,6 @@ Anthropic · released Sep 22, 2026 · [model card](https://www.anthropic.com/new
 | LMCA | 68.23% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | Medicinal chemistry (ADME) | 63.5% | accuracy; 504 questions, max effort | [Anthropic](https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf), Sep 22, 2026 |
 | Morphology-to-molecule matching | 34% | score; Axiom Bio benchmark, max effort | [Anthropic](https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf), Sep 22, 2026 |
-| Mystery Game Puzzles | 71% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 29, 2026 |
 | OSWorld 2.1 | 81.8% | partial score; max effort, Pass@1 over 5 attempts (page labels it OSWorld 2.1; the system card calls the same figures OSWorld 2.0) | [Anthropic](https://www.anthropic.com/news/claude-opus-5-5), Sep 22, 2026 |
 | Protein design: Library Ranking | 56% | chance-normalized average precision; 83 problems, no tools, 3 attempts | [Anthropic](https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf), Sep 22, 2026 |
 | Protein design: Sequence Generation | 60.2% | score; 336 design briefs, no tools, 1 attempt | [Anthropic](https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf), Sep 22, 2026 |

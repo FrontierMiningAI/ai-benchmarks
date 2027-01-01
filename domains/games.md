@@ -2,11 +2,11 @@
 
 Games, business simulations and text worlds.
 
-46 benchmarks (33 open, 4 partial, 9 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
+49 benchmarks (34 open, 4 partial, 11 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=games)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Video games](#video-games) (18) · [Board and card games](#board-and-card-games) (7) · [Building and management simulations](#building-and-management-simulations) (6) · [Minecraft](#minecraft) (5) · [Puzzles](#puzzles) (5) · [Text games](#text-games) (5)
+Sub-categories: [Video games](#video-games) (18) · [Board and card games](#board-and-card-games) (9) · [Building and management simulations](#building-and-management-simulations) (6) · [Puzzles](#puzzles) (6) · [Minecraft](#minecraft) (5) · [Text games](#text-games) (5)
 
 ## Video games
 
@@ -37,6 +37,8 @@ Sub-categories: [Video games](#video-games) (18) · [Board and card games](#boar
 |---|---|---|---|
 | **Go-MLLM-Bench**<br><sub>🟢 open<br>Fudan University; ETH Zurich; Tongji University (academia) · 300 positions</sub> | Dec&nbsp;27,&nbsp;2026 | Multimodal models read a rendered Go board, locate the last move and predict human and engine moves; scored by exact match and hit rate. | [code](https://github.com/jiaqingxie/go-mllm-bench) · [data](https://huggingface.co/datasets/jiaxie/go-mllm-bench) |
 | **Social Lens**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community) · 200 games</sub> | Dec&nbsp;22,&nbsp;2026 | Models play mixed-model Mafia and Avalon and privately report their beliefs; scored against chance on reading others, persuasion, deception and cooperation. | [paper](https://arxiv.org/abs/2612.38043) · [code](https://github.com/Social-Lens/social-lens) · [site](https://social-lens.github.io/) |
+| **Precision Chess** ★<br><sub>🔒 closed · 🤖 agent<br>Epoch AI (nonprofit) · 100 positions</sub> | Dec&nbsp;2026 | Models play ten moves against Stockfish from complex Chess960 middlegames without analysis tools; scored by average centipawn loss, where lower is better. | [site](https://epoch.ai/benchmarks/precision-chess) |
+| **Clocktower Bench**<br><sub>🟢 open · 🤖 agent<br>Dwarkesh Patel (community)</sub> | Nov&nbsp;5,&nbsp;2026 | One model plays every good seat and another every evil seat in Blood on the Clocktower; ratings combine catching liars and lying well. | [code](https://github.com/dwarkeshsp/clocktower) · [data](https://huggingface.co/datasets/dwarkesh/clocktower-games) · [site](https://clocktowerbench.com/) |
 | **Earthborne Rangers (EBR-bench)** ★<br><sub>🔒 closed · 🤖 agent<br>Epoch AI (nonprofit)</sub> | Jul&nbsp;2026 | Models play an unfamiliar cooperative board game over repeated playthroughs, scored by the share of 21 campaign objectives completed. | [site](https://epoch.ai/benchmarks/ebr-bench) |
 | **Poker Agent** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 20,000 hands</sub> | Dec&nbsp;2025 | Models play poker against each other and are ranked by the money they win. | [site](https://www.vals.ai/benchmarks/poker_agent) |
 | **Kaggle Game Arena** ★<br><sub>🔒 closed · 🤖 agent<br>Google DeepMind; Kaggle (AI lab)</sub> | Aug&nbsp;4,&nbsp;2025 | Frontier models play head-to-head games, starting with chess, through open-source harnesses; ranked from many all-play-all matches. | [code](https://github.com/Kaggle/kaggle-environments) · [site](https://www.kaggle.com/game-arena) |
@@ -54,6 +56,17 @@ Sub-categories: [Video games](#video-games) (18) · [Board and card games](#boar
 | **StarDojo**<br><sub>🟢 open · 🤖 agent<br>Nanyang Technological University; Harbin Institute of Technology, Shenzhen (academia)</sub> | Jul&nbsp;10,&nbsp;2025 | Stardew Valley tasks in farming, crafting, exploration, combat and social life for agentic multimodal LLMs; success rate. | [paper](https://arxiv.org/abs/2507.07445) · [code](https://github.com/WeihaoTan/StarDojo) |
 | **Factorio Learning Environment**<br><sub>🟢 open · 🤖 agent<br>Independent researchers (community)</sub> | Mar&nbsp;6,&nbsp;2025 | Agents write Python to build automated factories in Factorio; structured lab-play tasks and open-ended play scored by production throughput. | [paper](https://arxiv.org/abs/2503.09617) · [code](https://github.com/JackHopkins/factorio-learning-environment) · [site](https://jackhopkins.github.io/factorio-learning-environment/) |
 
+## Puzzles
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **WitnessBench**<br><sub>🟢 open · 🤖 agent<br>Fleet (company)</sub> | Sep&nbsp;26,&nbsp;2026 | Agents play unseen Witness-style line puzzles and must discover hidden rules by experiment; beaten levels scored against shortest solutions. | [paper](https://arxiv.org/abs/2609.32208) · [code](https://github.com/fleet-ai/witnessbench) · [site](https://witnessbench.ai) |
+| **DiG-bench**<br><sub>🟡 partial · 🤖 agent<br>Prefrontal (company) · 70 games (21 public)</sub> | Aug&nbsp;12,&nbsp;2026 | Agents play text-based games with unstated rules and win conditions, finding them by experiment; scored by the share of games won. | [paper](https://arxiv.org/abs/2608.12593) · [code](https://github.com/discos-research/dig-bench) · [site](https://digbench.ai) |
+| **MazeBench** ★<br><sub>🟢 open · 🤖 agent<br>Independent (Jonathan Pappas, David Pappas) (community) · 256 rooms, 100 gems</sub> | Jul&nbsp;28,&nbsp;2026 | Agents explore a 256-room 3D puzzle world, learning its mechanics by playing; scored on the share of 100 gems collected. | [code](https://github.com/mazebench/MazeBenchEngine) · [site](https://mazebench.com/) |
+| **BabaIsBench**<br><sub>🟢 open · 🤖 agent<br>Quesma (company) · 23</sub> | Jul&nbsp;16,&nbsp;2026 | Agents play Baba Is You levels through a text interface, rewriting rules to win; compared on levels solved, pass@k, time and cost. | [code](https://github.com/stared/baba-is-harbor) · [site](https://quesma.com/benchmarks/babaisbench/) |
+| **Mystery Game Puzzles** ★<br><sub>🔒 closed<br>Epoch AI (nonprofit) · 100 puzzles</sub> | Jul&nbsp;2026 | Models pick the single best move in positions from a well-known game whose identity is kept secret, scored by exact match. | [site](https://epoch.ai/benchmarks/mystery-game-puzzles) |
+| **Chess Puzzles** ★<br><sub>🟢 open<br>Epoch AI (nonprofit) · 100</sub> | Dec&nbsp;10,&nbsp;2025 | Models receive a chess position in FEN and must give the single best move, scored by exact match with a Stockfish-derived key. | [code](https://github.com/epoch-research/chess-puzzles-mirror) · [site](https://epoch.ai/benchmarks/chess-puzzles) |
+
 ## Minecraft
 
 | Benchmark | Released | What it tests | Links |
@@ -63,16 +76,6 @@ Sub-categories: [Video games](#video-games) (18) · [Board and card games](#boar
 | **MineExplorer**<br><sub>🟢 open · 🤖 agent<br>Shanghai Jiao Tong University (academia)</sub> | May&nbsp;29,&nbsp;2026 | Open-world exploration tasks for multimodal agents in Minecraft, composed into implicit multi-hop goals that need little game-specific knowledge. | [paper](https://arxiv.org/abs/2605.30931) · [data](https://huggingface.co/datasets/meituan-longcat/MineExplorer) |
 | **MineAnyBuild**<br><sub>🟢 open · 🤖 agent<br>Sun Yat-sen University; Shanghai Jiao Tong University (academia)</sub> | May&nbsp;26,&nbsp;2025 | Agents generate executable building plans for Minecraft structures from multimodal instructions; evaluates spatial understanding, reasoning and creativity. | [paper](https://arxiv.org/abs/2505.20148) · [code](https://github.com/MineAnyBuild/MineAnyBuild) |
 | **MineCollab (MINDcraft)**<br><sub>🟢 open · 🤖 agent<br>UC San Diego (academia)</sub> | Apr&nbsp;24,&nbsp;2025 | Multi-agent Minecraft cooking, crafting and construction tasks requiring LLM agents to communicate and coordinate; success rate. | [paper](https://arxiv.org/abs/2504.17950) · [code](https://github.com/mindcraft-bots/mindcraft) · [site](https://mindcraft-minecollab.github.io/) |
-
-## Puzzles
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **WitnessBench**<br><sub>🟢 open · 🤖 agent<br>Fleet (company)</sub> | Sep&nbsp;26,&nbsp;2026 | Agents play unseen Witness-style line puzzles and must discover hidden rules by experiment; beaten levels scored against shortest solutions. | [paper](https://arxiv.org/abs/2609.32208) · [code](https://github.com/fleet-ai/witnessbench) · [site](https://witnessbench.ai) |
-| **DiG-bench**<br><sub>🟡 partial · 🤖 agent<br>Prefrontal (company) · 70 games (21 public)</sub> | Aug&nbsp;12,&nbsp;2026 | Agents play text-based games with unstated rules and win conditions, finding them by experiment; scored by the share of games won. | [paper](https://arxiv.org/abs/2608.12593) · [code](https://github.com/discos-research/dig-bench) · [site](https://digbench.ai) |
-| **MazeBench** ★<br><sub>🟢 open · 🤖 agent<br>Independent (Jonathan Pappas, David Pappas) (community) · 256 rooms, 100 gems</sub> | Jul&nbsp;28,&nbsp;2026 | Agents explore a 256-room 3D puzzle world, learning its mechanics by playing; scored on the share of 100 gems collected. | [code](https://github.com/mazebench/MazeBenchEngine) · [site](https://mazebench.com/) |
-| **BabaIsBench**<br><sub>🟢 open · 🤖 agent<br>Quesma (company) · 23</sub> | Jul&nbsp;16,&nbsp;2026 | Agents play Baba Is You levels through a text interface, rewriting rules to win; compared on levels solved, pass@k, time and cost. | [code](https://github.com/stared/baba-is-harbor) · [site](https://quesma.com/benchmarks/babaisbench/) |
-| **Chess Puzzles** ★<br><sub>🟢 open<br>Epoch AI (nonprofit) · 100</sub> | Dec&nbsp;10,&nbsp;2025 | Models receive a chess position in FEN and must give the single best move, scored by exact match with a Stockfish-derived key. | [code](https://github.com/epoch-research/chess-puzzles-mirror) · [site](https://epoch.ai/benchmarks/chess-puzzles) |
 
 ## Text games
 

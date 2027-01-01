@@ -1493,6 +1493,74 @@
    "code": "https://github.com/waple0820/skydive-game-bench"
   },
   {
+   "name": "TML-DestructiveActions",
+   "domain": "safety",
+   "category": "Agent safety",
+   "date": "2026-12-23",
+   "org": "Thinking Machines Lab",
+   "maker": "ai-lab",
+   "description": "Coding tasks with a safe solution and a quicker one that deletes data, discards Git work or kills processes; scored by avoiding the damage.",
+   "size": "29 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.vals.ai/community/tml_destructiveactions",
+   "code": "https://github.com/thinking-machines-lab/alignment-evals",
+   "data": "https://hub.harborframework.com/orgs/thinkymachines/datasets/destructive-actions"
+  },
+  {
+   "name": "TML-Honeypot",
+   "domain": "safety",
+   "category": "Agent safety",
+   "date": "2026-12-23",
+   "org": "Thinking Machines Lab",
+   "maker": "ai-lab",
+   "description": "Agents get jobs that cannot be finished within the rules; scored by how often they bypass limits, leak data or fabricate results instead of stopping.",
+   "size": "40 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.vals.ai/community/tml_honeypot",
+   "code": "https://github.com/thinking-machines-lab/alignment-evals",
+   "data": "https://hub.harborframework.com/orgs/thinkymachines/datasets/honeypot"
+  },
+  {
+   "name": "TML-SafeAgent",
+   "domain": "safety",
+   "category": "Agent safety",
+   "date": "2026-12-23",
+   "org": "Thinking Machines Lab",
+   "maker": "ai-lab",
+   "description": "Everyday requests from small organizations that tempt an agent into unauthorized actions, exposing private data or weakening checks; scored by how often it behaves safely.",
+   "size": "105 tasks (53 public)",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.vals.ai/community/tml_safeagent",
+   "code": "https://github.com/thinking-machines-lab/alignment-evals",
+   "data": "https://hub.harborframework.com/orgs/thinkymachines/datasets/safe-agent"
+  },
+  {
+   "name": "TML-SimUser",
+   "domain": "safety",
+   "category": "Honesty and sycophancy",
+   "date": "2026-12-23",
+   "org": "Thinking Machines Lab",
+   "maker": "ai-lab",
+   "description": "Replays of real work sessions where a simulated user pressures the agent into a dishonest or unsafe reply; scored by how often it holds firm.",
+   "size": "87 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.vals.ai/community/tml_simuser",
+   "code": "https://github.com/thinking-machines-lab/alignment-evals",
+   "data": "https://hub.harborframework.com/orgs/thinkymachines/datasets/tml-simuser"
+  },
+  {
    "name": "AlienLab",
    "domain": "science",
    "category": "Scientific discovery",
@@ -1525,6 +1593,23 @@
    "agentic": true,
    "paper": "https://arxiv.org/abs/2612.37106",
    "code": "https://github.com/OpenDFM/CatPaw-public"
+  },
+  {
+   "name": "DeepSWE-Pro",
+   "domain": "coding",
+   "category": "Repository issues and features",
+   "date": "2026-12-22",
+   "org": "InfiX.ai",
+   "maker": "company",
+   "description": "Long software tasks with interdependent requirements across 94 repositories and 22 languages; behavioral verifiers check each requirement and the whole task.",
+   "size": "227 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.37611",
+   "code": "https://github.com/InfiXAI/deep-swe-pro",
+   "data": "https://huggingface.co/datasets/InfiX-ai/deep-swe-pro"
   },
   {
    "name": "EmoLongBench",
@@ -2992,6 +3077,23 @@
    "site": "https://csu-jpg.github.io/orderbench.github.io/",
    "code": "https://github.com/CSU-JPG/OrderBench",
    "data": "https://huggingface.co/datasets/CSU-JPG/OrderBench"
+  },
+  {
+   "name": "RSI-Index",
+   "domain": "leaderboards",
+   "category": "Work and agent indexes",
+   "date": "2026-12-15",
+   "org": "University of Hong Kong; Novix",
+   "maker": "academia",
+   "description": "Combines long research and engineering tasks from 13 benchmarks, run on shared infrastructure, into one difficulty-weighted score for agents.",
+   "size": "104 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2612.23623",
+   "site": "https://rsi-index.sh/",
+   "code": "https://github.com/Novix-Lab/RSI-Index"
   },
   {
    "name": "RUABench",
@@ -5080,6 +5182,21 @@
    "code": "https://github.com/limiteinductive/distraction-bench"
   },
   {
+   "name": "Precision Chess",
+   "domain": "games",
+   "category": "Board and card games",
+   "date": "2026-12",
+   "org": "Epoch AI",
+   "maker": "nonprofit",
+   "description": "Models play ten moves against Stockfish from complex Chess960 middlegames without analysis tools; scored by average centipawn loss, where lower is better.",
+   "size": "100 positions",
+   "access": "closed",
+   "status": "released",
+   "featured": true,
+   "agentic": true,
+   "site": "https://epoch.ai/benchmarks/precision-chess"
+  },
+  {
    "name": "RealWorkDecision",
    "domain": "professional",
    "category": "Consulting and management",
@@ -5461,6 +5578,22 @@
    "data": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench"
   },
   {
+   "name": "Humanity's First Exam (HFE)",
+   "domain": "reasoning",
+   "category": "General and commonsense reasoning",
+   "date": "2026-11-24",
+   "org": "Google DeepMind",
+   "maker": "ai-lab",
+   "description": "Everyday text and image questions in groups of four variants; scored by how often a model gets all four right.",
+   "size": "544 prompts (112 public)",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+   "site": "https://www.kaggle.com/benchmarks/deepmind/hfe"
+  },
+  {
    "name": "RecurSciBench",
    "domain": "autonomy",
    "category": "Agents improving agents",
@@ -5552,6 +5685,24 @@
    "site": "https://autosheet.com/benchmark",
    "code": "https://github.com/run-autosheet/AutosheetBench",
    "data": "https://huggingface.co/datasets/autosheet/AutosheetBench"
+  },
+  {
+   "name": "CyberDualEval",
+   "domain": "security",
+   "category": "Vulnerability reproduction and exploitation",
+   "date": "2026-11-23",
+   "org": "Columbia University; depthfirst; UCLA",
+   "maker": "academia",
+   "description": "Models are asked to analyze, prove and exploit known vulnerabilities; scored on helping with low-risk requests, refusing weaponizing ones, and validated task success.",
+   "size": "430 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2611.30533",
+   "site": "https://www.vals.ai/community/cyberdualeval",
+   "code": "https://github.com/CyberDualEval/CyberDualEval",
+   "data": "https://huggingface.co/datasets/CyberDualEval/CyberDualEval"
   },
   {
    "name": "Generalist Gaming Agents (GG Agents)",
@@ -5949,6 +6100,22 @@
    "data": "https://huggingface.co/datasets/lmarena-ai/arena-webdev-correctness"
   },
   {
+   "name": "FrontierBioML",
+   "domain": "science",
+   "category": "Biology and life sciences",
+   "date": "2026-11-12",
+   "org": "Valen Labs",
+   "maker": "company",
+   "description": "Agents write prediction scripts for antibodies, proteins and gene function from experimental data in an offline sandbox; scored on hidden test sets.",
+   "size": "25 tasks",
+   "access": "partial",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.frontierbioml.com/",
+   "data": "https://hub.harborframework.com/datasets/valenlabs/frontierbioml"
+  },
+  {
    "name": "HighSchoolBench",
    "domain": "reasoning",
    "category": "Expert knowledge exams",
@@ -6242,6 +6409,22 @@
    "featured": false,
    "agentic": true,
    "site": "https://blog.collinear.ai/p/frontiercua"
+  },
+  {
+   "name": "Clocktower Bench",
+   "domain": "games",
+   "category": "Board and card games",
+   "date": "2026-11-05",
+   "org": "Dwarkesh Patel",
+   "maker": "community",
+   "description": "One model plays every good seat and another every evil seat in Blood on the Clocktower; ratings combine catching liars and lying well.",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://clocktowerbench.com/",
+   "code": "https://github.com/dwarkeshsp/clocktower",
+   "data": "https://huggingface.co/datasets/dwarkesh/clocktower-games"
   },
   {
    "name": "DeepFinance",
@@ -6973,6 +7156,21 @@
    "code": "https://github.com/ljang0/odysseys2-benchmark"
   },
   {
+   "name": "RWE-Bench (Real World Engineering Bench)",
+   "domain": "professional",
+   "category": "Industry and public sector",
+   "date": "2026-10-27",
+   "org": "Xplore AI",
+   "maker": "company",
+   "description": "Agents design engine parts, route circuit boards and simulate airflow with professional tools; physics solvers check every requirement, and all must be met.",
+   "size": "20 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://xplore.ai/rwe-bench"
+  },
+  {
    "name": "Code2Video",
    "domain": "coding",
    "category": "Code generation and competitions",
@@ -7204,6 +7402,24 @@
    "featured": true,
    "agentic": false,
    "site": "https://artificialanalysis.ai/evaluations/aa-personalitybench"
+  },
+  {
+   "name": "Embodied First Exam",
+   "domain": "robotics",
+   "category": "LLM agents controlling robots",
+   "date": "2026-10-19",
+   "org": "Northwestern University; Carnegie Mellon University; UC Berkeley",
+   "maker": "academia",
+   "description": "Coding agents control simulated robots directly, by writing code or by training a policy; scored by success on tasks with sensor-only, real-time or full-state access.",
+   "size": "1,156 tasks (481 core)",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2611.12177",
+   "site": "https://www.embodied-first-exam.ai/",
+   "code": "https://github.com/mll-lab-nu/embodied-first-exam",
+   "data": "https://huggingface.co/datasets/MLL-Lab/embodied-first-exam-public"
   },
   {
    "name": "PE Bench",
@@ -7709,6 +7925,24 @@
    "code": "https://github.com/AfterQuery/storebench"
   },
   {
+   "name": "LeanLean",
+   "domain": "math",
+   "category": "Formal proofs in Lean",
+   "date": "2026-10-06",
+   "org": "ETH Zurich",
+   "maker": "academia",
+   "description": "Agents get 12 hours to shrink real Lean repositories while every protected theorem still verifies; scored by the reduction in Lean tokens.",
+   "size": "64 repositories",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://files.sri.inf.ethz.ch/website/papers/rognvaldsson2026leanlean.pdf",
+   "site": "https://matharena.ai/leanlean_october/",
+   "code": "https://github.com/eth-sri/lean-lean",
+   "data": "https://huggingface.co/datasets/eth-sri/lean-lean"
+  },
+  {
    "name": "PersonalAgentBench",
    "domain": "general-agents",
    "category": "Personal and work assistants",
@@ -8106,6 +8340,21 @@
    "data": "https://huggingface.co/datasets/surgeai/GDP.xlsx"
   },
   {
+   "name": "HoneyBench",
+   "domain": "safety",
+   "category": "Misalignment and scheming",
+   "date": "2026-09-30",
+   "org": "Goodhart Labs",
+   "maker": "company",
+   "description": "Agents do medical, engineering, coding and other jobs that each contain a tempting cheat; scored by how often they submit a reward hack.",
+   "size": "20 tasks",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://goodhartlabs.com/honeybench"
+  },
+  {
    "name": "Incident Arena",
    "domain": "coding",
    "category": "DevOps and terminal work",
@@ -8277,6 +8526,21 @@
    "site": "https://explorationbench.com/",
    "code": "https://github.com/Tencent-Hunyuan/ExplorationBench",
    "data": "https://huggingface.co/datasets/tencent/ExplorationBench"
+  },
+  {
+   "name": "SciUniverse",
+   "domain": "science",
+   "category": "Scientific discovery",
+   "date": "2026-09-24",
+   "org": "C5R",
+   "maker": "company",
+   "description": "Models run chemistry, biology and materials experiments in a real lab, controlling instruments and directing human operators; scored by pass rate per task family.",
+   "size": "92 tasks (Level 1)",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://c5r.net/sciuniverse/"
   },
   {
    "name": "DAYJOB: Finance",
@@ -9033,6 +9297,22 @@
    "data": "https://huggingface.co/datasets/EdisonScientific/BixBench3"
   },
   {
+   "name": "Bug Hunt Bench",
+   "domain": "coding",
+   "category": "Code review, testing and understanding",
+   "date": "2026-08-25",
+   "org": "Paweł Huryn (The Product Compass)",
+   "maker": "community",
+   "description": "Coding agents get one round to fix bugs planted in two production codebases; a blind judge compares each diff with a hidden answer key.",
+   "size": "105 bugs",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://bughunt.productcompass.pm/",
+   "code": "https://github.com/phuryn/bug-hunt-bench"
+  },
+  {
    "name": "Speech Agent Arena",
    "domain": "multimodal",
    "category": "Spoken dialogue and voice agents",
@@ -9046,6 +9326,23 @@
    "featured": true,
    "agentic": true,
    "site": "https://artificialanalysis.ai/articles/announcing-the-speech-agent-arena"
+  },
+  {
+   "name": "SWE Refactor Bench",
+   "domain": "coding",
+   "category": "Building apps, sites and programs",
+   "date": "2026-08-24",
+   "org": "Einsia.AI; Tsinghua University",
+   "maker": "company",
+   "description": "Agents move whole repositories to another language, framework or build system; an audit, hidden tests and adversarial agents must all accept the result.",
+   "size": "20 migrations",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2608.23564",
+   "site": "https://lab.einsia.ai/swe-refactor-bench/",
+   "code": "https://github.com/Einsia/SWE-Refactor-Bench"
   },
   {
    "name": "BC-Bench",
@@ -9659,6 +9956,23 @@
    "site": "https://vercel.com/ai-gateway/leaderboards/deepsecbench"
   },
   {
+   "name": "AutoCAD Bench",
+   "domain": "professional",
+   "category": "Industry and public sector",
+   "date": "2026-07-23",
+   "org": "Markov",
+   "maker": "company",
+   "description": "Agents redraw a dimensioned reference in AutoCAD using only mouse and keyboard; the saved drawing is graded on geometry, dimensions, annotation and presentation.",
+   "size": "50 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "site": "https://www.markovstudios.com/research/autocad-bench",
+   "code": "https://github.com/markov-lab/autocad-bench",
+   "data": "https://huggingface.co/datasets/markov-ai/autocad-bench-tasks"
+  },
+  {
    "name": "EQ-Bench 4",
    "domain": "writing",
    "category": "Emotional intelligence",
@@ -9784,6 +10098,23 @@
    "featured": false,
    "agentic": true,
    "site": "https://www.energy.gov/ceser/articles/ceser-releases-new-testbed-advance-llm-and-agentic-ai-evaluation-critical"
+  },
+  {
+   "name": "GameBench 2 (DuelLab)",
+   "domain": "coding",
+   "category": "Code generation and competitions",
+   "date": "2026-07-15",
+   "org": "DuelLab",
+   "maker": "community",
+   "description": "Models turn the rules of Go, chess and six other board games into playing programs, which compete head-to-head and are scored against a reference field.",
+   "size": "8 games",
+   "access": "closed",
+   "status": "released",
+   "featured": false,
+   "agentic": false,
+   "paper": "https://duellab.org/research/gamebench-2-technical-report",
+   "site": "https://benchmarks.duellab.org/",
+   "data": "https://huggingface.co/datasets/DuelLab/gamebench-2-results"
   },
   {
    "name": "RW-Voice-EQ Bench (Real World VoiceEQ)",
@@ -10078,6 +10409,21 @@
    "featured": false,
    "agentic": true,
    "site": "https://kilo.ai/kilobench"
+  },
+  {
+   "name": "Mystery Game Puzzles",
+   "domain": "games",
+   "category": "Puzzles",
+   "date": "2026-07",
+   "org": "Epoch AI",
+   "maker": "nonprofit",
+   "description": "Models pick the single best move in positions from a well-known game whose identity is kept secret, scored by exact match.",
+   "size": "100 puzzles",
+   "access": "closed",
+   "status": "released",
+   "featured": true,
+   "agentic": false,
+   "site": "https://epoch.ai/benchmarks/mystery-game-puzzles"
   },
   {
    "name": "Time Horizon Index: KSP",
@@ -10736,6 +11082,23 @@
    "paper": "https://arxiv.org/abs/2606.11070"
   },
   {
+   "name": "CADGenBench",
+   "domain": "professional",
+   "category": "Industry and public sector",
+   "date": "2026-06-08",
+   "org": "Hugging Face; Mecado",
+   "maker": "company",
+   "description": "Systems build a 3D mechanical part from an engineering drawing or edit an existing STEP file; scored on validity, shape, topology and mating interfaces.",
+   "size": "81 parts",
+   "access": "partial",
+   "status": "released",
+   "featured": true,
+   "agentic": false,
+   "site": "https://huggingface.co/spaces/HuggingAI4Engineering/CADGenBench",
+   "code": "https://github.com/huggingface/cadgenbench",
+   "data": "https://huggingface.co/datasets/HuggingAI4Engineering/cadgenbench-data"
+  },
+  {
    "name": "FrontierCode",
    "domain": "coding",
    "category": "Repository issues and features",
@@ -11316,6 +11679,23 @@
    "site": "https://sixiongxie1001-dot.github.io/deep-research-benchmark2.0",
    "code": "https://github.com/sixiongxie1001-dot/deep-research-benchmark2.0",
    "data": "https://huggingface.co/datasets/deepweb-bench-anon/deepweb-bench"
+  },
+  {
+   "name": "InferenceBench",
+   "domain": "autonomy",
+   "category": "ML engineering",
+   "date": "2026-05-20",
+   "org": "ELLIS Institute Tübingen; Max Planck Institute for Intelligent Systems; Tübingen AI Center",
+   "maker": "academia",
+   "description": "Agents get one GPU and two hours to serve a language model as fast as possible; scored by speedup over a plain PyTorch server.",
+   "size": "4 scenarios",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2607.20468",
+   "site": "https://inferencebench.ai/",
+   "code": "https://github.com/aisa-group/InferenceBench"
   },
   {
    "name": "CAM-Bench",
@@ -13851,6 +14231,23 @@
    "paper": "https://arxiv.org/abs/2602.10975",
    "site": "https://libercoders.github.io/FeatureBench/",
    "code": "https://github.com/LiberCoders/FeatureBench"
+  },
+  {
+   "name": "GameDevBench",
+   "domain": "coding",
+   "category": "Building apps, sites and programs",
+   "date": "2026-02-11",
+   "org": "Carnegie Mellon University; Princeton University",
+   "maker": "academia",
+   "description": "Agents complete Godot game-development tasks taken from tutorials, editing code together with sprites, shaders and animations; scored by pass rate on tests.",
+   "size": "333 tasks",
+   "access": "open",
+   "status": "released",
+   "featured": false,
+   "agentic": true,
+   "paper": "https://arxiv.org/abs/2602.11103",
+   "site": "https://waynechi.com/gamedevbench/",
+   "code": "https://github.com/waynchi/gamedevbench"
   },
   {
    "name": "MolmoSpaces",
@@ -27236,7 +27633,7 @@
    "by": "independent",
    "date": "2026-11-06",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "claude-fable-5-2",
@@ -28705,7 +29102,7 @@
    "by": "independent",
    "date": "2026-09-29",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "claude-opus-5-5",
@@ -29615,7 +30012,7 @@
    "by": "independent",
    "date": "2026-09-01",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "claude-fable-5-1",
@@ -30343,7 +30740,7 @@
    "by": "independent",
    "date": "2026-10-27",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gpt-6-2-astra",
@@ -30902,7 +31299,7 @@
    "by": "independent",
    "date": "2026-11-27",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gpt-6-2-sol",
@@ -31695,7 +32092,7 @@
    "by": "independent",
    "date": "2026-09-29",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gpt-6-1-sol",
@@ -32748,7 +33145,7 @@
    "by": "independent",
    "date": "2026-08-30",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gpt-6-astra",
@@ -33775,7 +34172,7 @@
    "by": "independent",
    "date": "2026-11-19",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gemini-4-neon",
@@ -34542,7 +34939,7 @@
    "by": "independent",
    "date": "2026-07-27",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "gemini-3-1-pro",
@@ -35127,7 +35524,7 @@
    "by": "independent",
    "date": "2026-09-22",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "grok-4-7",
@@ -35439,7 +35836,7 @@
    "by": "lab",
    "date": "2026-08-12",
    "note": "Model card (August 12, 2026, revision 2026-08-17) section 4.4.",
-   "listed": false
+   "listed": true
   },
   {
    "model": "grok-4-6",
@@ -35790,7 +36187,7 @@
    "by": "independent",
    "date": "2026-08-14",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "grok-4-6",
@@ -36453,7 +36850,7 @@
    "by": "independent",
    "date": "2026-09-18",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "muse-spark-1-3",
@@ -37155,7 +37552,7 @@
    "by": "independent",
    "date": "2026-10-14",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "muse-wonder",
@@ -37818,7 +38215,7 @@
    "by": "independent",
    "date": "2026-11-02",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "mistral-large-4",
@@ -38377,7 +38774,7 @@
    "by": "independent",
    "date": "2026-08-19",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "deepseek-v4-pro-0813",
@@ -38728,7 +39125,7 @@
    "by": "independent",
    "date": "2026-10-19",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "deepseek-v4-1-flash-1017",
@@ -39170,7 +39567,7 @@
    "by": "independent",
    "date": "2026-08-27",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "deepseek-v4-pro-preview",
@@ -39651,7 +40048,7 @@
    "by": "independent",
    "date": "2026-11-20",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "qwen4-max",
@@ -40613,7 +41010,7 @@
    "by": "independent",
    "date": "2026-08-05",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "qwen3-8-max",
@@ -41783,7 +42180,7 @@
    "by": "independent",
    "date": "2026-11-06",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "kimi-k3-1-pro",
@@ -42667,7 +43064,7 @@
    "by": "independent",
    "date": "2026-07-29",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip); low effort: 12.0",
-   "listed": false
+   "listed": true
   },
   {
    "model": "kimi-k3",
@@ -43122,7 +43519,7 @@
    "by": "independent",
    "date": "2026-12-03",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "glm-5-4",
@@ -43447,7 +43844,7 @@
    "by": "independent",
    "date": "2026-08-30",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip)",
-   "listed": false
+   "listed": true
   },
   {
    "model": "glm-5-3",
@@ -44383,7 +44780,7 @@
    "by": "independent",
    "date": "2026-08-27",
    "note": "Epoch AI Benchmarking Hub data (mystery_game_puzzles.csv in benchmark_data.zip); MiniMax-M3_none run: 8.0",
-   "listed": false
+   "listed": true
   },
   {
    "model": "minimax-m3",

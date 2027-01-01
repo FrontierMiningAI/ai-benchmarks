@@ -51,6 +51,7 @@ OpenAI · released Nov 17, 2026 · [model card](https://openai.com/index/introdu
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 78% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 27, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 93% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 27, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 19.833% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 27, 2026 |
 
 ## Knowledge & Reasoning
@@ -98,7 +99,6 @@ OpenAI · released Nov 17, 2026 · [model card](https://openai.com/index/introdu
 | LMCA | 57.04% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | MLE-Bench Revised | 91.38 percentile | mean reference percentile | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | Multi-select Virology Troubleshooting | 55.4% | pass@1 (observed) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
-| Mystery Game Puzzles | 93% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 27, 2026 |
 | NanoGPT (training speedrun) | 14.59% | mean share of baseline training time saved | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | PostTrainBench Lite | 44.89% | mean share of performance gap closed | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |
 | SHP2 protein function prediction | 0.3957 R2 | mean of median R2 across three assays | [OpenAI](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), Nov 17, 2026 |

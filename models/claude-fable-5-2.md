@@ -88,6 +88,7 @@ Anthropic · released Nov 9, 2026 · [model card](https://www.anthropic.com/news
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 79% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 6, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 90% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 6, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 15.333% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 6, 2026 |
 
 ## Knowledge & Reasoning
@@ -147,7 +148,6 @@ Anthropic · released Nov 9, 2026 · [model card](https://www.anthropic.com/news
 | FrontierMath Tiers 1-3 v2 (Private) | 95.088% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 6, 2026 |
 | FrontierSWE v2 | 69.9% | mean score over 5 trials; max effort, Proximal harness | [Anthropic](https://www.anthropic.com/news/claude-fable-and-mythos-5-2), Nov 9, 2026 |
 | LMCA | 70.61% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
-| Mystery Game Puzzles | 90% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 6, 2026 |
 | OSWorld 2.1 | 89.3% | partial score; offline set (82 of 108 tasks), max effort, Pass@1 averaged over 5 attempts | [Anthropic](https://www.anthropic.com/news/claude-fable-and-mythos-5-2), Nov 9, 2026 |
 | Real-World Finance v2 | 1637 Elo | Elo; Anthropic internal; 123 tasks, grader built on Opus 5.5, max effort | [Anthropic](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf), Nov 9, 2026 |
 | RoboDojo Sim | 64.9% | score; simulated two-arm robot, max effort, Anthropic internal runs | [Anthropic](https://www.anthropic.com/news/claude-fable-and-mythos-5-2), Nov 9, 2026 |

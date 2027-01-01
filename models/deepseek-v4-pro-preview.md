@@ -61,6 +61,7 @@ DeepSeek · released Apr 24, 2026 · [model card](https://huggingface.co/deepsee
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 19% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 17% ◦ | score; no reasoning (non-thinking) | [epoch.ai](https://epoch.ai/benchmarks), Aug 27, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -105,7 +106,6 @@ DeepSeek · released Apr 24, 2026 · [model card](https://huggingface.co/deepsee
 | FrontierMath Tier 4 v2 (Private) | 2.439% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Jun 17, 2026 |
 | FrontierMath Tiers 1-3 v2 (Private) | 45.263% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Jun 17, 2026 |
 | LMCA | 41.2% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
-| Mystery Game Puzzles | 17% ◦ | score; no reasoning (non-thinking) | [epoch.ai](https://epoch.ai/benchmarks), Aug 27, 2026 |
 | WeirdML | 48.61% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
 
 ◦ measured independently, not by the lab. Found a wrong or missing score? Edit [`data/scores/deepseek-v4-pro-preview.json`](../data/scores/deepseek-v4-pro-preview.json); see [CONTRIBUTING.md](../CONTRIBUTING.md).

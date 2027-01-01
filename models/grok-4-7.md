@@ -64,6 +64,7 @@ xAI · released Sep 21, 2026 · [model card](https://x.ai/news/grok-4-7) · the 
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 41% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 29% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 22, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -106,6 +107,5 @@ xAI · released Sep 21, 2026 · [model card](https://x.ai/news/grok-4-7) · the 
 | GeoBench | 61% ◦ | ACW country accuracy; grok-4.7_unknown; Tools: None | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | LatchBio biosafety benchmark | 62.4% | score; not stated | [xAI](https://x.ai/news/grok-4-7), Sep 21, 2026 |
 | LMCA | 49.38% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
-| Mystery Game Puzzles | 29% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 22, 2026 |
 
 ◦ measured independently, not by the lab. Found a wrong or missing score? Edit [`data/scores/grok-4-7.json`](../data/scores/grok-4-7.json); see [CONTRIBUTING.md](../CONTRIBUTING.md).

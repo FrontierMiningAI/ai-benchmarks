@@ -96,6 +96,7 @@ OpenAI · released Sep 3, 2026 · [model card](https://openai.com/index/gpt-6-as
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 76% ◦ | accuracy; pro max mode | [epoch.ai](https://epoch.ai/benchmarks), Oct 15, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 84% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 30, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 34% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 4, 2026 |
 
 ## Knowledge & Reasoning
@@ -172,7 +173,6 @@ OpenAI · released Sep 3, 2026 · [model card](https://openai.com/index/gpt-6-as
 | MedChemBench (Internal) | 49.3% | score; maximum at any effort | [OpenAI](https://openai.com/index/gpt-6-astra/), Sep 3, 2026 |
 | MLE-Bench Revised | 93.8 percentile | mean reference percentile; max effort | [OpenAI](https://deploymentsafety.openai.com/gpt-6-astra), Sep 3, 2026 |
 | Multi-select Virology Troubleshooting | 55.78% | pass@1 (observed) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-astra), Sep 3, 2026 |
-| Mystery Game Puzzles | 84% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 30, 2026 |
 | OpenScore String Quartets | 0.84 score | 1 - OMR-NED; maximum at any effort | [OpenAI](https://openai.com/index/gpt-6-astra/), Sep 3, 2026 |
 | ProtocolQA Open-Ended | 41.36% | pass@1 (observed) | [OpenAI](https://deploymentsafety.openai.com/gpt-6-astra), Sep 3, 2026 |
 | ReproBAIT | 83 % of published performance | share of published performance reproduced (six tasks); SecureBio, helpful-only checkpoint | [OpenAI](https://deploymentsafety.openai.com/gpt-6-astra), Sep 3, 2026 |

@@ -80,6 +80,7 @@ MiniMax · released Jun 1, 2026 · [model card](https://www.minimax.io/blog/mini
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 17% ◦ | accuracy | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 7% ◦ | score | [epoch.ai](https://epoch.ai/benchmarks), Aug 27, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -120,7 +121,6 @@ MiniMax · released Jun 1, 2026 · [model card](https://www.minimax.io/blog/mini
 | KernelBench Hard | 28.8% | score as printed in benchmark table | [MiniMax](https://www.minimax.io/blog/minimax-m3), Jun 1, 2026 |
 | LMCA | 33.7% ◦ | score | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
 | LOCA-Bench | 49.3% | score as printed in benchmark table; 256k | [MiniMax](https://www.minimax.io/blog/minimax-m3), Jun 1, 2026 |
-| Mystery Game Puzzles | 7% ◦ | score | [epoch.ai](https://epoch.ai/benchmarks), Aug 27, 2026 |
 | OmniDocBench | 91.6% | score as printed in benchmark table | [MiniMax](https://www.minimax.io/blog/minimax-m3), Jun 1, 2026 |
 | SpreadSheetBench-v1 | 89.35% | score as printed in benchmark table | [MiniMax](https://www.minimax.io/blog/minimax-m3), Jun 1, 2026 |
 | SVG-Bench | 63.7% | score as printed in benchmark table | [MiniMax](https://www.minimax.io/blog/minimax-m3), Jun 1, 2026 |

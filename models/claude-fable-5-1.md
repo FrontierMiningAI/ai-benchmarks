@@ -88,6 +88,7 @@ Anthropic · released Sep 1, 2026 · [model card](https://www.anthropic.com/clau
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 48% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 58% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 1, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 2% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 5, 2026 |
 
 ## Knowledge & Reasoning
@@ -150,7 +151,6 @@ Anthropic · released Sep 1, 2026 · [model card](https://www.anthropic.com/clau
 | FrontierSWE v2 | 0.57 score | mean score over 5 trials (0 to 1 scale); max effort, Proximal harness | [Anthropic](https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf), Sep 1, 2026 |
 | GeoBench | 84% ◦ | ACW country accuracy; claude-fable-5-1_high; Tools: None | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
 | LMCA | 65.46% ◦ | score | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
-| Mystery Game Puzzles | 58% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 1, 2026 |
 | SpireClimb (Slay the Spire 1, A20 Heart) | 0% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 5, 2026 |
 | SpireClimb (Slay the Spire 2, A10) | 4% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 25, 2026 |
 | WeirdML | 92.9% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |

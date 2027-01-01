@@ -67,6 +67,7 @@ Google DeepMind · released Feb 19, 2026 · [model card](https://deepmind.google
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 51% ◦ | accuracy; high effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 34% ◦ | score; high effort | [epoch.ai](https://epoch.ai/benchmarks), Jul 27, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -117,7 +118,6 @@ Google DeepMind · released Feb 19, 2026 · [model card](https://deepmind.google
 | LMCA | 53.82% ◦ | score; high effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
 | MMMLU | 92.6% | accuracy; Gemini 3.1 Pro Thinking (High), pass@1, Gemini API gemini-3.1-pro-preview | [Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-1-pro/), Feb 19, 2026 |
 | MRCR v2 (8-needle) | 84.9% | score; Gemini 3.1 Pro Thinking (High), pass@1, Gemini API gemini-3.1-pro-preview; 128k (average) | [Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-1-pro/), Feb 19, 2026 |
-| Mystery Game Puzzles | 34% ◦ | score; high effort | [epoch.ai](https://epoch.ai/benchmarks), Jul 27, 2026 |
 | WeirdML | 72.07% ◦ | accuracy | [epoch.ai](https://epoch.ai/benchmarks), Dec 12, 2026 |
 
 ◦ measured independently, not by the lab. Found a wrong or missing score? Edit [`data/scores/gemini-3-1-pro.json`](../data/scores/gemini-3-1-pro.json); see [CONTRIBUTING.md](../CONTRIBUTING.md).

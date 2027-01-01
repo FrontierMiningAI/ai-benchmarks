@@ -97,6 +97,7 @@ Alibaba Qwen · released Aug 3, 2026 · [model card](https://qwen.ai/blog?id=qwe
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 46% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 38% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 5, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -176,7 +177,6 @@ Alibaba Qwen · released Aug 3, 2026 · [model card](https://qwen.ai/blog?id=qwe
 | MLVU | 90.8% | M-Avg | [Alibaba Qwen](https://qwen.ai/blog?id=qwen3.8), Aug 3, 2026 |
 | MMStar | 85.9% | reported score | [Alibaba Qwen](https://qwen.ai/blog?id=qwen3.8), Aug 3, 2026 |
 | MTVQA | 56.6% | reported score; test set | [Alibaba Qwen](https://qwen.ai/blog?id=qwen3.8), Aug 3, 2026 |
-| Mystery Game Puzzles | 38% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 5, 2026 |
 | OCR-Bench-V2 | 74.2% | reported score; English | [Alibaba Qwen](https://qwen.ai/blog?id=qwen3.8), Aug 3, 2026 |
 | OmniDocBench 1.5 | 92.1% | reported score | [Alibaba Qwen](https://qwen.ai/blog?id=qwen3.8), Aug 3, 2026 |
 | Parametric CAD Bench | 91.5% | reported score | [Alibaba Qwen](https://qwen.ai/blog?id=qwen3.8), Aug 3, 2026 |

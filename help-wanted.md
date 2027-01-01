@@ -6,7 +6,7 @@ The same entries are split into a few [good first issues](https://github.com/Fro
 
 Spotted something else, such as a wrong date, a benchmark that is really closed, or a dead link? Fix it the same way. [CONTRIBUTING.md](CONTRIBUTING.md) has the fields.
 
-## The release day (126)
+## The release day (128)
 
 We know the month these were released, not the day. The day is usually on the first arXiv version, the announcement post or the first commit of the dataset.
 
@@ -16,6 +16,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **CUA-bench Work**<br><sub>Vals AI</sub> | [Computer Use & Terminal](domains/computer-use.md) | Dec&nbsp;2026 | [site](https://www.vals.ai/benchmarks/cua_work) | the day: `YYYY-MM-DD` |
 | **CyberBench**<br><sub>Vals AI</sub> | [Cybersecurity](domains/security.md) | Dec&nbsp;2026 | [site](https://www.vals.ai/benchmarks/cyber) | the day: `YYYY-MM-DD` |
 | **DistractionBench**<br><sub>Benjamin Trom</sub> | [Instruction Following & Chat](domains/instruction-chat.md) | Dec&nbsp;2026 | [code](https://github.com/limiteinductive/distraction-bench) · [site](https://benjamintrom.com/writing/distraction-bench/) | the day: `YYYY-MM-DD` |
+| **Precision Chess**<br><sub>Epoch AI</sub> | [Games & Simulations](domains/games.md) | Dec&nbsp;2026 | [site](https://epoch.ai/benchmarks/precision-chess) | the day: `YYYY-MM-DD` |
 | **RealWorkDecision**<br><sub>micro1</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;2026 | [site](https://www.micro1.ai/benchmarks/real-work-decision) | the day: `YYYY-MM-DD` |
 | **SnorkelManufacturing**<br><sub>Snorkel AI</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;2026 | [site](https://snorkel.ai/leaderboard/snorkel-manufacturing/) | the day: `YYYY-MM-DD` |
 | **Asset Manager Bench**<br><sub>Turing</sub> | [Finance & Accounting](domains/finance.md) | Nov&nbsp;2026 | [site](https://bench.turing.com/asset-manager/) | the day: `YYYY-MM-DD` |
@@ -64,6 +65,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Earthborne Rangers (EBR-bench)**<br><sub>Epoch AI</sub> | [Games & Simulations](domains/games.md) | Jul&nbsp;2026 | [site](https://epoch.ai/benchmarks/ebr-bench) | the day: `YYYY-MM-DD` |
 | **Exa Publication Retrieval Benchmark**<br><sub>Exa</sub> | [Web Browsing & Deep Research](domains/web.md) | Jul&nbsp;2026 | [code](https://github.com/exa-labs/benchmarks) | the day: `YYYY-MM-DD` |
 | **KiloBench**<br><sub>Kilo Code</sub> | [Software Engineering](domains/coding.md) | Jul&nbsp;2026 | [site](https://kilo.ai/kilobench) | the day: `YYYY-MM-DD` |
+| **Mystery Game Puzzles**<br><sub>Epoch AI</sub> | [Games & Simulations](domains/games.md) | Jul&nbsp;2026 | [site](https://epoch.ai/benchmarks/mystery-game-puzzles) | the day: `YYYY-MM-DD` |
 | **Time Horizon Index: KSP**<br><sub>Vals AI</sub> | [Games & Simulations](domains/games.md) | Jul&nbsp;2026 | [site](https://www.vals.ai/benchmarks/time_horizon_index) | the day: `YYYY-MM-DD` |
 | **CompanyBench**<br><sub>Turing</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Jun&nbsp;2026 | [site](https://bench.turing.com/companybench/) | the day: `YYYY-MM-DD` |
 | **Contract Review Benchmark 2026 (LegalOn)**<br><sub>LegalOn</sub> | [Law](domains/law.md) | Jun&nbsp;2026 | [site](https://us-direct.legalontech.com/post/the-contract-review-benchmark-2026) | the day: `YYYY-MM-DD` |
@@ -139,7 +141,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Artificial Analysis Intelligence Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Jan&nbsp;2024 | [site](https://artificialanalysis.ai/) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (82)
+## A code or data link (83)
 
 These are open or partly open, but we have no link to their code or tasks.
 
@@ -158,6 +160,7 @@ These are open or partly open, but we have no link to their code or tasks.
 | **DeepWork**<br><sub>Retriever AI</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Dec&nbsp;5,&nbsp;2026 | [paper](https://arxiv.org/abs/2612.08483) · [site](https://rtrvr.ai/deepwork) | `code` or `data` |
 | **Artificial Analysis Safety Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Dec&nbsp;1,&nbsp;2026 | [site](https://artificialanalysis.ai/methodology/safety-index) | `code` or `data` |
 | **HUMANO**<br><sub>Symbiosis Robotics</sub> | [Robot Manipulation & Control](domains/robotics.md) | Nov&nbsp;30,&nbsp;2026 | [paper](https://arxiv.org/abs/2611.41337) · [site](https://symbiosis-robotics.github.io/HUMANO/) | `code` or `data` |
+| **Humanity's First Exam (HFE)**<br><sub>Google DeepMind</sub> | [Knowledge & Reasoning](domains/reasoning.md) | Nov&nbsp;24,&nbsp;2026 | [paper](https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf) · [site](https://www.kaggle.com/benchmarks/deepmind/hfe) | `code` or `data` |
 | **RecurSciBench**<br><sub>Computer Network Information Center, Chinese Academy of Sciences; Baidu</sub> | [Long-horizon & AI R&D](domains/autonomy.md) | Nov&nbsp;24,&nbsp;2026 | [paper](https://arxiv.org/abs/2611.32508) · [site](https://www.scihorizon.cn/SelfEvolution) | `code` or `data` |
 | **HW-Bench**<br><sub>Arena Physica</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Nov&nbsp;4,&nbsp;2026 | [site](https://hw-bench.com/) | `code` or `data` |
 | **Asset Manager Bench**<br><sub>Turing</sub> | [Finance & Accounting](domains/finance.md) | Nov&nbsp;2026 | [site](https://bench.turing.com/asset-manager/) | `code` or `data` |

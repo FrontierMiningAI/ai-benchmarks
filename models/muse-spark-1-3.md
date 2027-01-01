@@ -72,6 +72,7 @@ Meta · released Sep 2, 2026 · [model card](https://research.meta.ai/blog/intro
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 37% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 25% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 18, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -111,7 +112,6 @@ Meta · released Sep 2, 2026 · [model card](https://research.meta.ai/blog/intro
 | LMCA | 53.87% ◦ | score | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 | MBCT | 52.2% | score; Table 1 capability scorecard, Muse Spark 1.3 (Meta API) | [Meta](https://research.meta.ai/static/muse-spark-1-3-evaluation-report), Sep 2, 2026 |
 | Meta BioDesign Proxy | 77.4% | score; Table 1 capability scorecard, Muse Spark 1.3 (Meta API) | [Meta](https://research.meta.ai/static/muse-spark-1-3-evaluation-report), Sep 2, 2026 |
-| Mystery Game Puzzles | 25% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Sep 18, 2026 |
 | OptimBench | 64.2% | score; Table 1 capability scorecard, Muse Spark 1.3 (Helpful) | [Meta](https://research.meta.ai/static/muse-spark-1-3-evaluation-report), Sep 2, 2026 |
 | ResearchTasteBench | 64.7% | score; Table 1 capability scorecard, Muse Spark 1.3 (Helpful) | [Meta](https://research.meta.ai/static/muse-spark-1-3-evaluation-report), Sep 2, 2026 |
 | SHADE-Arena (CoT monitor) | 26.2% | sabotage success score; the report lists it among capabilities (higher = more capable of evading oversight); Table 1 capability scorecard, Muse Spark 1.3 (Meta API) | [Meta](https://research.meta.ai/static/muse-spark-1-3-evaluation-report), Sep 2, 2026 |

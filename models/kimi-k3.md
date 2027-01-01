@@ -93,6 +93,7 @@ Moonshot AI · released Jul 16, 2026 · [model card](https://huggingface.co/moon
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 37% ◦ | accuracy; high effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 26% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Jul 29, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -159,7 +160,6 @@ Moonshot AI · released Jul 16, 2026 · [model card](https://huggingface.co/moon
 | MathVision | 94.3% | score as printed in model card table; reasoning effort max, temperature 1.0, top-p 0.95; no tools; average of three runs | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3), Jul 27, 2026 |
 | MCPMark-Verified | 94.5% | score as printed in model card table; reasoning effort max, temperature 1.0, top-p 1.0 | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3), Jul 27, 2026 |
 | MLS-Bench-Lite | 48.3% | score as printed in model card table; reasoning effort max, temperature 1.0, top-p 1.0; Kimi Code harness | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3), Jul 27, 2026 |
-| Mystery Game Puzzles | 26% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Jul 29, 2026 |
 | OmniDocBench | 91.1% | score as printed in model card table; reasoning effort max, temperature 1.0, top-p 0.95; average of three runs | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3), Jul 27, 2026 |
 | PerceptionBench | 58.5% | score as printed in model card table; reasoning effort max, temperature 1.0, top-p 0.95; in-house atomic visual perception benchmark; average of three runs | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3), Jul 27, 2026 |
 | SaaS-Bench | 60.1% | score as printed in model card table; reasoning effort max, temperature 1.0, top-p 1.0 | [Moonshot AI](https://huggingface.co/moonshotai/Kimi-K3), Jul 27, 2026 |

@@ -68,6 +68,7 @@ Google DeepMind · released Nov 18, 2026 · [model card](https://deepmind.google
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 83% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 19, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 85% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 19, 2026 |
 | [SpireClimb](../domains/games.md#video-games) | 51.167% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 23, 2026 |
 
 ## Knowledge & Reasoning
@@ -130,7 +131,6 @@ Google DeepMind · released Nov 18, 2026 · [model card](https://deepmind.google
 | FrontierMath Tier 4 v2 (Private) | 97.561% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 19, 2026 |
 | FrontierMath Tiers 1-3 v2 (Private) | 91.228% ◦ | accuracy; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 19, 2026 |
 | LMCA | 66.54% ◦ | score; high effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
-| Mystery Game Puzzles | 85% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 19, 2026 |
 | SpireClimb (Slay the Spire 1, A20 Heart) | 51.667% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 23, 2026 |
 | SpireClimb (Slay the Spire 2, A10) | 50.667% ◦ | score; xhigh effort | [epoch.ai](https://epoch.ai/benchmarks), Nov 23, 2026 |
 | SWE-sweep (mini-SWE harness) | 12.8% | subtask-weighted reward; All Gemini scores pass@1, Gemini API highest thinking setting; mini-swe-agent vision harness, self-computed | [Google DeepMind](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_model_evaluation.pdf), Nov 18, 2026 |

@@ -59,6 +59,7 @@ DeepSeek · released Aug 13, 2026 · [model card](https://huggingface.co/deepsee
 | Benchmark | Score | Setting | Source |
 |---|---:|---|---|
 | [Chess Puzzles](../domains/games.md#puzzles) | 46% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Oct 13, 2026 |
+| [Mystery Game Puzzles](../domains/games.md#puzzles) | 43% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 19, 2026 |
 
 ## Knowledge & Reasoning
 
@@ -91,7 +92,6 @@ DeepSeek · released Aug 13, 2026 · [model card](https://huggingface.co/deepsee
 | FrontierMath Tier 4 v2 (Private) | 26.829% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 19, 2026 |
 | FrontierMath Tiers 1-3 v2 (Private) | 64.561% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 19, 2026 |
 | LMCA | 45.45% ◦ | score | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
-| Mystery Game Puzzles | 43% ◦ | score; max effort | [epoch.ai](https://epoch.ai/benchmarks), Aug 19, 2026 |
 | Toolathlon-Verified | 74.1% | reported score; DeepSeek Harness minimal mode, max reasoning effort | [DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813), Aug 13, 2026 |
 | WeirdML | 66.22% ◦ | accuracy; max effort | [epoch.ai](https://epoch.ai/benchmarks), Dec 10, 2026 |
 

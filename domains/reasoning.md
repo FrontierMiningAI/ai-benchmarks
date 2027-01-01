@@ -2,11 +2,11 @@
 
 Expert questions, abstract reasoning, logic, puzzles and forecasting.
 
-55 benchmarks (38 open, 11 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
+56 benchmarks (38 open, 12 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=reasoning)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (13) · [Forecasting](#forecasting) (12) · [Logic and puzzles](#logic-and-puzzles) (11) · [Expert knowledge exams](#expert-knowledge-exams) (10) · [Judging and argument evaluation](#judging-and-argument-evaluation) (5) · [Abstract reasoning](#abstract-reasoning) (4)
+Sub-categories: [General and commonsense reasoning](#general-and-commonsense-reasoning) (14) · [Forecasting](#forecasting) (12) · [Logic and puzzles](#logic-and-puzzles) (11) · [Expert knowledge exams](#expert-knowledge-exams) (10) · [Judging and argument evaluation](#judging-and-argument-evaluation) (5) · [Abstract reasoning](#abstract-reasoning) (4)
 
 ## General and commonsense reasoning
 
@@ -14,6 +14,7 @@ Sub-categories: [General and commonsense reasoning](#general-and-commonsense-rea
 |---|---|---|---|
 | **CausalMix**<br><sub>🟢 open<br>University of Illinois Urbana-Champaign (academia) · 31 causal graphs</sub> | Dec&nbsp;18,&nbsp;2026 | Models recover causal graphs from variable descriptions, data samples or both, to show what each source adds; scored by directed-edge F1. | [paper](https://arxiv.org/abs/2612.47348) · [code](https://github.com/chenyuen0103/causalmix-benchmark) · [data](https://huggingface.co/datasets/chenyuen0103/causalmixv1) · [site](https://chenyuen0103.github.io/causalmix/) |
 | **PreferTripPlan**<br><sub>🟢 open<br>Technical University of Darmstadt; Queen's University (academia) · 225 test queries; 1,000 in the large split</sub> | Dec&nbsp;14,&nbsp;2026 | Models write multi-day, multi-city travel plans that honor structured user preferences and long-term profiles; verifiers check each preference component. | [paper](https://arxiv.org/abs/2612.22794) · [code](https://github.com/UKPLab/arxiv2026-prefertripplan) · [data](https://huggingface.co/datasets/UKPLab/PreferTripPlan) |
+| **Humanity's First Exam (HFE)**<br><sub>🟡 partial<br>Google DeepMind (AI lab) · 544 prompts (112 public)</sub> | Nov&nbsp;24,&nbsp;2026 | Everyday text and image questions in groups of four variants; scored by how often a model gets all four right. | [paper](https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf) · [site](https://www.kaggle.com/benchmarks/deepmind/hfe) |
 | **AA-Symmetry** ★<br><sub>🔒 closed<br>Artificial Analysis (company) · 120</sub> | Nov&nbsp;8,&nbsp;2026 | Model must give the same answer and stable probabilities when options are reordered, reworded or negated; scored by a Symmetry Score. | [site](https://artificialanalysis.ai/evaluations/aa-symmetry) |
 | **LongCoT**<br><sub>🟢 open<br>University of Oxford; Lawrence Livermore National Laboratory (academia) · 2,500 problems</sub> | Apr&nbsp;15,&nbsp;2026 | Short problems in chemistry, math, computing, chess and logic whose solutions require very long chains of dependent steps; accuracy. | [paper](https://arxiv.org/abs/2604.14140) · [data](https://huggingface.co/datasets/LongHorizonReasoning/longcot) |
 | **General365**<br><sub>🟢 open<br>Meituan (AI lab) · 1,460 problems</sub> | Apr&nbsp;13,&nbsp;2026 | General reasoning problems needing only K-12 knowledge across eight categories, each seed with variants to curb memorization; accuracy. | [paper](https://arxiv.org/abs/2604.11778) · [code](https://github.com/meituan-longcat/General365) · [data](https://huggingface.co/datasets/meituan-longcat/General365_Public) · [site](https://general365.github.io/) |
