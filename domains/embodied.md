@@ -2,11 +2,11 @@
 
 Spatial, physical and embodied reasoning by vision-language models, and planning for robots.
 
-37 benchmarks (29 open, 2 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
+39 benchmarks (30 open, 3 partial, 6 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=embodied)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (13) · [Embodied agents and planning](#embodied-agents-and-planning) (8) · [Physical and robot reasoning](#physical-and-robot-reasoning) (7) · [Video and 3D scenes](#video-and-3d-scenes) (5) · [Indexes and suites](#indexes-and-suites) (4)
+Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (13) · [Embodied agents and planning](#embodied-agents-and-planning) (9) · [Physical and robot reasoning](#physical-and-robot-reasoning) (7) · [Indexes and suites](#indexes-and-suites) (5) · [Video and 3D scenes](#video-and-3d-scenes) (5)
 
 ## Spatial reasoning on images
 
@@ -30,6 +30,7 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (13)
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **MapNavBench**<br><sub>🟢 open · 🤖 agent<br>MBZUAI (academia) · 75 maps, 68 worlds</sub> | Dec&nbsp;28,&nbsp;2026 | Vision-language models steer robots to a named place with a map that is simplified, out of scale or outdated; scored by success rate. | [paper](https://arxiv.org/abs/2612.45578) · [code](https://github.com/muxin-zhou/MapNavBench) · [data](https://huggingface.co/datasets/MuxinZhou/MapNavBench) · [site](https://muxin-zhou.github.io/MapNavBench/) |
 | **RoamBench**<br><sub>🔒 closed · 🤖 agent<br>ZYT AI (company) · 12 tasks, 90 scenes</sub> | Dec&nbsp;22,&nbsp;2026 | Vision-language models navigate reconstructed real venues to follow routes, find stores, map floors and revisit places; closed-loop checks score each task. | [paper](https://arxiv.org/abs/2612.36406) · [site](https://zyt-aim.github.io/ZYT-RoamBench) |
 | **ARC-AGI-3D**<br><sub>🟡 partial · 🤖 agent<br>InfRec; University of the Chinese Academy of Sciences (academia) · 48 tasks, 96 variants</sub> | Dec&nbsp;17,&nbsp;2026 | Simulated robots carry out household and workplace tasks given explicit or abstract goals; scored by the share of task variants solved. | [paper](https://arxiv.org/abs/2612.28817) · [code](https://github.com/Tulirous/ARC-AGI-3D) · [site](https://tulirous.github.io/ARC-AGI-3D/) |
 | **Flint**<br><sub>🟢 open · 🤖 agent<br>Apple (AI lab) · 283 puzzles</sub> | Dec&nbsp;17,&nbsp;2026 | From first-person frames alone, an agent infers each 3D puzzle room's unstated goal and manipulates its mechanisms to achieve it; scored by success rate. | [paper](https://arxiv.org/abs/2612.29393) · [code](https://github.com/apple-aiml-research/ml-flint) · [site](https://apple-aiml-research.github.io/ml-flint/) |
@@ -51,6 +52,16 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (13)
 | **ASIMOV**<br><sub>🟢 open<br>Google DeepMind (AI lab)</sub> | Mar&nbsp;11,&nbsp;2025 | Images and scenarios, including injury reports, ask whether a robot action is undesirable or unsafe; scored by alignment with human safety judgments. | [paper](https://arxiv.org/abs/2503.08663) · [site](https://asimov-benchmark.github.io/) |
 | **PhysBench**<br><sub>🟢 open<br>University of Southern California (academia) · 10,002 entries</sub> | Jan&nbsp;27,&nbsp;2025 | Interleaved video, image and text questions on physical object properties, relationships, scenes and dynamics; accuracy. | [paper](https://arxiv.org/abs/2501.16411) · [code](https://github.com/physical-superintelligence-lab/PhysBench) · [data](https://huggingface.co/datasets/USC-PSI-Lab/PhysBench) · [site](https://physbench.github.io/) |
 
+## Indexes and suites
+
+| Benchmark | Released | What it tests | Links |
+|---|---|---|---|
+| **BAAI REAL**<br><sub>🟡 partial<br>Beijing Academy of Artificial Intelligence (nonprofit) · 4 benchmarks</sub> | Nov&nbsp;24,&nbsp;2026 | Four leaderboards rate world models, embodied reasoning and robot manipulation, simulated and real, with every score mapped to a list of 55 capabilities. | [paper](https://arxiv.org/abs/2612.46224) · [data](https://huggingface.co/RealPhysicalAI) · [site](https://realphysical.ai/) |
+| **Embodied Arena**<br><sub>🟢 open<br>Tianjin University; Huawei Noah's Ark Lab (academia)</sub> | Sep&nbsp;18,&nbsp;2025 | Unified platform and leaderboards covering embodied perception, reasoning, task planning and navigation benchmarks for multimodal models and agents. | [paper](https://arxiv.org/abs/2509.15273) · [code](https://github.com/EmbodiedArena/embodied-arena) |
+| **EASI**<br><sub>🟢 open<br>SenseTime Research; Nanyang Technological University (AI lab) · 8 benchmarks</sub> | Aug&nbsp;18,&nbsp;2025 | Evaluation suite and leaderboard running eight spatial benchmarks including VSI-Bench, MMSI and MindCube under one protocol. | [paper](https://arxiv.org/abs/2508.13142) · [code](https://github.com/EvolvingLMMs-Lab/EASI) |
+| **SpatialScore**<br><sub>🟢 open<br>Shanghai Jiao Tong University; Shanghai AI Laboratory (academia)</sub> | May&nbsp;22,&nbsp;2025 | Aggregates many visual spatial-reasoning tasks (depth, distance, camera pose, object relations) into one suite for multimodal models; scored by accuracy. | [paper](https://arxiv.org/abs/2505.17012) · [code](https://github.com/haoningwu3639/SpatialScore) · [data](https://huggingface.co/datasets/haoningwu/SpatialScore) · [site](https://haoningwu3639.github.io/SpatialScore/) |
+| **SITE**<br><sub>🟢 open<br>Boston University; Microsoft Research (academia) · 8,068 questions</sub> | May&nbsp;8,&nbsp;2025 | Spatial intelligence benchmark pooling existing and new multiple-choice items on single images, multiple views and videos; accuracy. | [paper](https://arxiv.org/abs/2505.05456) · [code](https://github.com/wenqi-wang20/SITE-Bench) · [site](https://wenqi-wang20.github.io/SITE-Bench.github.io/) |
+
 ## Video and 3D scenes
 
 | Benchmark | Released | What it tests | Links |
@@ -60,12 +71,3 @@ Sub-categories: [Spatial reasoning on images](#spatial-reasoning-on-images) (13)
 | **RynnEC-Bench**<br><sub>🟢 open<br>Alibaba DAMO Academy (AI lab)</sub> | Aug&nbsp;19,&nbsp;2025 | Egocentric video questions about object properties, segmentation and spatial relations from an embodied viewpoint; scored by accuracy and mask quality. | [paper](https://arxiv.org/abs/2508.14160) · [code](https://github.com/alibaba-damo-academy/RynnEC) |
 | **CA-VQA**<br><sub>🟢 open<br>Apple (AI lab)</sub> | Mar&nbsp;17,&nbsp;2025 | Indoor-scene questions on spatial relations, metric sizes and distances and 3D grounding test multimodal models; scored by accuracy and error metrics. | [paper](https://arxiv.org/abs/2503.13111) · [code](https://github.com/apple-aiml-research/ml-cubifyanything) |
 | **VSI-Bench** ★<br><sub>🟢 open<br>New York University; Stanford University (academia) · 5,000 questions</sub> | Dec&nbsp;18,&nbsp;2024 | Questions on indoor scene videos about object counts, distances, sizes, room layout and route planning; accuracy and relative error. | [paper](https://arxiv.org/abs/2412.14171) · [code](https://github.com/vision-x-nyu/thinking-in-space) · [data](https://huggingface.co/datasets/nyu-visionx/VSI-Bench) · [site](https://vision-x-nyu.github.io/thinking-in-space.github.io/) |
-
-## Indexes and suites
-
-| Benchmark | Released | What it tests | Links |
-|---|---|---|---|
-| **Embodied Arena**<br><sub>🟢 open<br>Tianjin University; Huawei Noah's Ark Lab (academia)</sub> | Sep&nbsp;18,&nbsp;2025 | Unified platform and leaderboards covering embodied perception, reasoning, task planning and navigation benchmarks for multimodal models and agents. | [paper](https://arxiv.org/abs/2509.15273) · [code](https://github.com/EmbodiedArena/embodied-arena) |
-| **EASI**<br><sub>🟢 open<br>SenseTime Research; Nanyang Technological University (AI lab) · 8 benchmarks</sub> | Aug&nbsp;18,&nbsp;2025 | Evaluation suite and leaderboard running eight spatial benchmarks including VSI-Bench, MMSI and MindCube under one protocol. | [paper](https://arxiv.org/abs/2508.13142) · [code](https://github.com/EvolvingLMMs-Lab/EASI) |
-| **SpatialScore**<br><sub>🟢 open<br>Shanghai Jiao Tong University; Shanghai AI Laboratory (academia)</sub> | May&nbsp;22,&nbsp;2025 | Aggregates many visual spatial-reasoning tasks (depth, distance, camera pose, object relations) into one suite for multimodal models; scored by accuracy. | [paper](https://arxiv.org/abs/2505.17012) · [code](https://github.com/haoningwu3639/SpatialScore) · [data](https://huggingface.co/datasets/haoningwu/SpatialScore) · [site](https://haoningwu3639.github.io/SpatialScore/) |
-| **SITE**<br><sub>🟢 open<br>Boston University; Microsoft Research (academia) · 8,068 questions</sub> | May&nbsp;8,&nbsp;2025 | Spatial intelligence benchmark pooling existing and new multiple-choice items on single images, multiple views and videos; accuracy. | [paper](https://arxiv.org/abs/2505.05456) · [code](https://github.com/wenqi-wang20/SITE-Bench) · [site](https://wenqi-wang20.github.io/SITE-Bench.github.io/) |

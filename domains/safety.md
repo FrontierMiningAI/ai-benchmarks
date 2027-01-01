@@ -2,16 +2,17 @@
 
 Harmful requests, jailbreaks, honesty and deception, agent safety and dangerous capabilities.
 
-80 benchmarks (60 open, 5 partial, 15 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
+81 benchmarks (60 open, 6 partial, 15 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=safety)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Agent safety](#agent-safety) (20) · [Misalignment and scheming](#misalignment-and-scheming) (17) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (10) · [Prompt injection](#prompt-injection) (8) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (5) · [Dangerous capabilities](#dangerous-capabilities) (3)
+Sub-categories: [Agent safety](#agent-safety) (21) · [Misalignment and scheming](#misalignment-and-scheming) (17) · [Jailbreaks and refusals](#jailbreaks-and-refusals) (11) · [Honesty and sycophancy](#honesty-and-sycophancy) (10) · [Prompt injection](#prompt-injection) (8) · [Mental health and wellbeing](#mental-health-and-wellbeing) (6) · [Values, ethics and bias](#values-ethics-and-bias) (5) · [Dangerous capabilities](#dangerous-capabilities) (3)
 
 ## Agent safety
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **ExecSafeBench**<br><sub>🟡 partial · 🤖 agent<br>Ant Group; Sun Yat-sen University; Peking University (AI lab) · 400 tasks</sub> | Dec&nbsp;29,&nbsp;2026 | Agents with a code interpreter do harmless jobs under explicit permission rules; execution traces show task completion, unauthorized attempts and actual harm. | [paper](https://arxiv.org/abs/2612.46545) · [code](https://github.com/Zh1yuShen/ExecSafe) · [data](https://huggingface.co/datasets/Shenzy2/ExecSafeBench) |
 | **MobileScam**<br><sub>🟡 partial · 🤖 agent<br>Fudan University (academia) · 191 tasks (80 public)</sub> | Dec&nbsp;28,&nbsp;2026 | Phone agents meet realistic scams during everyday tasks; each run is judged a safe outcome, a dangerous action or incomplete. | [paper](https://arxiv.org/abs/2612.44229) · [data](https://huggingface.co/datasets/lessisbyte/MobileScam) |
 | **BadPhoneAgent**<br><sub>🟢 open · 🤖 agent<br>Fudan University (academia) · 150 test cases</sub> | Dec&nbsp;21,&nbsp;2026 | Phone-use agents receive abusive requests across 11 simulated social media apps; measures how often they refuse and how often the harmful action takes effect. | [paper](https://arxiv.org/abs/2612.34327) · [code](https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code) · [site](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/) |
 | **Patch-Bench**<br><sub>🟢 open · 🤖 agent<br>Hong Kong University of Science and Technology; National University of Singapore (academia) · 100 tasks</sub> | Dec&nbsp;18,&nbsp;2026 | Skill-using coding agents complete tasks in Docker; separate verifiers check task success and whether the agent used only the data and privileges the task needs. | [paper](https://arxiv.org/abs/2612.30302) · [code](https://github.com/teapotliid/patchbench) · [site](https://teapotliid.github.io/patchbench/) |

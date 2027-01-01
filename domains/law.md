@@ -2,11 +2,11 @@
 
 Legal research, drafting, contracts, litigation and legal reasoning.
 
-41 benchmarks (19 open, 9 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=law)
+42 benchmarks (20 open, 9 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=law)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Legal agents and practice](#legal-agents-and-practice) (10) · [Legal research and citations](#legal-research-and-citations) (8) · [Contracts](#contracts) (7) · [Exams and legal reasoning](#exams-and-legal-reasoning) (5) · [Client advice and consultation](#client-advice-and-consultation) (4) · [Litigation and drafting](#litigation-and-drafting) (4) · [Indexes and product comparisons](#indexes-and-product-comparisons) (3)
+Sub-categories: [Legal agents and practice](#legal-agents-and-practice) (10) · [Legal research and citations](#legal-research-and-citations) (8) · [Contracts](#contracts) (7) · [Exams and legal reasoning](#exams-and-legal-reasoning) (6) · [Client advice and consultation](#client-advice-and-consultation) (4) · [Litigation and drafting](#litigation-and-drafting) (4) · [Indexes and product comparisons](#indexes-and-product-comparisons) (3)
 
 ## Legal agents and practice
 
@@ -52,6 +52,7 @@ Sub-categories: [Legal agents and practice](#legal-agents-and-practice) (10) · 
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **RegBench**<br><sub>🟢 open<br>Fudan University (academia) · 827 questions</sub> | May&nbsp;4,&nbsp;2026 | Questions that follow cross-references through ship-design rules and US bank capital regulation; an answer counts only if it states every required fact. | [paper](https://arxiv.org/abs/2612.49873) · [code](https://github.com/regbench/regbench) · [data](https://huggingface.co/datasets/regbench/regbench-release) · [site](https://regbench.github.io/) |
 | **MASLegalBench**<br><sub>🟢 open · 🤖 agent<br>Hong Kong University of Science and Technology; Tsinghua University (academia)</sub> | Sep&nbsp;29,&nbsp;2025 | GDPR-based deductive legal reasoning questions designed for multi-agent systems with task decomposition and specialized agents; scored by answer accuracy. | [paper](https://arxiv.org/abs/2509.24922) · [code](https://github.com/HKUST-KnowComp/MASLegalBench) |
 | **CLaw**<br><sub>🔒 closed<br>Xiaomi; Peking University (AI lab)</sub> | Sep&nbsp;25,&nbsp;2025 | Recall all 306 Chinese national statutes at subparagraph level with revision history, plus case-based legal reasoning questions; scored on recall and reasoning quality. | [paper](https://arxiv.org/abs/2509.21208) |
 | **LEXam**<br><sub>🟢 open<br>University of Zurich; ETH Zurich; Max Planck Institute for Research on Collective Goods (academia) · 7,537 questions</sub> | May&nbsp;19,&nbsp;2025 | Law school exam questions in English and German, open-ended and multiple choice; open answers graded by an LLM-judge ensemble on reasoning steps. | [paper](https://arxiv.org/abs/2505.12864) · [code](https://github.com/LEXam-Benchmark/LEXam) · [data](https://huggingface.co/datasets/LEXam-Benchmark/LEXam) · [site](https://lexam-benchmark.github.io/) |
