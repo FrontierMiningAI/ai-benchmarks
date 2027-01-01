@@ -311,6 +311,24 @@
     "code": "https://github.com/marinero4972/VideoZeroBench"
   },
   {
+    "name": "GameplayQA",
+    "domain": "multimodal",
+    "category": "Video and audio-visual",
+    "date": "2026-03-25",
+    "org": "University of Southern California",
+    "maker": "academia",
+    "description": "Multiple-choice questions about who did what and when in first-person gameplay videos from nine 3D games, some synchronized across several players; accuracy.",
+    "size": "2.4K questions",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2603.24329",
+    "site": "https://hats-ict.github.io/gameplayqa/",
+    "code": "https://github.com/HATS-ICT/GameplayQA",
+    "data": "https://huggingface.co/datasets/wangyz1999/GameplayQA"
+  },
+  {
     "name": "Voice Showdown",
     "domain": "multimodal",
     "category": "Spoken dialogue and voice agents",
